@@ -8,11 +8,11 @@ The software is freely [available in FIJI/ImageJ](Installing-StereoMate-into-Ima
 
 The StereoMate pipeline consists of:
 
-1. Confocal image stack deconvolution with built-in PSFs (StereoMate Deconvolution).
-2. Delineation of Regions of Interest (ROI Manager).
-3. Development of image segmentation protocols (Threshold Manager).
-4. Processing of segmented objects (Object Manager).
-5. Assessment of segmented objects by ROI, using a novel stereological filter (StereoMate Analyser).
+1. Confocal image stack deconvolution with built-in PSFs ([StereoMate Deconvolution](StereoMate-Deconvolution)).
+2. Delineation of Regions of Interest ([StereoMate ROI Manager](StereoMate-ROI-Manager)).
+3. Development of image segmentation protocols ([StereoMate Threshold Manager](StereoMate-Threshold-Manager)).
+4. Processing of segmented objects ([StereoMate Object Manager](StereoMate-Object-Manager)).
+5. Assessment of segmented objects by ROI, using a novel stereological filter ([StereoMate Analyser](StereoMate-Analyser)).
 
 Once installed, the StereoMate plugins can be found under the menu:  
 
