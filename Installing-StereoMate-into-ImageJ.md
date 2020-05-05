@@ -33,7 +33,7 @@ To install the StereoMate suite, its Update Site must be added to the FIJI/Image
 
 ## Building from GitHub Source Code
 
-StereoMate is built using Maven, and uses the parent POM for ImageJ plugins.  Therefore to build from source Maven should be installed.
+StereoMate is built using [Maven](http://maven.apache.org), and uses the parent POM for ImageJ plugins.  Therefore to build from source Maven should be installed.
 
 To build from source:
 
