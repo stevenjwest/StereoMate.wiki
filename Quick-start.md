@@ -16,7 +16,7 @@ The Plugins are designed to work together to move from raw pixel data to unbiase
 
 ## StereoMate Deconvolution
 
-For deconvolution of confocal image stacks.  Images must be acquired at NYQUIST sampling rate (_40nm XY, 100nm Z_) - PSFs are defined for 1.4NA oil immersion objectives for 488nm 546nm and 647nm excitation wavelengths.
+For deconvolution of confocal image stacks.  Images must be acquired at NYQUIST sampling rate (_40nm or 60nm XY, 100nm Z_) - built-in PSFs are available for 1.4NA oil immersion objectives for 405nm 488nm 546nm and 647nm excitation wavelengths.
 
 ### Setup:
 
