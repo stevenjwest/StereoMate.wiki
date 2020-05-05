@@ -4,30 +4,17 @@
 
 ### [Installation](Installing-StereoMate-into-ImageJ)
 
- [File Structure](StereoMate-File-System-Structure-and-Data-Input)
+### [File Structure](StereoMate-File-System-Structure-and-Data-Input)
 
- [Examples](Examples)	
 
- [Features](Features)	
+# StereoMate Plugins	
 
-# Test Design	
- [Interfaces](Interfaces)	
- [XML specification](XML-specification)	
+ [StereoMate Deconvolution](StereoMate-Deconvolution)
 
- [Test_create tool](Test_create-tool)	
+ [StereoMate ROI Manager](StereoMate-ROI-Manager)
 
-# Running a test	
- [Local test](Local-test)	
+ [StereoMate Threshold Manager](StereoMate-Threshold-Manager)
 
- [Remote test](Remote-test)	
+ [StereoMate Object Manager](StereoMate-Object-Manager)
 
- [Pooling tests](Pooling-tests)	
-
- [Sample rate](Sample-rate)	
-
-# Other	
- [Analysis and diagnostics](Analysis-and-diagnostics)	
-
- [Troubleshooting](Troubleshooting)
-
-  
+ [StereoMate Analyser](StereoMate-Analyser)
