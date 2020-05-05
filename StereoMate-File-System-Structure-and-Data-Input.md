@@ -1,6 +1,7 @@
 The StereoMate plugins enforces a file system structure to consistently handle data through the pipeline.  This is implemented by user selection of input and output directories in dialog windows at the start of each StereoMate plugin.  Each dialog window contains one or more file selector components to select a directory of files for processing.
 
 [[images/00_Input_Output_Framework/FileSelectors_SM_Analyser_labelled.png]]
+
 _FIGURE 1: Example StereoMate DialogWindow (StereoMate Analyser plugin) with FileSelectors highlighted (red, green, blue boxes).  Input is selected in the file system by clicking on the square button (highlighted in yellow).  The FIRST file selector is highlighted in red, and has a `Constrain:` checkbox and combo selector to constrain the analysis to a particular sub-directory, and also an editable `Output:` text field that is automatically set to a numbered output directory name.  Subsequent file selectors (green, blue) allow input files or directories to be selected.  These may have validation rules concerning their contents for a particular plugin to run._
 
 File selectors are used to set the image and data input for a plugin.  The FIRST file selector is special, as it also dictates where the output of the plugin will be saved.  A new output directory is created in the **parent directory** of this first file selector's path.  The output directory is automatically named in the `Output:` text field when the input is set. The output directory is automatically ordered in the file system by numbering it, ensuring the order of StereoMate processing is clearly listed in the file system.
@@ -10,6 +11,7 @@ The FIRST file selector also has a `Constrain:` option.  If the checkbox is sele
 This file system layout is recommended to organise the data and its processing & analysis.
 
 [[images/00_Input_Output_Framework/filesystem_structure_example.png]]
+
 _FIGURE 2: Example of file system structure created with StereoMate plugins.  Raw data files are stored into sub-directories in the initial `00_DATA` directory.  StereoMate plugins are run, with the `00_DATA` directory selected as input on the first file selector.  The plugin input is constrained to the appropriate sub-directory and its data, and the output is written in new directories created next to `00_DATA`_
 
 Occasionally more than one file selector is needed (as is shown in figure 1 above), which may require specific input conditions to work.  These are explained with each plugin's instructions.
