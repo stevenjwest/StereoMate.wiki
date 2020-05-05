@@ -4,7 +4,7 @@
 
 ### [Installation](Installing-StereoMate-into-ImageJ)
 
- [File Architecture](Quick-start)	 
+ [File Architecture](StereoMate-File-Architecture)	 
 
  [Examples](Examples)	
 
