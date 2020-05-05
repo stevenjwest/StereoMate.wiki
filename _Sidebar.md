@@ -4,7 +4,7 @@
 
 ### [Installation](Installing-StereoMate-into-ImageJ)
 
- [File Structure](StereoMate-File-Structure-and-Data-Input)	 
+ [File Structure](StereoMate-File-System-Structure-and-Data-Input)
 
  [Examples](Examples)	
 
