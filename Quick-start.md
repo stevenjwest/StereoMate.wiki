@@ -11,7 +11,7 @@ Via FIJI/ImageJ: `Help > Update...`
 
 # Using StereoMate Plugins
 
-The Plugins are designed to work together to move from raw pixel data to unbiased object-level data.
+The Plugins are designed to work together to move from raw pixel data to unbiased object-level information (object size, shape, intensity, location).
 
 
 ## StereoMate Deconvolution
@@ -76,17 +76,8 @@ For assessing image segmentation quality, and defining object filters.  If objec
 
 ## StereoMate Analyser
 
-For analysing image objects within each ROI, according to an optimised image segmentation procedure, refined by any object filter and stereological filter as necessary.
-
-For analysing image objects by:
-
-* Defined ROIs
-* Image segmentation procedure
-* Object filter
-* Stereological filter
-
-
+For analysing image objects within each ROI, according to an optimised image segmentation procedure, refined by any object filter and stereological filter as necessary.  This analysis extracts information from each object, including size, shape data, fluorescence intensity data, and location data.
 ### Setup:
 
-1.
+1. 
 
