@@ -2,7 +2,7 @@
 
 StereoMate is a suite of ImageJ plugins designed to perform automated stereological analysis on confocal image stacks.
 
-The software comprises a common file architecture for the batch processing of image stacks, that facilitates the following image processing steps:
+The software comprises a common file structure for the batch processing of image stacks, that facilitates the following image processing steps:
 
 1. Confocal image stack deconvolution with built-in PSFs (StereoMate Deconvolution).
 2. Delineation of Regions of Interest (ROI Manager).
