@@ -16,11 +16,11 @@ The Plugins are designed to work together to move from raw pixel data to unbiase
 
 ## StereoMate Deconvolution
 
-For deconvolution of confocal image stacks.  Images must be acquired at NYQUIST sampling rate (40nm XY, 100nm Z) - PSFs are defined for 1.4NA oil immersion objectives for 488nm 546nm and 647nm excitation wavelengths.
+For deconvolution of confocal image stacks.  Images must be acquired at NYQUIST sampling rate (_40nm XY, 100nm Z_) - PSFs are defined for 1.4NA oil immersion objectives for 488nm 546nm and 647nm excitation wavelengths.
 
 ### Setup:
 
-1. Select file/directory input containing the high resolution confocal stacks for deconvolution - the output directory is automatically set, and can be edited.
+1. Select directory input containing the high resolution confocal stacks for deconvolution - the output directory is automatically set, and can be edited.
 2. Select the number of channels in each image - and select PSFs for each channel.
 3. OPTIONALLY adjust the iterations and threads (these are pre-set for optimal deconvolution speed and quality).
 4. Press `Process` - as images are deconvolved a log of the processing is seen.
@@ -32,7 +32,7 @@ For defining Regions of Interest in input images.  Will enable assessment of the
 
 ### Setup:
 
-1. Select file/directory input containing the confocal images for ROI selection - the output directory is automatically set, and can be edited. 
+1. Select directory input containing the confocal images for ROI selection - the output directory is automatically set, and can be edited. 
 2. OPTIONALLY check and select Calibration Images - to use if reference image slices with anatomical information were taken along with image stacks.  See Plugin for more details.
 3. Press `Process`.
 
