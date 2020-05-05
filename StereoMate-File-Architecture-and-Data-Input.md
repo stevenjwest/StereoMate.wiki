@@ -1,5 +1,3 @@
-# StereoMate File Architecture and Data Input
-
 The StereoMate pipeline employs a consistent file architecture to allow the plugins to process a batch of data files.  This is applied through dialog windows that are presented with the activation of any StereoMate plugin.  These contain one or more file selector components to select a file or directory of files for processing.
 
 
