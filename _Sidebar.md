@@ -1,8 +1,10 @@
 # Overview
 
-### [Installation]()
+### [Quick start](Quick-start)
 
-### [Quick start](Quick-start)	 
+### [Installation](Installing-StereoMate-into-ImageJ)
+
+ [File Architecture](Quick-start)	 
 
  [Examples](Examples)	
 
