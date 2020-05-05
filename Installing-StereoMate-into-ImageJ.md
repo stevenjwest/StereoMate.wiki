@@ -3,7 +3,7 @@ StereoMate can be installed into ImageJ either through the FIJI/ImageJ Update Si
 
 ## Installing StereoMate through FIJI/ImageJ Update Site
 
-Here are instructions to install the StereoMate plugin suite directly into FIJI/ImageJ via the Update Site mechanism.  This is the recommended route for users/non-developers, as this involves no compilation or dependency handling.
+This is the recommended route for users/non-developers, as this involves no compilation or dependency handling.
 
 
 ### 1. Install & Open FIJI/ImageJ
