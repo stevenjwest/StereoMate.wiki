@@ -10,6 +10,9 @@ The software comprises a common file architecture for the batch processing of im
 4. Processing of segmented objects (Object Manager).
 5. Assessment of segmented objects by ROI, using a novel stereological filter (StereoMate Analyser).
 
-To use StereoMate in ImageJ, please download through the FIJI update site, as is detailed here.
+To use StereoMate in ImageJ, please download through the FIJI update site, as detailed here.
 
+Once installed, the StereoMate plugins can be found under the menu:  
+
+`Plugins > StereoMate`
 
