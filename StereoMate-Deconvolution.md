@@ -1,5 +1,8 @@
 The StereoMate Deconvolution plugin uses the [Parallel Iterative Deconvolution](https://github.com/stevenjwest/iterativedeconv) algorithm written by Piotr Wendykier, based on an earlier non-parallel implementation called [Iterative Deconvolution 3D](https://www.optinav.info/Iterative-Deconvolve-3D.htm) by Peter Dougherty at Opti Nav.
 
+
+## Built-in Point Spread Functions
+
 This plugin also contains pre-formed theoretical Point Spread Functions (PSFs) for the confocal microscope.  Currently, only excitation PSFs for the oil-immersion 1.4NA objective exist, with the following properties:
 
 * Excitation Wavelengths:  405nm, 488nm, 546nm, 647nm
@@ -24,3 +27,6 @@ Note that the objective MUST be oil-immersion, as the light path configured for 
 If the excitation wavelength is not perfectly aligned with the ones listed here (405nm, 488nm, 546nm, 647nm), then choose the closest wavelength.  For example the 546nm PSF will work for 555nm excitation.
 
 The key message here is that the deconvolution will not be perfect, but it will significantly improve signal to noise in appropriately sampled images (at the Nyquist Rate), even if the RI, wavelength, or NA are slightly out.
+
+
+## Setup:
