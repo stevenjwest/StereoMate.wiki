@@ -26,9 +26,9 @@
      borderopacity="1.0"
      inkscape:pageopacity="1"
      inkscape:pageshadow="2"
-     inkscape:zoom="0.98994949"
-     inkscape:cx="391.03162"
-     inkscape:cy="641.21831"
+     inkscape:zoom="0.7"
+     inkscape:cx="490.95728"
+     inkscape:cy="441.21831"
      inkscape:document-units="mm"
      inkscape:current-layer="layer1"
      showgrid="false"
@@ -64,7 +64,9 @@
        style="image-rendering:optimizeQuality"
        preserveAspectRatio="none"
        height="534.48468"
-       width="648.42517" />
+       width="648.42517"
+       inkscape:export-xdpi="173.8"
+       inkscape:export-ydpi="173.8" />
     <rect
        style="opacity:1;fill:none;fill-opacity:1;fill-rule:nonzero;stroke:#f03c3c;stroke-width:1.41732283;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
        id="rect4218"
@@ -86,5 +88,26 @@
        height="123.80083"
        x="4.0015321"
        y="535.03796" />
+    <rect
+       style="opacity:1;fill:none;fill-opacity:1;fill-rule:nonzero;stroke:#ffff00;stroke-width:2.83464567;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       id="rect4137"
+       width="26.9704"
+       height="26.9704"
+       x="482.75635"
+       y="270.32343" />
+    <rect
+       y="462.96667"
+       x="482.75635"
+       height="26.9704"
+       width="26.9704"
+       id="rect4299"
+       style="opacity:1;fill:none;fill-opacity:1;fill-rule:nonzero;stroke:#ffff00;stroke-width:2.83464575;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+    <rect
+       style="opacity:1;fill:none;fill-opacity:1;fill-rule:nonzero;stroke:#ffff00;stroke-width:2.83464575;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       id="rect4301"
+       width="26.9704"
+       height="26.9704"
+       x="482.75635"
+       y="591.44879" />
   </g>
 </svg>
