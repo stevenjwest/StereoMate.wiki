@@ -9,7 +9,9 @@
 
 # StereoMate Plugins	
 
- [StereoMate Deconvolution](StereoMate-Deconvolution)
+###[StereoMate Deconvolution](StereoMate-Deconvolution)
+
+ [Setup](StereoMate-Deconvolution#Setup)
 
  [StereoMate ROI Manager](StereoMate-ROI-Manager)
 
