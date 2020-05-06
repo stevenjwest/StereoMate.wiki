@@ -8,6 +8,7 @@ Here is a Quick Start guide:
 Via FIJI/ImageJ: `Help > Update...`
   + `Manage update sites`, add StereoMate Update, `update`.
 
+The StereoMate Plugins are then available via the FIJI/ImageJ menu: `plugins > StereoMate`
 
 # Using StereoMate Plugins
 
