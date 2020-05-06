@@ -23,7 +23,7 @@ The confocal image stacks **must be appropriately sampled for deconvolution to w
 
 As deconvolution requires high resolution, and almost every confocal microscope comes with an oil-immersion 1.4NA objective lens, PSFs have only been made for this highly resolving objective.  Where possible use the 1.4NA oil-immersion objective, although if a 1.45NA oil-immersion is all that is available, the PSFs will likely be extremely similar to the ones provided in the StereoMate Deconvolution plugin.
 
-Note that **the objective MUST be oil-immersion**, as the light path configured for building the PSF used a consistent refractive index of 1.518 (through immersion medium, coverglass, and mountant/tissue).  It is further recommended that tissue be dehydrated and mounted in an organic mounting medium (DPX, or BABB), as this will more closely match this refractive index.  If an organic mountant is employed, cover glass thinner than the standard 170um (Number 1.5) can be used.  Please contact me with any questions about this.
+Note that **the objective should be oil-immersion**, as the light path configured for building the PSF used a consistent refractive index of 1.518 (through immersion medium, coverglass, and mountant/tissue).  It is further recommended that tissue be dehydrated and mounted in an organic mounting medium (DPX, or BABB), as this will more closely match this refractive index.  If an organic mountant is employed, cover glass thinner than the standard 170um (Number 1.5) can be used.  Please contact me with any questions about this.
 
 If the excitation wavelength is not perfectly aligned with the ones listed here (405nm, 488nm, 546nm, 647nm), then choose the closest wavelength.  For example the 546nm PSF will work for 555nm excitation.
 
@@ -96,6 +96,21 @@ _Figure 9: Completed StereoMate Deconvolution dialog.  The number of channels an
 
 Once the deconvolution starts, the processing will run in FIJI/ImageJ without any further interactions.  As images are processed, information will be written to the FIJI/ImageJ log window.  This provides a convenient update to its progress.
 
-[[images/01_SM_DEC_screenshots/08_SM_DEC_ready-to-process.png]]
+[[images/01_SM_DEC_screenshots/10_DEC_log.png]]
 
 _Figure 10: StereoMate Deconvolution log.  ._
+
+
+The StereoMate Deconvolution plugin settings can be configured in the StereoMate Settings plugin.  This can be accessed through the FIJI/ImageJ menu:
+
+`Plugins > StereoMate > SM Settings`
+
+The StereoMate Deconvolution settings can be edited on the `SM Deconvolution` tab:
+
+[[images/01_SM_DEC_screenshots/09_SM_DEC_options.png]]
+
+_Figure 11: StereoMate Deconvolution log.  ._
+
+
+Details of configuring these options can be found on [the Parallel Iterative Deconvolution page](https://imagej.net/Parallel_Iterative_Deconvolution).  The default settings have been found to be optimal for confocal stacks and the built-in PSFs.
+
