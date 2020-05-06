@@ -14,7 +14,4 @@ The StereoMate pipeline consists of:
 4. Processing of segmented objects ([StereoMate Object Manager](StereoMate-Object-Manager)).
 5. Assessment of segmented objects by ROI, using a novel stereological filter ([StereoMate Analyser](StereoMate-Analyser)).
 
-Once installed, the StereoMate plugins can be found under the menu:  
-
-`Plugins > StereoMate`
 
