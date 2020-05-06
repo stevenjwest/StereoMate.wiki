@@ -109,7 +109,7 @@ The StereoMate Deconvolution settings can be edited on the `SM Deconvolution` ta
 
 [[images/01_SM_DEC_screenshots/09_SM_DEC_options.png]]
 
-_Figure 11: StereoMate Deconvolution settings.  Access these from the `SM Settings` plugin, under the SM Deconvolution TAB._
+_Figure 11: StereoMate Deconvolution settings.  Access these from the `SM Settings` plugin, under the SM Deconvolution tab._
 
 
 Details of configuring these options can be found on [the Parallel Iterative Deconvolution page](https://imagej.net/Parallel_Iterative_Deconvolution).  The default settings have been found to be optimal for confocal stacks and the built-in PSFs.
