@@ -96,11 +96,6 @@ _Figure 9: Completed StereoMate Deconvolution dialog.  The number of channels an
 
 Once the deconvolution starts, the processing will run in FIJI/ImageJ without any further interactions.  As images are processed, information will be written to the FIJI/ImageJ log window.  This provides a convenient update to its progress.
 
-[[images/01_SM_DEC_screenshots/10_DEC_log.png]]
-
-_Figure 10: StereoMate Deconvolution log.  ._
-
-
 [[images/01_SM_DEC_screenshots/10_DEC_log_small.png]]
 
 _Figure 10: StereoMate Deconvolution log.  ._
