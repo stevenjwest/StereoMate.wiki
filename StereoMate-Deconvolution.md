@@ -45,8 +45,16 @@ This will bring up the initial dialog window:
 
 _Figure 2: The StereoMate Deconvolution initial dialog window.  This provides a file selector for the user to select an input directory and set their output directory (see [File System Structure]()).  The user must also specify how many fluorescent channels exist in the image stacks, and then select appropriate PSFs for each via the PSF button.  Finally, the User can select the number of iterations and threads - these are set to optimal values for the system.  The `Process` button will become active when the inputs are set to valid values._
 
+
 First, the user must select an input directory containing the confocal image stacks for deconvolution via the file selector.  Once selected, details of this directory's structure are given on the right text box, its path is displayed in the combo box, and an output directory name is automatically generated.
 
 [[images/01_SM_DEC_screenshots/02_data_selection.png]]
 
 _Figure 3: Data input selection.  Once an input directory is set, the directory's structural information is given in the right textbook (this directory is "compound" [it has sub-directories inside], and has a minimum depth to files of 2 directories, and a maximum depth to files of 2 directories). The `Constrain:` checkbox becomes active, allowing the restriction of the processing to a certain sub-directory.  The Output directory name is automatically generated, prefixed with a number to order it, and suffixed with `_DEC` to indicate what data the directory contains._
+
+
+The user may constrain the processing to a given sub-directory of the input - as shown below:
+
+[[images/01_SM_DEC_screenshots/03_constrain_analysis-confine-restrict.png]]
+
+_Figure 4: Constraining data processing to a sub-directory. If the `Constrain:` checkbox is checked, one of the sub-directories inside the input can be selected in the combobox.  The plugin will only process data files in this directory, and the output directory is suitably renamed._
