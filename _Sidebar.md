@@ -17,6 +17,10 @@
 
 ### [StereoMate ROI Manager](StereoMate-ROI-Manager)
 
+ [Setup](StereoMate-ROI-Manager#Setup)
+
+ [ROI Delineation](StereoMate-ROI-Manager#ROI-Delineation)
+
 ---
 
 ### [StereoMate Threshold Manager](StereoMate-Threshold-Manager)
