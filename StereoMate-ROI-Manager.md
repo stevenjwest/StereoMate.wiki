@@ -1,0 +1,1 @@
+The StereoMate ROI Manager plugin 
