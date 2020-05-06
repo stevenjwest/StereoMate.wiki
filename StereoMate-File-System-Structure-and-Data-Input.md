@@ -16,6 +16,6 @@ _Figure 2: Example of file system structure created with StereoMate plugins.  Ra
 
 Occasionally more than one file selector is needed (as is shown in Figure 1 above), which may require specific input conditions to work.  These are explained with each plugin's instructions.
 
-Dialog windows often also include further options for the plugin to run.  These are set to sensible defaults, and are explained with documentation for each plugin.  A more comprehensive list of settings can be found and adjusted through the [StereoMate Settings]() plugin.
+Dialog windows often also include further options for the plugin to run.  These are set to sensible defaults, and are explained with documentation for each plugin.  A more comprehensive list of settings can be found and adjusted through the [StereoMate Settings](StereoMate-Settings) plugin.
 
 
