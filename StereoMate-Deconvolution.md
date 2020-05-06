@@ -53,8 +53,46 @@ First, the user must select an input directory containing the confocal image sta
 _Figure 3: Data input selection.  Once an input directory is set, the directory's structural information is given in the right textbook (this directory is "compound" [it has sub-directories inside], and has a minimum depth to files of 2 directories, and a maximum depth to files of 2 directories). The `Constrain:` checkbox becomes active, allowing the restriction of the processing to a certain sub-directory.  The Output directory name is automatically generated, prefixed with a number to order it, and suffixed with `_DEC` to indicate what data the directory contains._
 
 
-The user may constrain the processing to a given sub-directory of the input - as shown below:
+The user may constrain the processing to a sub-directory inside the input directory - as shown below:
 
 [[images/01_SM_DEC_screenshots/03_constrain_analysis-confine-restrict.png]]
 
 _Figure 4: Constraining data processing to a sub-directory. If the `Constrain:` checkbox is checked, one of the sub-directories inside the input can be selected in the combobox.  The plugin will only process data files in this directory, and the output directory is suitably renamed._
+
+Next, the user must select the number of fluorescent channels inside the confocal image stack files.  StereoMate Deconvolution can process up to four separate fluorescent channels.  This will activate the `PSFs` button.
+
+
+[[images/01_SM_DEC_screenshots/04_channel_number_selection.png]]
+
+_Figure 5: Selecting number of fluorescent channels. The user selects the number of fluorescent channels from the combobox - here 2 channels is selected.  This activates the `PSFs` button, which provides access to selecting the PSF for each fluorescent channel._
+
+
+Once the number of fluorescent channels has been specified, a PSF must be selected for each channel.  This is achieved by pressing the `PSFs` button, which presents a combobox to select a PSF for each fluorescent channel:
+
+[[images/01_SM_DEC_screenshots/05_PSF_initial_dialog.png]]
+
+_Figure 6: Selecting PSFs for each fluorescent channel. As 2 channels were specified, 2 comboboxes are specified - one for each channel._
+
+
+[[images/01_SM_DEC_screenshots/07_PSF_selection_complete.png]]
+
+_Figure 7: Selected PSFs. Take care to select the correct PSF (excitation wavelength, NA, resolution) for each channel.  Once a PSF is selected for each channel, the `OK` button will activate, to return to the main dialog window._
+
+
+Once the PSFs are selected, the plugin is ready to run.  The user may optionally adjust the `Max. Iterations` and the `No. of Threads`:
+
+* `Max. Iterations`:  Specifies how many cycles of the deconvolution algorithm will run.  As deconvolution is an ill-posed problem, a solution can only be approximated through several iterations of processing.  Deconvolution is a complex computational problem, and requires a great deal of computational effort to solve.  Experiments with fluorescent beads and with immunofluorescence signals has revealed that the maximum gain in resolution is achieved with 40 iterations - no further improvement has been seen after 40 iterations with any signal.  But, to speed up the processing, it is possible to achieve good results with less iterations.  Try 5, 10, 20, 40 with a pilot image in the first instance to find the desired signal improvement.
+
+* `No. of Threads`:  This is set to use the CPU on the system in the most efficient manner, and its recommended to keep the default value here.
+
+
+Once the inputs are valid, the `Process` button will become active.  Press to run the deconvolution.
+
+[[images/01_SM_DEC_screenshots/08_SM_DEC_ready-to-process.png]]
+
+_Figure 7: Completed StereoMate Deconvolution dialog.  The number of channels and the PSFs have been selected.  The `Process` button is now active, and can be pressed to start the deconvolution._
+
+
+Once the deconvolution starts, the processing will run in FIJI/ImageJ without any further interactions.  As images are processed, information will be written to the FIJI/ImageJ log window.  This provides a convenient update to its progress.
+
+
