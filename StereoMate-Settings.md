@@ -1,0 +1,1 @@
+The StereoMate Settings plugin contains comprehensive options for all aspects of the StereoMate pipeline.
