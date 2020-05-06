@@ -37,7 +37,7 @@ The key message here is that the **deconvolution will not be perfect, but it wil
 
 The StereoMate Deconvolution plugin is activated in FIJI/ImageJ through the menu: 
 
-`plugins/StereoMate/SM Deconvolution`
+`plugins > StereoMate > SM Deconvolution`
 
 This will bring up the initial dialog window:
 
@@ -74,7 +74,7 @@ Once the number of fluorescent channels has been specified, a PSF must be select
 _Figure 6: Selecting PSFs for each fluorescent channel. As 2 channels were specified, 2 comboboxes are specified - one for each channel._
 
 
-[[images/01_SM_DEC_screenshots/06_PSF_selection.png]
+[[images/01_SM_DEC_screenshots/06_PSF_selection.png]]
 
 _Figure 7: PSF options for each fluorescent channel. A range of PSFs are available, over wavelength (405nm 488nm 546nm 647nm), and resolution (40nm XY, 60nm XY)._
 
