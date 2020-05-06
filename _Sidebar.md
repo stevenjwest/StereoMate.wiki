@@ -25,6 +25,10 @@
 
 ### [StereoMate Threshold Manager](StereoMate-Threshold-Manager)
 
+ [Setup](StereoMate-Threshold-Manager#Setup)
+
+ [Establishing Image Threshold Procedure](StereoMate-Threshold-Manager#Establishing Image Threshold Procedure)
+
 ---
 
 ### [StereoMate Object Manager](StereoMate-Object-Manager)
