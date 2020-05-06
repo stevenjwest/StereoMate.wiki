@@ -33,6 +33,13 @@
 
 ### [StereoMate Object Manager](StereoMate-Object-Manager)
 
+
+ [Setup](StereoMate-Object-Manager#Setup)
+
+ [Assessing Objects](StereoMate-Object-Manager#Assessing-Objects)
+
+ [Setup Object Filter](StereoMate-Object-Manager#Setup-Object-Filter)
+
 ---
 
 ### [StereoMate Analyser](StereoMate-Analyser)
