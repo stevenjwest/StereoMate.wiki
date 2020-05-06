@@ -74,9 +74,13 @@ Once the number of fluorescent channels has been specified, a PSF must be select
 _Figure 6: Selecting PSFs for each fluorescent channel. As 2 channels were specified, 2 comboboxes are specified - one for each channel._
 
 
+[[images/01_SM_DEC_screenshots/06_PSF_selection.png]
+
+_Figure 7: PSF options for each fluorescent channel. A range of PSFs are available, over wavelength (405nm 488nm 546nm 647nm), and resolution (40nm XY, 60nm XY)._
+
 [[images/01_SM_DEC_screenshots/07_PSF_selection_complete.png]]
 
-_Figure 7: Selected PSFs. Take care to select the correct PSF (excitation wavelength, NA, resolution) for each channel.  Once a PSF is selected for each channel, the `OK` button will activate, to return to the main dialog window._
+_Figure 8: Selected PSFs. Take care to select the correct PSF (excitation wavelength, NA, resolution) for each channel.  Once a PSF is selected for each channel, the `OK` button will activate, to return to the main dialog window._
 
 
 Once the PSFs are selected, the plugin is ready to run.  The user may optionally adjust the `Max. Iterations` and the `No. of Threads`:
@@ -90,7 +94,7 @@ Once the inputs are valid, the `Process` button will become active.  Press to ru
 
 [[images/01_SM_DEC_screenshots/08_SM_DEC_ready-to-process.png]]
 
-_Figure 7: Completed StereoMate Deconvolution dialog.  The number of channels and the PSFs have been selected.  The `Process` button is now active, and can be pressed to start the deconvolution._
+_Figure 9: Completed StereoMate Deconvolution dialog.  The number of channels and the PSFs have been selected.  The `Process` button is now active, and can be pressed to start the deconvolution._
 
 
 Once the deconvolution starts, the processing will run in FIJI/ImageJ without any further interactions.  As images are processed, information will be written to the FIJI/ImageJ log window.  This provides a convenient update to its progress.
