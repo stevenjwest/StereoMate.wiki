@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   width="183mm"
+   height="250mm"
+   viewBox="0 0 648.4252 885.82677"
+   id="svg2"
+   version="1.1"
+   inkscape:version="0.91 r13725"
+   sodipodi:docname="PSF.svg">
+  <defs
+     id="defs4" />
+  <sodipodi:namedview
+     id="base"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageopacity="1"
+     inkscape:pageshadow="2"
+     inkscape:zoom="1.4"
+     inkscape:cx="260.29375"
+     inkscape:cy="512.85714"
+     inkscape:document-units="mm"
+     inkscape:current-layer="layer1"
+     showgrid="false"
+     showborder="true"
+     inkscape:showpageshadow="false"
+     inkscape:window-width="1680"
+     inkscape:window-height="952"
+     inkscape:window-x="0"
+     inkscape:window-y="1"
+     inkscape:window-maximized="1" />
+  <metadata
+     id="metadata7">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title></dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(0,-166.53543)">
+    <rect
+       style="opacity:1;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1.2048912;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       id="rect4341"
+       width="618.87384"
+       height="353.12582"
+       x="0.6024456"
+       y="344.30322"
+       inkscape:export-xdpi="173.78"
+       inkscape:export-ydpi="173.78" />
+    <image
+       sodipodi:absref="/Users/stevenwest/git/StereoMate.wiki/images/01_SM_DEC_screenshots/00_488nm_PSF_XY.png"
+       xlink:href="00_488nm_PSF_XY.png"
+       width="283.46457"
+       height="283.46457"
+       preserveAspectRatio="none"
+       style="image-rendering:optimizeQuality"
+       id="image4214"
+       x="21.259842"
+       y="379.13382" />
+    <image
+       sodipodi:absref="/Users/stevenwest/git/StereoMate.wiki/images/01_SM_DEC_screenshots/00_488nm_PSF_XZ.png"
+       xlink:href="00_488nm_PSF_XZ.png"
+       width="283.46457"
+       height="354.33072"
+       preserveAspectRatio="none"
+       style="image-rendering:optimizeQuality"
+       id="image4276"
+       x="325.98425"
+       y="343.70065" />
+    <image
+       sodipodi:absref="/Users/stevenwest/git/StereoMate.wiki/images/01_SM_DEC_screenshots/00_fire_lut.png"
+       xlink:href="00_fire_lut.png"
+       width="318.89764"
+       height="24.913877"
+       preserveAspectRatio="none"
+       style="image-rendering:optimizeQuality;stroke:#ffffff;stroke-opacity:1;stroke-width:10;stroke-miterlimit:4;stroke-dasharray:none"
+       id="image4338"
+       x="3.5433071"
+       y="669.57428" />
+    <rect
+       style="opacity:1;fill:none;fill-opacity:1;fill-rule:nonzero;stroke:#ffffff;stroke-width:0.70866144;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       id="rect4343"
+       width="319.25195"
+       height="25.267323"
+       x="3.3661418"
+       y="669.39801" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:7.5px;line-height:125%;font-family:Sans;-inkscape-font-specification:'Sans Bold';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       x="113.4027"
+       y="664.84808"
+       id="text4345"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan4347"
+         x="113.4027"
+         y="664.84808"
+         style="font-style:normal;font-variant:normal;font-weight:300;font-stretch:normal;font-size:15px;font-family:'Bookman Old Style';-inkscape-font-specification:'Bookman Old Style Light';fill:#ffffff">488nm PSF</tspan></text>
+    <text
+       sodipodi:linespacing="125%"
+       id="text4349"
+       y="360.56238"
+       x="4.1169877"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:7.5px;line-height:125%;font-family:Sans;-inkscape-font-specification:'Sans Bold';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       xml:space="preserve"><tspan
+         style="font-style:normal;font-variant:normal;font-weight:300;font-stretch:normal;font-size:15px;font-family:'Bookman Old Style';-inkscape-font-specification:'Bookman Old Style Light';fill:#ffffff"
+         y="360.56238"
+         x="4.1169877"
+         id="tspan4351"
+         sodipodi:role="line">XY</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:7.5px;line-height:125%;font-family:Sans;-inkscape-font-specification:'Sans Bold';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       x="325.96228"
+       y="360.56238"
+       id="text4353"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan4355"
+         x="325.96228"
+         y="360.56238"
+         style="font-style:normal;font-variant:normal;font-weight:300;font-stretch:normal;font-size:15px;font-family:'Bookman Old Style';-inkscape-font-specification:'Bookman Old Style Light';fill:#ffffff">XZ</tspan></text>
+  </g>
+</svg>
