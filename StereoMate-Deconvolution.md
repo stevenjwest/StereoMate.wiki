@@ -16,6 +16,10 @@ This plugin also contains pre-formed theoretical Point Spread Functions (PSFs) f
 * Immersion, coverglass, mountant RI:  1.518
 
 
+[[images/01_SM_DEC_screenshots/00_PSF.png]]
+
+_FIGURE 1: Example of built-in PSF from StereoMate Deconvolution plugin.  This shows the 488nm excitation PSF in two views: the Z slice with the maximum pixel value (XY) and the Y slice with the maximum pixel value (XZ).  The data has been pseudo-coloured with the displayed look-up table to make the PSFs full structure visible._
+
 The PSFs were built with [PSF Lab](https://www.onemolecule.com), which provide realistic theoretical PSFs for the confocal microscope.  Theoretical PSFs are advantageous in that they provide robust and noise-free data at regions of the PSF where the signal is very low, which is important for accurate deconvolution.  It is extremely difficult to build reliable and low-noise experimental PSFs by imaging small fluorescent beads (mainly because smaller beads are very dim, hard to image, bleach easily, and then many beads need to be aligned and averaged to form a PSF), and so it is recommended to utilise the convenience of these pre-made built-in PSFs.  However, the PSFs only model the excitation wavelength, and therefore will never fully reconstruct a fluorescent signal - and this fact is likely to cause more error than any slight mis-match in certain acquisition settings (wavelength, NA, light path RI).
 
 The confocal image stacks must be appropriately sampled for deconvolution to work.  The Nyquist Rate for 405nm excitation is 40x40x100nm XYZ resolution, and for four-colour imaging (405nm 488nm 546nm 647nm excitation) this resolution must be used.  Some argue that the [Nyquist Rate can be eased for confocal microscopy](https://svi.nl/NyquistRate#Confocal_case), and for this purpose the PSFs are also presented at 60x60x100nm XYZ resolution.  It is important to always use the same resolution in the confocal image stack as the PSF used for deconvolution.
