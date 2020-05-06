@@ -28,3 +28,7 @@
 ---
 
 ### [StereoMate Analyser](StereoMate-Analyser)
+
+---
+
+### [StereoMate Settings](StereoMate-Settings)
