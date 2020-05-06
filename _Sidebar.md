@@ -13,10 +13,10 @@
 
  [Setup](StereoMate-Deconvolution#Setup)
 
- [StereoMate ROI Manager](StereoMate-ROI-Manager)
+### [StereoMate ROI Manager](StereoMate-ROI-Manager)
 
- [StereoMate Threshold Manager](StereoMate-Threshold-Manager)
+### [StereoMate Threshold Manager](StereoMate-Threshold-Manager)
 
- [StereoMate Object Manager](StereoMate-Object-Manager)
+### [StereoMate Object Manager](StereoMate-Object-Manager)
 
- [StereoMate Analyser](StereoMate-Analyser)
+### [StereoMate Analyser](StereoMate-Analyser)
