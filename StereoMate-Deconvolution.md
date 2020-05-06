@@ -98,7 +98,7 @@ Once the deconvolution starts, the processing will run in FIJI/ImageJ without an
 
 [[images/01_SM_DEC_screenshots/10_DEC_log_small.png]]
 
-_Figure 10: StereoMate Deconvolution log.  ._
+_Figure 10: StereoMate Deconvolution log._
 
 
 The StereoMate Deconvolution plugin settings can be configured in the StereoMate Settings plugin.  This can be accessed through the FIJI/ImageJ menu:
@@ -109,7 +109,7 @@ The StereoMate Deconvolution settings can be edited on the `SM Deconvolution` ta
 
 [[images/01_SM_DEC_screenshots/09_SM_DEC_options.png]]
 
-_Figure 11: StereoMate Deconvolution log.  ._
+_Figure 11: StereoMate Deconvolution settings.  Access these from the `SM Settings` plugin, under the SM Deconvolution TAB._
 
 
 Details of configuring these options can be found on [the Parallel Iterative Deconvolution page](https://imagej.net/Parallel_Iterative_Deconvolution).  The default settings have been found to be optimal for confocal stacks and the built-in PSFs.
