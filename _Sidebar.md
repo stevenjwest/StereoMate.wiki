@@ -9,7 +9,7 @@
 
 # StereoMate Plugins	
 
-###[StereoMate Deconvolution](StereoMate-Deconvolution)
+### [StereoMate Deconvolution](StereoMate-Deconvolution)
 
  [Setup](StereoMate-Deconvolution#Setup)
 
