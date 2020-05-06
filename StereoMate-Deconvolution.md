@@ -35,7 +35,11 @@ The key message here is that the **deconvolution will not be perfect, but it wil
 
 ## Setup:
 
-The StereoMate Deconvolution plugin is activated in FIJI/ImageJ through the menu: `plugins/StereoMate/SM Deconvolution`.  This will bring up the initial dialog window:
+The StereoMate Deconvolution plugin is activated in FIJI/ImageJ through the menu: 
+
+`plugins/StereoMate/SM Deconvolution`
+
+This will bring up the initial dialog window:
 
 [[images/01_SM_DEC_screenshots/01_initial_dialog.png]]
 
