@@ -101,6 +101,11 @@ Once the deconvolution starts, the processing will run in FIJI/ImageJ without an
 _Figure 10: StereoMate Deconvolution log.  ._
 
 
+[[images/01_SM_DEC_screenshots/10_DEC_log_small.png]]
+
+_Figure 10: StereoMate Deconvolution log.  ._
+
+
 The StereoMate Deconvolution plugin settings can be configured in the StereoMate Settings plugin.  This can be accessed through the FIJI/ImageJ menu:
 
 `Plugins > StereoMate > SM Settings`
