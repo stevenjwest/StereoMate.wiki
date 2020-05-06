@@ -18,7 +18,7 @@ This plugin also contains pre-formed theoretical Point Spread Functions (PSFs) f
 
 [[images/01_SM_DEC_screenshots/00_PSF.png]]
 
-_FIGURE 1: Example of built-in PSF from StereoMate Deconvolution plugin.  This shows the 488nm excitation PSF in two views: the Z slice with the maximum pixel value (XY) and the Y slice with the maximum pixel value (XZ).  The data has been pseudo-coloured with the displayed look-up table to make the PSFs full structure visible._
+_Figure 1: Example of built-in PSF from StereoMate Deconvolution plugin.  This shows the 488nm excitation PSF in two views: the Z slice with the maximum pixel value (XY) and the Y slice with the maximum pixel value (XZ).  The data has been pseudo-coloured with the displayed look-up table to make the PSFs full structure visible._
 
 The PSFs were built with [PSF Lab](https://www.onemolecule.com), which provide realistic theoretical PSFs for the confocal microscope.  Theoretical PSFs are advantageous in that they provide robust and noise-free data at regions of the PSF where the signal is very low, which is important for accurate deconvolution.  It is extremely difficult to build reliable and low-noise experimental PSFs by imaging small fluorescent beads (mainly because smaller beads are very dim, hard to image, bleach easily, and then many beads need to be aligned and averaged to form a PSF), and so it is **recommended to utilise these built-in PSFs**.  However, the PSFs only model the excitation wavelength, and therefore will never fully reconstruct a fluorescent signal - and this fact is likely to cause more error than any slight mis-match in certain acquisition settings (wavelength, NA, light path RI).
 
@@ -43,10 +43,10 @@ This will bring up the initial dialog window:
 
 [[images/01_SM_DEC_screenshots/01_initial_dialog.png]]
 
-_FIGURE 2: The StereoMate Deconvolution initial dialog window.  This provides a file selector for the user to select an input directory and set their output directory (see [File System Structure]()).  The user must also specify how many fluorescent channels exist in the image stacks, and then select appropriate PSFs for each via the PSF button.  Finally, the User can select the number of iterations and threads - these are set to optimal values for the system.  The `Process` button will become active when the inputs are set to valid values._
+_Figure 2: The StereoMate Deconvolution initial dialog window.  This provides a file selector for the user to select an input directory and set their output directory (see [File System Structure]()).  The user must also specify how many fluorescent channels exist in the image stacks, and then select appropriate PSFs for each via the PSF button.  Finally, the User can select the number of iterations and threads - these are set to optimal values for the system.  The `Process` button will become active when the inputs are set to valid values._
 
 First, the user must select an input directory containing the confocal image stacks for deconvolution via the file selector.  Once selected, details of this directory's structure are given on the right text box, its path is displayed in the combo box, and an output directory name is automatically generated.
 
 [[images/01_SM_DEC_screenshots/02_data_selection.png]]
 
-_FIGURE 3: Data input selection.    This provides a file selector for the user to select an input directory and set their output directory (see [File System Structure]()).  The user must also specify how many fluorescent channels exist in the image stacks, and then select appropriate PSFs for each via the PSF button.  Finally, the User can select the number of iterations and threads - these are set to optimal values for the system.  The `Process` button will become active when the inputs are set to valid values._
+_Figure 3: Data input selection.  Once an input directory is set, the directory's structural information is given in the right textbook (this directory is "compound" [it has sub-directories inside], and has a minimum depth to files of 2 directories, and a maximum depth to files of 2 directories). The `Constrain:` checkbox becomes active, allowing the restriction of the processing to a certain sub-directory.  The Output directory name is automatically generated, prefixed with a number to order it, and suffixed with `_DEC` to indicate what data the directory contains._
