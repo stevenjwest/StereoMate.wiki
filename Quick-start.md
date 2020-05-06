@@ -1,4 +1,4 @@
-# Welcome to StereoMate
+# Welcome to StereoMate!
 
 Here is a Quick Start guide:
 
