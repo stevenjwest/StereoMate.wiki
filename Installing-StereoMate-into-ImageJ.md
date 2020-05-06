@@ -1,6 +1,11 @@
 StereoMate can be installed into ImageJ either through the FIJI/ImageJ Update Site (recommended), or by building from the GitHub source code.
 
 
+Once installed, the StereoMate plugins can be found under the menu:  
+
+`Plugins > StereoMate`
+
+
 ## Installing StereoMate through FIJI/ImageJ Update Site
 
 This is the recommended route for users/non-developers, as this involves no compilation or dependency handling.
