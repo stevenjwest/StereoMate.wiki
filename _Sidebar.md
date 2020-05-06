@@ -27,7 +27,7 @@
 
  [Setup](StereoMate-Threshold-Manager#Setup)
 
- [Establishing Image Threshold Procedure](StereoMate-Threshold-Manager#Establishing Image Threshold Procedure)
+ [Establishing Image Threshold Procedure](StereoMate-Threshold-Manager#Establishing-Image-Threshold-Procedure)
 
 ---
 
