@@ -1,0 +1,1 @@
+StereoMate Analyser plugin
