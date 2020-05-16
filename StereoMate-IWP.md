@@ -1,0 +1,1 @@
+StereoMate Image Window.
