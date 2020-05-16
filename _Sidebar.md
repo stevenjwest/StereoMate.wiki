@@ -6,7 +6,7 @@
 
 ### [File Structure](StereoMate-File-System-Structure-and-Data-Input)
 
-### [StereoMate Image Window](StereoMate-IWP)
+### [StereoMate Image Window](StereoMate-Image-Window-with-Panel)
 
 
 # StereoMate Plugins	
