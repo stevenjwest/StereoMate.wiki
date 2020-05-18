@@ -1,6 +1,39 @@
 The StereoMate Deconvolution plugin uses the [Parallel Iterative Deconvolution](https://github.com/stevenjwest/iterativedeconv) algorithm written by Piotr Wendykier, based on an earlier non-parallel implementation called [Iterative Deconvolution 3D](https://www.optinav.info/Iterative-Deconvolve-3D.htm) by Peter Dougherty at Opti Nav.
 
 
+## Overview:
+
+Start the StereoMate Deconvolution plugin:
+
+`plugins > StereoMate > SM Deconvolution`
+
+Setup:
+
+[[images/01_SM_DEC_screenshots/SM_DEC_dialog_650x462.gif]]
+
+Setup StereoMate Deconvolution: 
+
+* First select the input directory with the [File Selector](https://github.com/stevenjwest/StereoMate/wiki/StereoMate-File-System-Structure-and-Data-Input) - here 00_DATA directory is selected.  
+
+    + OPTIONALLY constrain the input to a sub-directory - here to C_x63_NYQ (note the output directory name is set based on the input directory name).  
+
+* Choose the number of channels the input images have; this must match the input images exactly.  
+
+    + Input images in this example contain a green and a red channel, so two channels are selected.  
+
+* Select appropriate PSFs for each channel - PSFs are available in two resolutions, and for blue, green, red and far red fluorescence signal.  
+
+    + Input images in this example were acquired at 40x40x100nm resolution and with Ch1 green (488nm) and Ch2 red (546nm), and so the respective PSFs are selected for each channel.
+
+* OPTIONALLY adjust the Max. Iterations or No. of Threads.  
+
+    + These are already set for optimal performance on the current system.
+
+* Press PROCESS to begin deconvolution.
+
+    + Deconvolution processing is non-interactive, and runs in the ImageJ program.  A log of the processing will appear, and will indicate when the deconvolution is complete.
+
+
 ## Built-in Point Spread Functions
 
 This plugin also contains pre-formed theoretical Point Spread Functions (PSFs) for the confocal microscope.  Currently, only excitation PSFs for the oil-immersion 1.4NA objective exist, with the following properties:
@@ -37,11 +70,6 @@ The StereoMate Deconvolution plugin is activated in FIJI/ImageJ through the menu
 `plugins > StereoMate > SM Deconvolution`
 
 This will bring up the initial dialog window:
-
-[[images/01_SM_DEC_screenshots/SM_DEC_dialog_650x462.gif]]
-
-_Figure 2: Setting up StereoMate Deconvolution._
-
 
 [[images/01_SM_DEC_screenshots/01_initial_dialog.png]]
 
