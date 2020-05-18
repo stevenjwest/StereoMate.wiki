@@ -38,6 +38,11 @@ The StereoMate Deconvolution plugin is activated in FIJI/ImageJ through the menu
 
 This will bring up the initial dialog window:
 
+[[images/01_SM_DEC_screenshots/SM_DEC_dialog_650x462.gif]]
+
+_Figure 2: Setting up StereoMate Deconvolution._
+
+
 [[images/01_SM_DEC_screenshots/01_initial_dialog.png]]
 
 _Figure 2: The StereoMate Deconvolution initial dialog window.  This provides a file selector for the user to select an input directory and set their output directory (see [File System Structure](https://github.com/stevenjwest/StereoMate/wiki/StereoMate-File-System-Structure-and-Data-Input)).  The user must also specify how many fluorescent channels exist in the image stacks, and then select appropriate PSFs for each via the PSF button.  Finally, the User can select the number of iterations and threads - these are set to optimal values for the system.  The `Process` button will become active when the inputs are set to valid values._
