@@ -25,7 +25,7 @@ For deconvolution of confocal image stacks.  Images must be acquired at NYQUIST 
 
 ### Setup:
 
-[[images/01_SM_DEC_screenshots/SM_DEC_dialog_650x462.gif]]
+[[images/01_SM_DEC_screenshots/SM_DEC_dialog_712x480.gif]]
 
 1. Select directory input containing the high resolution confocal stacks for deconvolution - the output directory is automatically set, and can be edited.
 2. Select the number of channels in each image - and select PSFs for each channel.
