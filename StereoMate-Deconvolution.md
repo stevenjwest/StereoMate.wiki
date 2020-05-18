@@ -9,7 +9,7 @@ Start the StereoMate Deconvolution plugin:
 
 Setup:
 
-[[images/01_SM_DEC_screenshots/SM_DEC_dialog_650x462.gif]]
+[[images/01_SM_DEC_screenshots/SM_DEC_dialog_712x480.gif]]
 
 Setup StereoMate Deconvolution: 
 
