@@ -13,6 +13,8 @@
 
 ### [StereoMate Deconvolution](StereoMate-Deconvolution)
 
+ [Built-in PSFs](StereoMate-Deconvolution#Built-in-Point-Spread-Functions)
+
  [Setup](StereoMate-Deconvolution#Setup)
 
 ---
