@@ -2,6 +2,8 @@
 
 ### [Quick start](Quick-start)
 
+ (SM Deconvolution)[Quick-start#StereoMate-Deconvolution)
+
 ### [Installation](Installing-StereoMate-into-ImageJ)
 
 ### [File Structure](StereoMate-File-System-Structure-and-Data-Input)
