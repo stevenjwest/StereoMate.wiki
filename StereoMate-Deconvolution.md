@@ -25,14 +25,15 @@ Setup StereoMate Deconvolution:
 
     + Input images in this example were acquired at 40x40x100nm resolution and with Ch1 green (488nm) and Ch2 red (546nm), and so the respective PSFs are selected for each channel.
 
-* OPTIONALLY adjust the Max. Iterations or No. of Threads.  
+* OPTIONALLY adjust the `Max. Iterations` and `No. of Threads`.  
 
     + These are already set for optimal performance on the current system.
 
-* Press PROCESS to begin deconvolution.
+* Press `PROCESS` to begin deconvolution.
 
     + Deconvolution processing is non-interactive, and runs in the ImageJ program.  A log of the processing will appear, and will indicate when the deconvolution is complete.
 
+See below for more details on the plugin and its setup.
 
 ## Built-in Point Spread Functions
 
