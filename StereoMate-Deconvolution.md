@@ -13,9 +13,9 @@ Setup:
 
 Setup StereoMate Deconvolution: 
 
-* First select the input directory with the [File Selector](https://github.com/stevenjwest/StereoMate/wiki/StereoMate-File-System-Structure-and-Data-Input) - here 00_DATA directory is selected.  
+* First select the input directory with the [File Selector](https://github.com/stevenjwest/StereoMate/wiki/StereoMate-File-System-Structure-and-Data-Input) - here `00_DATA/` directory is selected.  
 
-    + OPTIONALLY constrain the input to a sub-directory - here to C_x63_NYQ (note the output directory name is set based on the input directory name).  
+    + OPTIONALLY constrain the input to a sub-directory - here to `C_x63_NYQ/` (note the output directory name is set based on the input directory name).  
 
 * Choose the number of channels the input images have; this must match the input images exactly.  
 
