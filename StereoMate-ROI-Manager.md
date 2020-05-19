@@ -1,9 +1,9 @@
 The StereoMate ROI Manager plugin provides an interface for users to define Regions of Interest on input images.  User-defined ROIs can be used to assess objects by region.
 
 
-## Overview
+### Setup
 
-Start the ROI Manager plugin:
+Setup of the ROI Manager plugin only requires the selection of input data.  The StereoMate ROI Manager plugin is activated in FIJI/ImageJ through the menu:
 
 `Plugins > StereoMate > ROI Manager`
 
@@ -31,23 +31,21 @@ This presents the initial dialog:
 
     + Once valid values are set to the File Selector(s), the `PROCESS` button becomes active.
 
+
+### ROI Delineation
+
 Once the PROCESSING begins, each image is opened in turn for ROI Delineation:
 
 [[images/02_SM_ROI_Manager/SM_ROI_Manager_delineation.gif]]
 
 
 
-See below for more details on the plugin and its setup.
 
 
-### Setup
 
-Setup of the ROI Manager plugin only requires the selection of input data.  The StereoMate ROI Manager plugin is activated in FIJI/ImageJ through the menu:
 
-`Plugins > StereoMate > ROI Manager`
+## Calibration
 
-This will bring up the initial dialog window:
-
-### ROI Delineation
+Calibration details.
 
 
