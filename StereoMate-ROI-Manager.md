@@ -1,13 +1,13 @@
 The StereoMate ROI Manager plugin provides an interface for users to define Regions of Interest on input images.  User-defined ROIs can be used to assess objects by region.
 
 
-### Overview
+## Overview
 
 Start the ROI Manager plugin:
 
 `Plugins > StereoMate > SM ROI Manager`
 
-The presents the initial dialog:
+This presents the initial dialog:
 
 [[images/02_SM_ROI_Manager/SM_ROI_Manager_dialog_682x438.gif]]
 
