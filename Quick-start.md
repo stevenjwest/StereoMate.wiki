@@ -39,6 +39,8 @@ For defining Regions of Interest in input images.  Will enable assessment of the
 
 ### Setup:
 
+[[images/02_SM_ROI_Manager/SM_ROI_Manager_dialog_682x438.gif]]
+
 1. Select directory input containing the confocal images for ROI selection - the output directory is automatically set, and can be edited. 
 2. OPTIONALLY check and select Calibration Images - to use if reference image slices with anatomical information were taken along with image stacks.  See Plugin for more details.
 3. Press `Process`.
