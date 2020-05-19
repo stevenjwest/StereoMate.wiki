@@ -5,13 +5,12 @@ The StereoMate Deconvolution plugin uses the [Parallel Iterative Deconvolution](
 
 Start the StereoMate Deconvolution plugin:
 
-`plugins > StereoMate > SM Deconvolution`
+`Plugins > StereoMate > SM Deconvolution`
 
-Setup:
+This presents the initial dialog:
 
 [[images/01_SM_DEC_screenshots/SM_DEC_dialog_712x480.gif]]
 
-Setup StereoMate Deconvolution: 
 
 * First select the input directory with the [File Selector](https://github.com/stevenjwest/StereoMate/wiki/StereoMate-File-System-Structure-and-Data-Input) - here `00_DATA/` directory is selected.  
 
