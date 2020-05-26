@@ -33,6 +33,8 @@
 
  [ROI Selection](StereoMate-ROI-Manager#ROI-Selection)
 
+ [Calibration Images](StereoMate-ROI-Manager#Calibration-Images)
+
 ---
 
 ### [StereoMate Threshold Manager](StereoMate-Threshold-Manager)
