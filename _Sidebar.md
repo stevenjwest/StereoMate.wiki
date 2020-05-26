@@ -31,7 +31,7 @@
 
  [Setup](StereoMate-ROI-Manager#Setup)
 
- [ROI Delineation](StereoMate-ROI-Manager#ROI-Delineation)
+ [ROI Selection](StereoMate-ROI-Manager#ROI-Selection)
 
 ---
 
