@@ -1,4 +1,4 @@
-The StereoMate ROI Manager plugin provides an interface for users to define Regions of Interest on input images.  User-defined ROIs can be used to assess objects by region.
+The StereoMate ROI Manager plugin provides an interface for users to define Regions of Interest (ROIs) on input images.  User-defined ROIs can be used to assess objects by region in the StereoMate Analyser plugin.
 
 
 ### Setup
@@ -54,20 +54,20 @@ Once complete, the ROIs are saved to the ROI Manager output directory.
     + The SEGMENTED Selection Tool - demonstrated in the above animation, drawing a horizontal line ROI Boundary.
 
 
-* If an ROI boundary **exists entirely within the image**, often the ROI boundary must be sealed to form the enclosed ROI and allow correct ROI selection with the Wand tool.  ROI boundaries can be connected end-to-end with the Roi Linker tool button:
+* If an ROI boundary **exists entirely within the image**, often the ROI boundary must be sealed to form the enclosed ROI and allow correct ROI selection with the Wand tool.  ROI boundaries can be connected end-to-end with the ROI Linker tool button:
 
-    + This links the start and end of a sketched ROI boundary to form a connected boundary.
+    + This links the start and end of a sketched ROI boundary to form a continuous boundary.
 
-    + This is used to sketch ROI boundaries that do not touch the image edge.
+    + This is used to draw internal ROI boundaries that do not touch the image edge.
 
     + This is demonstrated in the animation above with the connection of the FREEHAND oval ROI selection.
 
 
-* If an ROI boundary **reaches the image edge**, often the ROI boundary must be extended to the edge, to form the enclosed ROI, and allow correct ROI selection with the Wand tool.  ROI Boundaries that reach the image edge can be extended to the edge boundary with the Roi Extender tool button:
+* If an ROI boundary **reaches the image edge**, often the ROI boundary must be extended to the edge, to form the enclosed ROI, and allow correct ROI selection with the Wand tool.  ROI Boundaries that reach the image edge can be extended to the edge boundary with the ROI Extender tool button:
 
-    + This links the start and end of a sketched ROI boundary to the nearest image edge.
+    + This links the start and end of an ROI boundary to the nearest image edge.
 
-    + This is used to sketch ROI boundaries that touch the image edge.
+    + This is used to ensure ROI boundaries touch the image edge.
 
     + This is demonstrated in the animation above with with extension of the SEGMENTED horizontal line ROI selection.
 
@@ -83,22 +83,22 @@ Once complete, the ROIs are saved to the ROI Manager output directory.
 
     + The Roi Extender tool button is used to extend each horizontal line ROI boundary to the image edges.
 
-    + Once each ROI boundary has been sketched and extended, it is added to the ROI Store, by pressing the (+) Button.
+    + Once each ROI boundary has been drawn and extended, it is added to the ROI Store, by pressing the (+) Button.
 
 
-* The **ROI Store** can be used to manage sketched ROI boundaries and ROIs:
+* The **ROI Store** can be used to manage drawn ROI boundaries and ROIs:
 
-    + The `(+)` button will add the currently sketched ROI.
+    + The `(+)` button will add the currently drawn ROI.
 
     + The `(-)` button will remove the currently selected ROI.
 
     + The `(<<)` and `(>>)` buttons will move the selected ROI forward or backward through the selection.
 
-    + Note:  Yellow lines are sketches, white lines are added ROI boundaries and blue lines are selected ROI boundaries.
+    + Note:  Yellow lines are drawn ROI boundaries, white lines are added ROI boundaries and blue lines are selected ROI boundaries.
 
         - To un-select an ROI boundary, click the left-mouse button on the image canvas: this is necessary to draw the next ROI boundary.
 
-* Once all ROI boundaries have been added, press the Enter Button - this will move to the next step - ROI Selection.
+* Once all ROI boundaries have been added, press the Next Button to the right of the image window - this will move to the next step - ROI Selection.
 
 * ROI Selection is performed with the Wand tool:
 
@@ -110,7 +110,7 @@ Once complete, the ROIs are saved to the ROI Manager output directory.
 
         - See above (ROI Store) for details on how to manage ROIs.
 
-* Once all ROIs have been selected and added to the ROI Store, press the Enter button - this will close the image window, and save the selected ROIs to a file in the output directory:
+* Once all ROIs have been selected and added to the ROI Store, press the Next button - this will close the image window, and save the selected ROIs to a file in the output directory:
 
     + This file is given the same name as the input image.
 
@@ -124,11 +124,11 @@ Once complete, the ROIs are saved to the ROI Manager output directory.
 
 It is often desirable to have anatomical markers included within the image stacks to determine tissue region borders.  However, including anatomical markers in full z stacks will consume extra imaging time and data storage space.  Therefore, one solution is to acquire one or a small number of full resolution z slices from the tissue containing the anatomical marker for ROI selection (the *reference image*), and then acquire in the same location a full z stack containing only the object markers for analysis (the *image stack*).
 
-A second problem arises with this setup.  In theory the reference image and image stack should always overlap perfectly in XY, but in practice, if they are tile scans and are stitched together using an [image stitching algorithm](https://en.wikipedia.org/wiki/Image_stitching#Image_stitching_algorithms), often the image widths and heights will be slightly different.  
+A second problem arises with this setup.  In theory the reference image and image stack should always overlap perfectly in XY, but in practice, if they are tile scans and are stitched together using an [image stitching algorithm](https://en.wikipedia.org/wiki/Image_stitching#Image_stitching_algorithms), often the image widths and heights will be slightly different, due to the stitching process.
 
-This causes a problem with ROI Selection - if the ROIs are selected in the reference image, and this image is smaller in XY than the image stack, any ROI regions that contact the right or bottom edges will not reach these edges in the image stack.  The ROIs will then be interpreted by the Stereological Filter as ending in the image, and this will significantly impact on stereological assessment.  This is overcome by ensuring the reference image is the same width and height as the image stack.
+This causes a problem with ROI Selection - if the ROIs are selected in the reference image, and this image is smaller in XY than the image stack, any ROI regions that contact the right or bottom edges in the reference image will not reach these edges in the image stack.  The ROIs will then be interpreted by the Stereological Filter as ending in the image, and this will significantly impact on automated stereological assessment.  This is overcome by ensuring the reference image is the same width and height as the image stack.
 
-Therefore, to ensure ROIs selected from the reference image data are valid for the image stack, each reference image can be CALIBRATED to each corresponding image stack by resizing it in width and height.  This is performed by checking the `Use Calibration Image(s):` checkbox, and selecting the image stack directory from the file system.
+Therefore, to ensure ROIs selected from the reference image data are valid for the image stack, each reference image can be CALIBRATED to each corresponding image stack by resizing its width and height.  This is performed by selecting the `Use Calibration Image(s):` checkbox, and choosing the image stack directory from the file system.
 
 The reference image directory and image stack directory must have the same number of files, and each corresponding reference
 image and image stack must have the same file name for this processing to work.
