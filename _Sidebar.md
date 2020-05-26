@@ -4,6 +4,10 @@
 
  [SM Deconvolution](Quick-start#StereoMate-Deconvolution)
 
+ [SM ROI Manager](Quick-start#StereoMate-ROI-Manager)
+
+ [SM Threshold Manager](Quick-start#StereoMate-Threshold-Manager)
+
 ### [Installation](Installing-StereoMate-into-ImageJ)
 
 ### [File Structure](StereoMate-File-System-Structure-and-Data-Input)
