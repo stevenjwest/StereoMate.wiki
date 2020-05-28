@@ -28,6 +28,11 @@
 ---
 
 ### [StereoMate Crop Stacks](StereoMate-Crop-Stacks)
+
+ [Overview](StereoMate-Crop-Stacks#Overview)
+
+ [Overview](StereoMate-Crop-Stacks#Tile-Stitching-Artefact)
+
 ---
 
 ### [StereoMate ROI Manager](StereoMate-ROI-Manager)
