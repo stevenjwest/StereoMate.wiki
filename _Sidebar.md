@@ -27,6 +27,9 @@
 
 ---
 
+### [StereoMate Crop Stacks](StereoMate-Crop-Stacks)
+---
+
 ### [StereoMate ROI Manager](StereoMate-ROI-Manager)
 
  [Setup](StereoMate-ROI-Manager#Setup)
