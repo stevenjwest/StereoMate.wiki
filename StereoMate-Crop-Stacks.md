@@ -47,7 +47,7 @@ When acquiring image stacks at high resolution (such as for deconvolution), ofte
 
 [[images/01_SM_Crop_Stacks/SM_Crop_Stacks_tile_stitch-artefact.png]]
 
-_Example of mis-alignment of the z stack during image stitching.  Here, the left tiles align with the right tiles with an offset of two tiles, resulting in a larger z stack, and blank tiles appearing at the top and bottom of the image._
+_Example of mis-alignment of the z stack during image stitching.  This schematic represents two sets of adjacent tile scans (pink rectangles), viewed from the side of the Z stack (Z plane is the vertical plane.  Here, the left tiles align with the right tiles with an offset of two tiles, resulting in a larger z stack in the stitched image, and blank tiles appearing at the top and bottom of the image._
 
 This artefact must be removed from the z stacks for proper stereological processing with StereoMate:  The key problem is objects which otherwise would be seen to touch the top/bottom edge of the images, due to the blank tile(s) introduced into the z stack, will now end abruptly before reaching the image edge.  This will significantly impact on the stereological filtering of objects.
 
