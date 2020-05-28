@@ -30,7 +30,11 @@ This presents the initial dialog:
 
 * Press `PROCESS` to begin deconvolution.
 
-    + Deconvolution processing is non-interactive, and runs in the ImageJ program.  A log of the processing will appear, and will indicate when the deconvolution is complete.
+    + Deconvolution processing is non-interactive, and runs in the ImageJ program.  
+
+    + A log of the processing will appear, and will indicate when the deconvolution is complete.
+
+    + A copy of the deconvolution settings and all log information is written to the output directory in a file named `deconvolution_log.txt`, for future reference.
 
 See below for more details on the plugin and its setup.
 
