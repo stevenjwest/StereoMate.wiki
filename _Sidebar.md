@@ -31,7 +31,7 @@
 
  [Overview](StereoMate-Crop-Stacks#Overview)
 
- [Overview](StereoMate-Crop-Stacks#Tile-Stitching-Artefact)
+ [Tile Stitching Artefact](StereoMate-Crop-Stacks#Tile-Stitching-Artefact)
 
 ---
 
