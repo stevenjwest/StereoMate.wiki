@@ -1,6 +1,6 @@
 The StereoMate Deconvolution plugin uses the [Parallel Iterative Deconvolution](https://github.com/stevenjwest/iterativedeconv) algorithm written by Piotr Wendykier, based on an earlier non-parallel implementation called [Iterative Deconvolution 3D](https://www.optinav.info/Iterative-Deconvolve-3D.htm) by Peter Dougherty at Opti Nav.
 
-First, an [overview](Overview) of the plugin is given, then a description of the plugin's [built-in PSFs](Built-in-Point-Spread-Functions) provided, followed by a detailed description of plugin [setup](Setup)
+First, an [overview](StereoMate-Deconvolution#Overview) of the plugin is given, then a description of the plugin's [built-in PSFs](StereoMate-Deconvolution#Built-in-Point-Spread-Functions) provided, followed by a detailed description of plugin [setup](StereoMate-Deconvolution#Setup)
 
 
 ## Overview
