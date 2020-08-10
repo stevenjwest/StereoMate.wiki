@@ -10,7 +10,7 @@ The StereoMate Image Window is invoked with interactive plugins, where the user 
 
 [[images/00_IWP/IWP_zoom_scroll_600x338.gif]]
 
-Image Window - Examples of zoom and scroll functions.
+*Image Window - Examples of zoom and scroll functions.*
 
 
 Below the Image Panel is the Tool Panel.  This contains a set of common tools for all images, followed by tools specific to the current plugin.  Common tools include **Channel Navigation** and **Slice Navigation**.
@@ -21,7 +21,7 @@ Any image possessing more than one channel will have a Channel Navigation tool. 
 
 [[images/00_IWP/IWP_channels_600x338.gif]]
 
-Image Window - Example of channel navigation.
+*Image Window - Example of channel navigation.*
 
 
 ## Slice Navigation
@@ -40,7 +40,7 @@ The Slice Navigation tool has two boxes - indicating the `First Slice` and `Last
 
 [[images/00_IWP/IWP_slices_600x340.gif]]
 
-Image Window - Example of slice navigation.
+*Image Window - Example of slice navigation.*
 
 
 The remainder of the Tool Panel is filled with plugin-specific tools, which are explained under each plugin section:  Roi Manager, Threshold Manager, Object Manager.
