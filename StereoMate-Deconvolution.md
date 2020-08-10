@@ -1,5 +1,7 @@
 The StereoMate Deconvolution plugin uses the [Parallel Iterative Deconvolution](https://github.com/stevenjwest/iterativedeconv) algorithm written by Piotr Wendykier, based on an earlier non-parallel implementation called [Iterative Deconvolution 3D](https://www.optinav.info/Iterative-Deconvolve-3D.htm) by Peter Dougherty at Opti Nav.
 
+First, an [overview](Overview) of the plugin is given, then a description of the plugin's [built-in PSFs](Built-in-Point-Spread-Functions) provided, followed by a detailed description of plugin [setup](Setup)
+
 
 ## Overview
 
@@ -67,8 +69,10 @@ If the excitation wavelength is not perfectly aligned with the ones listed here 
 
 The key message here is that the **deconvolution will not be perfect, but it will significantly improve signal to noise**, in appropriately sampled images, even if the RI, wavelength, or NA are only slightly out.
 
+## Setup
 
-## ImageJ Memory
+
+### ImageJ Memory
 
 
 Deconvolution is a memory-intensive image processing technique, therefore it is recommended to set ImageJ to utilise the maximum amount of RAM in your computer system as possible.
@@ -81,8 +85,7 @@ Deconvolution is a memory-intensive image processing technique, therefore it is 
 
         - E.g. for 8 GB RAM system, set to 7000 MB
 
-
-## Setup:
+### Running SM Deconvolution
 
 The StereoMate Deconvolution plugin is activated in FIJI/ImageJ through the menu: 
 
