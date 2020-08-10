@@ -3,7 +3,7 @@ The StereoMate Deconvolution plugin uses the [Parallel Iterative Deconvolution](
 
 ## Overview
 
-Start the StereoMate Deconvolution plugin:
+Start the StereoMate Deconvolution plugin, in ImageJ:
 
 `Plugins > StereoMate > SM Deconvolution`
 
@@ -12,15 +12,15 @@ This presents the initial dialog:
 [[images/01_SM_DEC_screenshots/SM_DEC_dialog_712x480.gif]]
 
 
-* First select the input directory with the [File Selector](https://github.com/stevenjwest/StereoMate/wiki/StereoMate-File-System-Structure-and-Data-Input) - here `00_DATA/` directory is selected.  
+* First **select the input directory** with the [File Selector](https://github.com/stevenjwest/StereoMate/wiki/StereoMate-File-System-Structure-and-Data-Input) - here `00_DATA/` directory is selected.  
 
-    + OPTIONALLY constrain the input to a sub-directory - here to `C_x63_NYQ/` (note the output directory name is set based on the input directory name).  
+    + OPTIONALLY **constrain the input** to a sub-directory - here to `C_x63_NYQ/` (note the output directory name is set based on the input directory name).  
 
-* Choose the number of channels the input images have; this must match the input images exactly.  
+* Choose the **number of channels** the input images have; this must match the input images exactly.  
 
     + Input images in this example contain a green and a red channel, so two channels are selected.  
 
-* Select appropriate PSFs for each channel - PSFs are available in two resolutions, and for blue, green, red and far red fluorescence signal.  
+* Select **appropriate PSFs** for each channel - PSFs are available in two resolutions, and for blue, green, red and far red fluorescence signal.  
 
     + Input images in this example were acquired at 40x40x100nm resolution and with Ch1 green (488nm) and Ch2 red (546nm), and so the respective PSFs are selected for each channel.
 
@@ -30,13 +30,14 @@ This presents the initial dialog:
 
 * Press `PROCESS` to begin deconvolution.
 
-    + Deconvolution processing is non-interactive, and runs in the ImageJ program.  
+    + Deconvolution processing is non-interactive, and runs headless within the ImageJ program.  
 
-    + A log of the processing will appear, and will indicate when the deconvolution is complete.
+    + A log of the deconvolution processing will appear, and will indicate when the deconvolution is complete.
 
     + A copy of the deconvolution settings and all log information is written to the output directory in a file named `deconvolution_log.txt`, for future reference.
 
-See below for more details on the plugin and its setup.
+See below for a more detailed description of the plugin and its setup.
+
 
 ## Built-in Point Spread Functions
 
@@ -54,17 +55,31 @@ This plugin also contains pre-formed theoretical Point Spread Functions (PSFs) f
 
 _Figure 1: Example of built-in PSF from StereoMate Deconvolution plugin.  This shows the 488nm excitation PSF in two views: the Z slice with the maximum pixel value (XY) and the Y slice with the maximum pixel value (XZ).  The data has been pseudo-coloured with the displayed look-up table to make the PSFs full structure visible._
 
-The PSFs were built with [PSF Lab](https://www.onemolecule.com), which provide realistic theoretical PSFs for the confocal microscope.  Theoretical PSFs are advantageous in that they provide robust and noise-free data at regions where the signal is very low, which is important for accurate deconvolution.  It is extremely difficult to build reliable and low-noise experimental PSFs by imaging small fluorescent beads (mainly because smaller beads are very dim, hard to image, bleach easily, and then many beads need to be aligned and averaged to form a PSF), and so it is **recommended to utilise these built-in PSFs**.  However, the PSFs only model the excitation wavelength, and therefore will never fully reconstruct a fluorescent signal - and this fact is likely to cause more error than any slight mis-match in certain acquisition settings (wavelength, NA, light path RI).
+The PSFs were built with [PSF Lab](https://www.onemolecule.com), which provide realistic theoretical PSFs for the confocal microscope.  Theoretical PSFs are advantageous in that they provide robust and noise-free data at regions where the signal is very low, which is important for accurate deconvolution.  It is extremely difficult to build reliable and low-noise experimental PSFs by imaging small fluorescent beads (mainly because smaller beads are very dim, hard to find and image, often bleach easily, and finally many beads need to be aligned and averaged to form a PSF), and so it is **recommended to utilise these built-in PSFs**.  However, the PSFs only model the excitation wavelength, and therefore will never fully reconstruct a fluorescent signal - and this fact is likely to cause more error than any slight mis-match in certain acquisition settings (wavelength, NA, light path RI).
 
 The confocal image stacks **must be appropriately sampled for deconvolution to work**.  The Nyquist Rate for 405nm excitation is 40x40x100nm XYZ resolution, and for four-colour imaging (405nm 488nm 546nm 647nm excitation) this resolution must be used.  Some argue that the [Nyquist Rate can be eased for confocal microscopy](https://svi.nl/NyquistRate#Confocal_case), and for this purpose the PSFs are also presented at 60x60x100nm XYZ resolution.  It is important to always use the same resolution in the confocal image stack as the PSF used for deconvolution.
 
-As deconvolution requires high resolution, and almost every confocal microscope comes with an oil-immersion 1.4NA objective lens, PSFs have only been made for this highly resolving objective.  Where possible use the 1.4NA oil-immersion objective, although if a 1.45NA oil-immersion is all that is available, the PSFs will likely be extremely similar to the ones provided in the StereoMate Deconvolution plugin.
+As deconvolution requires high resolution images, and almost every confocal microscope comes with an oil-immersion 1.4NA objective lens, PSFs have only been made for this highly resolving objective.  Where possible use the 1.4NA oil-immersion objective, although if a 1.45NA oil-immersion is all that is available, the PSFs will likely be extremely similar to the ones provided in the StereoMate Deconvolution plugin.
 
-Note that **the objective should be oil-immersion**, as the light path configured for building the PSF used a consistent refractive index of 1.518 (through immersion medium, coverglass, and mountant/tissue).  It is further recommended that tissue be dehydrated and mounted in an organic mounting medium (DPX, or BABB), as this will more closely match this refractive index.  If an organic mountant is employed, cover glass thinner than the standard 170um (Number 1.5) can be used.  Please contact me with any questions about this.
+Note that **the objective must be oil-immersion**, as the light path configured for building the PSF used a consistent refractive index of 1.518 (through immersion medium, coverglass, and mountant/tissue).  It is further essential that tissue be dehydrated and mounted in an organic mounting medium (DPX, or BABB), as this will closely match this refractive index.  If an organic mountant is employed, a cover glass thinner than the standard 170um (Number 1.5) can be used.  Please contact me with any questions about this.
 
 If the excitation wavelength is not perfectly aligned with the ones listed here (405nm, 488nm, 546nm, 647nm), then choose the closest wavelength.  For example the 546nm PSF will work for 555nm excitation.
 
-The key message here is that the **deconvolution will not be perfect, but it will significantly improve signal to noise**, in appropriately sampled images, even if the RI, wavelength, or NA are slightly out.
+The key message here is that the **deconvolution will not be perfect, but it will significantly improve signal to noise**, in appropriately sampled images, even if the RI, wavelength, or NA are only slightly out.
+
+
+## ImageJ Memory
+
+
+Deconvolution is a memory-intensive image processing technique, therefore it is recommended to set ImageJ to utilise the maximum amount of RAM in your computer system as possible.
+
+* To adjust the available memory to ImageJ/FIJI:
+
+    + `Edit > Options > Memory & Threads...`
+
+    + Set `Maximum Memory:` to -1 GB of the level of RAM in your system:
+
+        - E.g. for 8 GB RAM system, set to 7000 MB
 
 
 ## Setup:
@@ -93,7 +108,7 @@ The user may constrain the processing to a sub-directory inside the input direct
 
 _Figure 4: Constraining data processing to a sub-directory. If the `Constrain:` checkbox is checked, one of the sub-directories inside the input can be selected in the combobox.  The plugin will only process data files in this directory, and the output directory is suitably renamed._
 
-Next, the user must select the number of fluorescent channels inside the confocal image stack files.  StereoMate Deconvolution can process up to four separate fluorescent channels.  This will activate the `PSFs` button.
+Next, the user must select the number of fluorescent channels inside the confocal image stacks.  StereoMate Deconvolution can process up to four separate fluorescent channels.  This will activate the `PSFs` button.
 
 
 [[images/01_SM_DEC_screenshots/04_channel_number_selection.png]]
@@ -131,7 +146,7 @@ Once the inputs are valid, the `Process` button will become active.  Press to ru
 _Figure 9: Completed StereoMate Deconvolution dialog.  The number of channels and the PSFs have been selected.  The `Process` button is now active, and can be pressed to start the deconvolution._
 
 
-Once the deconvolution starts, the processing will run in FIJI/ImageJ without any further interactions.  As images are processed, information will be written to the FIJI/ImageJ log window.  This provides a convenient update to its progress.
+Once the deconvolution starts, the processing will run in FIJI/ImageJ without any further interactions.  As images are processed, information will be written to the FIJI/ImageJ log window.  This provides a convenient update to its progress.  This log is written to the output directory for future reference.
 
 [[images/01_SM_DEC_screenshots/10_DEC_log_small.png]]
 
