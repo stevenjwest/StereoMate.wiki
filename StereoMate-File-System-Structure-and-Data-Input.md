@@ -12,7 +12,7 @@ This file system layout is recommended to organise the data and its processing &
 
 [[images/00_Input_Output_Framework/filesystem_structure_example.png]]
 
-_Figure 2: Example of file system structure created with StereoMate plugins.  Raw data files are stored into sub-directories in the initial `00_DATA` directory.  StereoMate plugins are run, with the `00_DATA` directory selected as input on the first file selector.  The plugin input is constrained to the appropriate sub-directory and its data, and the output is written in new directories created next to `00_DATA`_
+_Figure 2: Example of file system structure created with StereoMate plugins.  Raw data files are stored into sub-directories in the initial `00_DATA` directory.  StereoMate plugins are run, with the `00_DATA` directory selected as input on the first file selector.  The plugin input is constrained to the appropriate sub-directory containing data to be processed, and the output is written in new directories created next to `00_DATA`_
 
 Occasionally more than one file selector is needed (as is shown in Figure 1 above), which may require specific input conditions to work.  These are explained with each plugin's instructions.
 
