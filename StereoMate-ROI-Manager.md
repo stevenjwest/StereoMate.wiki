@@ -9,7 +9,9 @@ Setup of the ROI Manager plugin only requires the selection of input data.  The 
 
 This presents the initial dialog:
 
-[[images/02_SM_ROI_Manager/SM_ROI_Manager_dialog_682x438.gif]]
+<p align="center">
+  <img width="682" height="438" src="images/02_SM_ROI_Manager/SM_ROI_Manager_dialog_682x438.gif">
+</p>
 
 * First select the input directory with the [File Selector](https://github.com/stevenjwest/StereoMate/wiki/StereoMate-File-System-Structure-and-Data-Input) - here `00_DATA/` directory is selected.  
 
@@ -45,7 +47,11 @@ Once complete, the ROIs are saved to the ROI Manager output directory.
 
 #### Draw ROI Boundaries:
 
-[[images/02_SM_ROI_Manager/SM_ROI_Manager_internal_external_roi_600x340.gif]]
+
+<p align="center">
+  <img width="600" height="340" src="images/02_SM_ROI_Manager/SM_ROI_Manager_internal_external_roi_600x340.gif">
+</p>
+
 
 * ROI Boundaries can be drawn with two tools:
 
@@ -74,7 +80,11 @@ Once complete, the ROIs are saved to the ROI Manager output directory.
 
 #### Select ROIs:
 
-[[images/02_SM_ROI_Manager/SM_ROI_Manager_delin_select_rois_600x340.gif]]
+
+<p align="center">
+  <img width="600" height="340" src="images/02_SM_ROI_Manager/SM_ROI_Manager_delin_select_rois_600x340.gif">
+</p>
+
 
 * Here the entire process of sketching ROI boundaries and then selecting the subsequent ROI is demonstrated.
 
