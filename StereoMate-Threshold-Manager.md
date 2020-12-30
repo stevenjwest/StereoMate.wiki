@@ -53,12 +53,60 @@ This presents the initial dialog:
 ### Establishing Image Segmentation Pipeline:
 
 
-
 [[images/03_SM_Threshold_Manager/SM_Threshold_Manager_segmentation_700x395.gif]]
 
-Segmentation Stack
 
+* An Image Window with Panel will now open, with tools for establishing an image segmentation pipeline displayed below the image stack:
 
+    + On the far left of the Panel are checkboxes for turning on and off the image channels, and `First` and `Last` numeric fields for setting the Z Projection, common for all Image Window with Panel objects - see [Image Window with Panel](https://github.com/stevenjwest/StereoMate/wiki/StereoMate-Image-Window-with-Panel) for more details.
+
+        - The image is displayed as a max Z Projection by default - change this by editing the numbers in the `First` and `Last` numeric fields.
+
+    + The initial Threshold Manager Main Panel contains the following tools:
+
+        - Active Channel:  This is used to select which channel the image segmentation pipeline will be applied to.  By default the first channel is selected, and to develop an image segmentation pipeline for the second channel, it should be selected here first.  The Active Channel is a COPY of the channel selected, and the image segmentation pipeline will be applied to this copy, displayed separately with a white look-up table. The Active Channel can be viewed by activating the checkbox below the Active Channel numeric field.
+
+        - Pre-Processing, Thresholding, Post-Processing Buttons:  These three buttons allow the user to set a series of filters on the Active Channel:
+
+            - Pressing one of these buttons activates a new panel for filter selection.  Filter Selection involves selecting an option in a dropdown box, and then setting the parameters for this filter.  Once selected, the filter can be previewed by checking the preview checkbox, and added to the image segmentation pipeline by pressing the Add Algorithm button (or the selection cancelled via the Cancel Button).  The user is then returned to the Threshold Manager Main Panel.
+
+            - Each button has the same filter selection panel, but with different pre-set filters available, described next:
+
+            - Pre-Processing:  This section contains pre-set filters (2D and 3D options) for smoothing greyscale images, including mean, median, gaussian blur, unsharp mask, and the option to add a custom image filter.  These are utilised prior to applying image thresholding filters, with the aim of reducing noise and enhancing image signal of interest (signal from the objects to be segmented).  Their usage is discussed below in [Image Segmentation Tips](StereoMate-Threshold-Manager#Image-Segmentation-Tips).
+
+            - Thresholding:  This section contains pre-set filters for thresholding greyscale images, including the built-in Auto-Threshold algorithms in ImageJ (Otsu, isodata, etc), and the option to add a custom image segmentation step.  Their usage is discussed below in [Image Segmentation Tips](StereoMate-Threshold-Manager#Image-Segmentation-Tips).
+
+            - Post-Processing: This section contains pre-set filters for binary images, including erode, dilate, fill holes, and skeletonise.  These may be useful to help clean up an image segmentation pipeline - although are rarely used in practice.
+
+    - As image processing steps are added to the segmentation pipeline, they will appear in the Main Panel in the list panel:
+
+        - As each image processing step is added, it is initially INACTIVE.  Each step can be turned on by pressing the Toggle Item button to the top right of the list.  When an image processing step is toggled on, the Active Channel is processed using the selected filter, and its result is displayed in the image panel.
+
+            - A set of the same processing step with different settings can be added, and sequentially toggled to test different image filter parameters on image segmentation.  Only the ACTIVE image processing steps will be saved to the output Segmentation Pipeline.
+
+        - Any image processing steps can be selected in the list panel, which will show the parameters of this processing step in the settings panel to the right.  The selected step can be edited or deleted with the buttons to the middle right and bottom right of the panel.
+
+            - Editing the image processing step will re-activate the filter selection panel for this step.  The parameters can be adjusted, and the image processing step re-added to the segmentation pipeline as before.
+
+            - Deleting the image processing step will remove it from the segmentation pipeline.
+
+        - The ORDER of the image processing steps can be modified with the up and down arrows to the left of the list panel: These will move any selected processing step up and down the list.
+
+    - Once a set of image filters have been selected and activated, an initial visual assessment of the accuracy of the segmentation pipeline can be viewed in the image panel:
+
+        - The Active Channel can be toggled on and off, along with the raw greyscale channel(s) to compare the segmentation result with the raw greyscale data.
+
+        - The Z projection can be edited, and the image can be zoomed and panned to view the segmentation results in more detail as described in the [Image Window with Panel](https://github.com/stevenjwest/StereoMate/wiki/StereoMate-Image-Window-with-Panel) page.
+
+        - The segmentation pipeline can be viewed on other image stacks in the input directory via the large LEFT and RIGHT ARROW buttons on the far right of the threshold manager main panel:
+
+            - This will open the previous/next image in the directory, and apply the segmentation pipeline to it for viewing.
+
+    - When a segmentation pipeline has been established that offers good segmentation results with this initial assessment, it can be saved to disk for use in the subsequent StereoMate plugins:
+
+        - The Save Segmentation Procedure button (far bottom right) will open a dialog to save the current segmentation pipeline to xml file.  The default title incorporates each image filter title for easy identification, but this can be altered by the user as desired.  Pressing OK on this dialog will save this XML file to the output directory of this plugin (Cancel will cancel the saving).
+
+        - Previously saved segmentation pipelines can be loaded with the Load Segmentation Procedure button (to the left of the Save button).
 
 
 ### Image Segmentation Tips:
@@ -67,40 +115,28 @@ Segmentation Stack
 Optimal image segmentation is dependent on the input image, yet some common principles can be applied for consistently good segmentation:
 
 
-* First, it is important to understand that an image is a composite of several SIGNALS which possess different PROPERTIES:
+* First, it is important to understand that a confocal fluorescence image is a composite of several SIGNALS which possess different PROPERTIES:
 
-    + Signals include: 
-    
-    + Properties include: intensity and frequency.
-    
-    + It is possible to SELECTIVELY FILTER images to 
+    + High frequency noise, typically caused by detector noise.
 
-* Optimal segmentation depends on the types of signals that exist in the input image:  the object signals are often obscured by noise, including detector noise and background signal.
+    + Low frequency noise, typically caused by low level auto-fluorescence of the tissue or of low level ubiquitous background binding of the label.
 
-
-* Fluorescent image stacks are ameniable to segmentation as these greyscale images represent pure fluroescent signal against a dark or no-signal background.  Therefore fluorescent images provide the clearest signals for image segmentation.
-
-
-* Confocal fluorescent image stacks are further adapted to segmenting 3D objects, as out of focus light is rejected, removing a significant proportion of erroneous signal at a given focal plane.
-
-
-* Prior to applying image segmentation algorithms, the best results are often achieved with the application of appropriate image filters:
-
-    + Image filters allow the filtering of specific frequency bands within the image.
-    
-    + Good results are often achieved by filtering frequencies above and below those that represent the objects of interest:
-    
-        - High frequency noise is often present in the image due to detector noise: this represents pixel-to-pixel variance in the data.  This is effectively removed with a small radius (high frequency) median filter (typically 3x3x3 box filter works well for isotropic data).
+    + Medium frequency signal of biological objects - this is the signal of interest, and may be compose of several different types of objects with different intensity profiles.  Ideally this will be of very high signal intensity, relative to the key noise sources (detector noise and auto-fluorescence).
+ 
+       
+* It is therefore possible to SELECTIVELY FILTER images to enhance the extraction of the medium frequency signal of biological objects over the high- and low- frequency noise components: 
+   
+    - High frequency noise is often present in the image due to detector noise: this represents pixel-to-pixel variance in the data.  This is effectively removed with a small radius (high frequency) median filter (typically 3x3x3 box filter works well for isotropic data).
         
-        - Low frequency noise is often present as a low level of tissue fluorescence in confocal image stacks: this represents a pervasive and low level "hum" of signal throughout the image.  This is effectively removed by subtracting a large radius (low frequency) gaussian filtered image from the original image (therefore acting as a "high-pass gaussian" filter):
+    - Low frequency noise is often present as a low level of tissue fluorescence in confocal image stacks: this represents a pervasive and low level "hum" of signal throughout the image.  This is effectively removed by subtracting a large radius (low frequency) gaussian filtered image from the original image (therefore acting as a "high-pass gaussian" filter) - A "High-Pass Gaussian" filter that can be added as a custom filter to the Threshold Manager has been written as a separate plugin - see https://github.com/stevenjwest/High_Pass_Gaussian_Filter:
         
-            - The selected radius depends on the relative size of objects of interest in the image: A gaussian filter will remove all details below the square root of its radius (for an introduction, see [Gaussian Filter](https://en.wikipedia.org/wiki/Gaussian_filter) and [Scale Space](https://en.wikipedia.org/wiki/Scale_space)).
+        - The selected radius depends on the relative size of objects of interest in the image: A gaussian filter will remove all details below the square root of its radius (for an introduction, see [Gaussian Filter](https://en.wikipedia.org/wiki/Gaussian_filter) and [Scale Space](https://en.wikipedia.org/wiki/Scale_space)).
             
-            - Therefore, a radius should be chosen that sufficiently blurs and removes the objects of interest, to leave only the low frequency background fluroescence data - which is then subtracted from the original image.
+        - Therefore, a radius should be chosen that sufficiently blurs and removes the objects of interest, to leave only the low frequency background fluorescence data - which is then subtracted from the original image.
             
-    + Applying these two filters prior to segmentation consistently results in superior segmentations than approaches which do not remove image noise:
+* Applying these two filters prior to segmentation consistently results in superior segmentations than approaches which do not remove image noise:
     
-        - This is even evident in confocal image stacks which appear to have little or no noise!
+    - This is even evident in confocal image stacks which appear to have little or no noise!
         
 
 * Optimal image segmentation requires EVEN ILLUMINATION:
