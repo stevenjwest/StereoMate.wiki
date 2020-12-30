@@ -62,22 +62,22 @@ Once complete, the ROIs are saved to the ROI Manager output directory.
     + The SEGMENTED Selection Tool - demonstrated in the above animation, drawing a horizontal line ROI Boundary.
 
 
-* If an ROI boundary **exists entirely within the image**, often the ROI boundary must be sealed to form the enclosed ROI and allow correct ROI selection with the Wand tool.  ROI boundaries can be connected end-to-end with the ROI Linker tool button:
+* If an ROI boundary **exists entirely within the image**, the ROI boundary must be sealed to form the enclosed ROI and enable correct ROI selection with the Wand tool.  ROI boundaries can be connected end-to-end with the **ROI Linker tool button**:
 
     + This links the start and end of a sketched ROI boundary to form a continuous boundary.
 
     + This is used to draw internal ROI boundaries that do not touch the image edge.
 
-    + This is demonstrated in the animation above with the connection of the FREEHAND oval ROI selection.
+    + This is **demonstrated in the animation above with the connection of the FREEHAND oval ROI selection.**
 
 
-* If an ROI boundary **reaches the image edge**, often the ROI boundary must be extended to the edge, to form the enclosed ROI, and allow correct ROI selection with the Wand tool.  ROI Boundaries that reach the image edge can be extended to the edge boundary with the ROI Extender tool button:
+* If an ROI boundary **reaches the image edge**, often the ROI boundary must be extended to the edge, to form the enclosed ROI, and allow correct ROI selection with the Wand tool.  ROI Boundaries that reach the image edge can be extended to the edge boundary with the **ROI Extender tool button**:
 
     + This links the start and end of an ROI boundary to the nearest image edge.
 
     + This is used to ensure ROI boundaries touch the image edge.
 
-    + This is demonstrated in the animation above with with extension of the SEGMENTED horizontal line ROI selection.
+    + This is **demonstrated in the animation above with with extension of the SEGMENTED horizontal line ROI selection.**
 
 
 #### Select ROIs:
