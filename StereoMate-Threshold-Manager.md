@@ -20,7 +20,9 @@ This presents the initial dialog:
 
 * First select the input directory with the [File Selector](https://github.com/stevenjwest/StereoMate/wiki/StereoMate-File-System-Structure-and-Data-Input) - here `00_DATA/` directory is selected.  
 
-    + OPTIONALLY constrain the input to a sub-directory - here to `C_x63_NYQ/` (note the output directory name is set based on the input directory name).  
+    + OPTIONALLY constrain the input to a sub-directory - here to `C_x63_NYQ/` 
+
+    + NOTE: The output directory name is set based on the input directory name - `03_C_x63_NYQ_TM/`
 
 
 * Next select the `Bit Depth:`
