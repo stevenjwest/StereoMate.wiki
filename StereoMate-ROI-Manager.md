@@ -15,7 +15,9 @@ This presents the initial dialog:
 
 * First select the input directory with the [File Selector](https://github.com/stevenjwest/StereoMate/wiki/StereoMate-File-System-Structure-and-Data-Input) - here `00_DATA/` directory is selected.  
 
-    + OPTIONALLY constrain the input to a sub-directory - here to `B_x63_Ref/` (note the output directory name is set based on the input directory name).  
+    + OPTIONALLY constrain the input to a sub-directory - here to `B_x63_Ref/` 
+
+    + NOTE: The output directory name is set based on the input directory name: `02_B_x63_Ref_ROI/`  
 
 * OPTIONALLY select `Use Calibration Image(s):`
 
