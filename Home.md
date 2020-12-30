@@ -10,7 +10,7 @@ The StereoMate pipeline:
 
 For a whistle-stop tour see [Quick start](Quick-start).
 
-The software is freely [available in FIJI/ImageJ](Installing-StereoMate-into-ImageJ) comprises a common [file structure](StereoMate-File-System-Structure-and-Data-Input) for the batch processing of image stacks through the StereoMate pipeline. 
+The software is [freely available for download in FIJI/ImageJ](Installing-StereoMate-into-ImageJ) comprises a [common file structure](StereoMate-File-System-Structure-and-Data-Input) for the batch processing of image stacks through the StereoMate pipeline. 
 
 The StereoMate pipeline consists of:
 
