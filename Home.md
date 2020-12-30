@@ -4,9 +4,9 @@ StereoMate is a suite of ImageJ plugins designed to **perform automated stereolo
 
 The StereoMate pipeline:
 
-* develops image segmentation protocols with rigorous validation
+* Develops image segmentation protocols with rigorous validation
 
-* extracts an object-level multivariate dataset in an automated and stereological manner.
+* Extracts an object-level multivariate dataset in an automated and stereological manner.
 
 For a whistle-stop tour see [Quick start](Quick-start).
 
