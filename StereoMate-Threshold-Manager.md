@@ -1,8 +1,8 @@
-The StereoMate Threshold Manager plugin provides an interface for users to define an image segmentation pipeline on input confocal image stacks.  The segmentation pipeline is used to define which voxels constitute the objects of interest in the confocal image stacks.  
+The StereoMate Threshold Manager plugin provides an interface for users to **define an image segmentation pipeline** on input confocal image stacks.  The segmentation pipeline is used to define which voxels constitute the objects of interest in the confocal image stacks.  
 
-It is vital this process is accurate. Therefore once one or more segmentation pipelines have been setup and optimised in this plugin, the accuracy of the segmentation is checked across a series of objects in the StereoMate Object Manager plugin.
+It is vital this segmentation pipeline accurately segments objects of interest. Therefore once one or more segmentation pipelines have been established in this plugin, the accuracy of these segmentation pipelines are checked across a series of objects in the StereoMate Object Manager plugin.
 
-This pipeline is also used by the StereoMate Analyser plugin to extract objects for stereological filtering.
+The validated segmentation pipeline is finally used by the StereoMate Analyser plugin to extract objects for stereological filtering.
 
 
 ### Setup:
