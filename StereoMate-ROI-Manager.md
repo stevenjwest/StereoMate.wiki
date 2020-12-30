@@ -19,11 +19,11 @@ This presents the initial dialog:
 
 * OPTIONALLY select `Use Calibration Image(s):`
 
-    + The input images in this example are reference images containing vital anatomical information, and so their size must be CALIBRATED to the image stacks that contain the data for segmentation.  So, this checkbox is selected.
+    + The input images selected in this example are not the image stacks to be analysed, but are **reference images**, which capture the important anatomical information in a single z slice. So their size must be CALIBRATED to the image stacks that contain the data for segmentation.
 
-    + See the [Calibration Images](#Calibration-Images) section below for more details.
+    + This ensures the user-generated ROIs fit the image stacks used for analysis - see the [Calibration Images](#Calibration-Images) section below for more details.
 
-    + If the `Use Calibration Image(s):` checkbox is selected, a second directory containing images must be selected on the second File Selector.
+    + If the `Use Calibration Image(s):` checkbox is selected, a second directory containing image stack to calibrate to must be selected on the second File Selector.
 
         - The selected directory must contain the same number of images as the first, and the files within the selected directory must match the number and names in the first.
 
