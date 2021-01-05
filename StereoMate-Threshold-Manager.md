@@ -119,9 +119,10 @@ This presents the initial dialog:
 
     + *Apply a [Multi-OTSU segmentation algorithm](https://github.com/stevenjwest/Multi_OTSU_Segmentation) to effectively extract the pixel intensities that constitute objects of interest in the histogram.*
 
+Below explains the rationale for using this image segmentation stack:
+
 
 Optimal image segmentation is dependent on the input image, yet some common principles can be applied for consistently good segmentation:
-
 
 * First, it is important to understand that a confocal fluorescence image is a composite of several SIGNALS which possess different PROPERTIES:
 
@@ -155,7 +156,15 @@ Optimal image segmentation is dependent on the input image, yet some common prin
     
     + Following the tissue clearing and imaging protocols outlined in the StereoMate paper should produce data relatively free of gradients.
 
+    + Even with good labelling and minimal aberration, signal loss is still apparent when traversing the Z-stack, as excitation light is lost with greater depth due to its absorption by fluorophores in the preceding tissue.  
+
+        - This can only be overcome by compensating for this loss of excitation light by ramping up the laser power as the Z stack is traversed.
+
 
 * Optimal image segmentation should take into account MULTIPLE LEVELS of Object Signal:
 
-    + 
+    + For a given population of objects, the amount of antigen present will vary, which can result in object signal occupying several distinct populations of pixel values in the image histogram.
+
+    + Most standard image segmentation algorithms assume the signal of interest and background signal occupy single pixel intensity populations, and so will perform poorly if the image is composed of background and object signal that occupy several pixel intensity populations.
+
+    + The [Multi-OTSU segmentation algorithm](https://github.com/stevenjwest/Multi_OTSU_Segmentation) can effectively segment these more complex pixel intensity distributions, and is recommended for establishing a more reliable threshold across an image.
