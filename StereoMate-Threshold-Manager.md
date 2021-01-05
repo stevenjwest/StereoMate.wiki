@@ -104,9 +104,9 @@ This presents the initial dialog:
 
     - When a segmentation pipeline has been established that offers good segmentation results with this initial assessment, it can be saved to disk for use in the subsequent StereoMate plugins:
 
-        - The Save Segmentation Procedure button (far bottom right) will open a dialog to save the current segmentation pipeline to xml file.  The default title incorporates each image filter title for easy identification, but this can be altered by the user as desired.  Pressing OK on this dialog will save this XML file to the output directory of this plugin (Cancel will cancel the saving).
+        - The **Save Segmentation Procedure button** (far bottom right) will open a dialog to save the current segmentation pipeline to xml file.  The default title incorporates each image filter title for easy identification, but this can be altered by the user as desired.  Pressing OK on this dialog will save this XML file to the output directory of this plugin (Cancel will cancel the saving).
 
-        - Previously saved segmentation pipelines can be loaded with the Load Segmentation Procedure button (to the left of the Save button).
+        - Previously saved segmentation pipelines can be loaded with the **Load Segmentation Procedure button** (to the left of the Save button).
 
 
 ### Image Segmentation Tips:
