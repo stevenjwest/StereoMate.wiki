@@ -1,13 +1,13 @@
-The StereoMate Threshold Manager plugin provides an interface for users to **define an image segmentation pipeline** on input confocal image stacks.  The segmentation pipeline is used to define which voxels constitute the objects of interest in the confocal image stacks.  
+The StereoMate Threshold Manager plugin provides a user interface to **define an image segmentation pipeline** on confocal image stacks.  The segmentation pipeline defines the objects of interest in the confocal image stacks.  
 
-It is vital this segmentation pipeline accurately segments objects of interest. Therefore once one or more segmentation pipelines have been established in this plugin, the accuracy of these segmentation pipelines are checked across a series of objects in the StereoMate Object Manager plugin.
+Accurate segmentation of objects is essential for high quality object-level assessment, but is difficult to judge by eye.  Therefore following the establishment of an image segmentation pipeline, its accuracy is checked on a sample of objects in the [StereoMate Object Manager plugin](https://github.com/stevenjwest/StereoMate/wiki/StereoMate-Object-Manager).
 
-The validated segmentation pipeline is finally used by the StereoMate Analyser plugin to extract objects for stereological filtering.
+This validated segmentation pipeline is finally used by the [StereoMate Analyser plugin](https://github.com/stevenjwest/StereoMate/wiki/StereoMate-Analyser) to assess objects following 3D stereological filtering.
 
 
 ### Setup:
 
-Setup of the Threshold Manager plugin requires the selection of input data, plus the desired bit depth at which the data will be presented.  
+Setup of the Threshold Manager plugin requires the selection of input data, plus the desired bit depth at which the data will be segmented.  
 
 The StereoMate Threshold Manager plugin is activated in FIJI/ImageJ through the menu:
 
@@ -29,7 +29,7 @@ This presents the initial dialog:
 
     + This allows the input image bit depth to be adjusted in preparation for image segmentation:
     
-        - Although it is good to acquire images at 16 bit or higher during acquisition to ensure a sufficient dynamic range in the data, to develop good segmentation pipelines it is often more effective to work with a lower bit depth of 8 bit:
+        - Although it is good to acquire images at 16 bit or higher during acquisition to ensure a sufficient dynamic range in the data, to develop good segmentation pipelines it is often **more effective to work with a lower bit depth of 8 bit:**
         
             - Image segmentation algorithms generally perform better when the image histogram is well filled, with each bin containing values.
             
@@ -39,7 +39,7 @@ This presents the initial dialog:
             
             - This has the added bonus of ensuring the image data is perfectly sampled at 8 bit, using all the available dynamic range - which otherwise is essentially impossible to achieve if acquiring at 8 bit (if approaching the detector exposure limits during acquisition, typically some pixels will be over-exposed).
             
-        + RECOMMEND selecting `8 bit`.
+        + RECOMMEND selecting `8 bit` (the default).
 
 
 * Press `PROCESS` to begin the Threshold Manager plugin.
