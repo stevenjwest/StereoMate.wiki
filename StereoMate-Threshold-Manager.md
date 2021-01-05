@@ -64,19 +64,19 @@ This presents the initial dialog:
 
     + The initial Threshold Manager Main Panel contains the following tools:
 
-        - Active Channel:  This is used to select which channel the image segmentation pipeline will be applied to.  By default the first channel is selected, and to develop an image segmentation pipeline for the second channel, it should be selected here first.  The Active Channel is a COPY of the channel selected, and the image segmentation pipeline will be applied to this copy, displayed separately with a white look-up table. The Active Channel can be viewed by activating the checkbox below the Active Channel numeric field.
+        - **Active Channel:**  This is used to select which channel the image segmentation pipeline will be applied to.  By default the first channel is selected, and to develop an image segmentation pipeline for the second channel, it should be selected here first.  The Active Channel is a COPY of the channel selected, and the image segmentation pipeline will be applied to this copy, displayed separately with a white look-up table. The Active Channel can be viewed by activating the checkbox below the Active Channel numeric field.
 
-        - Pre-Processing, Thresholding, Post-Processing Buttons:  These three buttons allow the user to set a series of filters on the Active Channel:
+        - **Pre-Processing, Thresholding, Post-Processing Buttons:**  These three buttons allow the user to set a series of filters on the Active Channel:
 
             - Pressing one of these buttons activates a new panel for filter selection.  Filter Selection involves selecting an option in a dropdown box, and then setting the parameters for this filter.  Once selected, the filter can be previewed by checking the preview checkbox, and added to the image segmentation pipeline by pressing the Add Algorithm button (or the selection cancelled via the Cancel Button).  The user is then returned to the Threshold Manager Main Panel.
 
             - Each button has the same filter selection panel, but with different pre-set filters available, described next:
 
-            - Pre-Processing:  This section contains pre-set filters (2D and 3D options) for smoothing greyscale images, including mean, median, gaussian blur, unsharp mask, and the option to add a custom image filter.  These are utilised prior to applying image thresholding filters, with the aim of reducing noise and enhancing image signal of interest (signal from the objects to be segmented).  Their usage is discussed below in [Image Segmentation Tips](StereoMate-Threshold-Manager#Image-Segmentation-Tips).
+            - **Pre-Processing:**  This section contains pre-set filters (2D and 3D options) for smoothing greyscale images, including mean, median, gaussian blur, unsharp mask, and the option to add a custom image filter.  These are utilised prior to applying image thresholding filters, with the aim of reducing noise and enhancing image signal of interest (signal from the objects to be segmented).  Their usage is discussed below in [Image Segmentation Tips](StereoMate-Threshold-Manager#Image-Segmentation-Tips).
 
-            - Thresholding:  This section contains pre-set filters for thresholding greyscale images, including the built-in Auto-Threshold algorithms in ImageJ (Otsu, isodata, etc), and the option to add a custom image segmentation step.  Their usage is discussed below in [Image Segmentation Tips](StereoMate-Threshold-Manager#Image-Segmentation-Tips).
+            - **Thresholding:**  This section contains pre-set filters for thresholding greyscale images, including the built-in Auto-Threshold algorithms in ImageJ (Otsu, isodata, etc), and the option to add a custom image segmentation step.  Their usage is discussed below in [Image Segmentation Tips](StereoMate-Threshold-Manager#Image-Segmentation-Tips).
 
-            - Post-Processing: This section contains pre-set filters for binary images, including erode, dilate, fill holes, and skeletonise.  These may be useful to help clean up an image segmentation pipeline - although are rarely used in practice.
+            - **Post-Processing:** This section contains pre-set filters for binary images, including erode, dilate, fill holes, and skeletonise.  These may be useful to help clean up an image segmentation pipeline - although are rarely used in practice.
 
     - As image processing steps are added to the segmentation pipeline, they will appear in the Main Panel in the list panel:
 
