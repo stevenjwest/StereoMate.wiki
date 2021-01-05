@@ -1,6 +1,6 @@
 The StereoMate Threshold Manager plugin provides a user interface to **define an image segmentation pipeline** on confocal image stacks.  The segmentation pipeline defines the objects of interest in the confocal image stacks.  
 
-Accurate segmentation of objects is essential for high quality object-level assessment, but is difficult to judge by eye.  Therefore following the establishment of an image segmentation pipeline, its accuracy is checked on a sample of objects in the [StereoMate Object Manager plugin](https://github.com/stevenjwest/StereoMate/wiki/StereoMate-Object-Manager).
+Accurate 3D segmentation of objects is essential for good quality object-level assessment, but this is difficult to judge across the image by eye.  Therefore following the establishment of an image segmentation pipeline, its accuracy is checked on a sample of objects in the [StereoMate Object Manager plugin](https://github.com/stevenjwest/StereoMate/wiki/StereoMate-Object-Manager).
 
 This validated segmentation pipeline is finally used by the [StereoMate Analyser plugin](https://github.com/stevenjwest/StereoMate/wiki/StereoMate-Analyser) to assess objects following 3D stereological filtering.
 
