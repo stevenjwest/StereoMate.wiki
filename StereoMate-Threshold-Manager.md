@@ -111,6 +111,14 @@ This presents the initial dialog:
 
 ### Image Segmentation Tips:
 
+* **SUMMARY:**
+
+    + *Apply a small-radius (1 or 2 pixels) Median 3D filter to remove high-frequency detector noise.*
+
+    + *Apply a [High-Pass Gaussian filter](https://github.com/stevenjwest/High_Pass_Gaussian_Filter) with a large-radius (that effectively blurs objects of interest) to remove low-frequency auto-fluorescence noise.*
+
+    + *Apply a [Multi-OTSU segmentation algorithm](https://github.com/stevenjwest/Multi_OTSU_Segmentation) to effectively extract the pixel intensities that constitute objects of interest in the histogram.*
+
 
 Optimal image segmentation is dependent on the input image, yet some common principles can be applied for consistently good segmentation:
 
