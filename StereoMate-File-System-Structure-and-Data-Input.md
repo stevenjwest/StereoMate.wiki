@@ -1,6 +1,10 @@
 The StereoMate plugins enforce a file system structure to consistently handle data through the pipeline.  This is implemented by user selection of input and output directories in dialog windows at the start of each StereoMate plugin.  Each dialog window contains one or more file selector components to select a directory of files for processing.
 
-[[images/00_Input_Output_Framework/FileSelectors_SM_Analyser_labelled.png]]
+<p align="center">
+  <img width="600" height="495" src="images/00_Input_Output_Framework/FileSelectors_SM_Analyser_labelled.png">
+</p>
+
+
 
 _Figure 1: Example StereoMate DialogWindow (StereoMate Analyser plugin) with FileSelectors highlighted (red, green, blue boxes).  Input is selected in the file system by clicking on the square button (highlighted in yellow).  The FIRST file selector is highlighted in red, and has a `Constrain:` checkbox and combo selector to constrain the analysis to a particular sub-directory, and also an editable `Output:` text field that is automatically set to a numbered output directory name.  Subsequent file selectors (green, blue) allow input files or directories to be selected.  These may have validation rules concerning their contents for a particular plugin to run._
 
