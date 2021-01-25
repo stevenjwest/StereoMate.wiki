@@ -20,6 +20,8 @@ This presents the initial dialog:
 
     + Note the output directory name is set based on the input directory name: `01_C_x63_NYQ_DEC`
 
+        - The SUFFIX `_DEC` indicates this directory contains the output of SM Deconvolution.
+
 * Choose the **number of channels** the input images have; this must match the input images exactly.  
 
     + Input images in this example contain a green and a red channel, so two channels are selected.  
