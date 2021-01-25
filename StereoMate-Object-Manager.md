@@ -15,7 +15,9 @@ The StereoMate Object Manager plugin is activated in FIJI/ImageJ through the men
 
 This presents the initial dialog:
 
-[[images/04_SM_Object_Manager/SM_Object_Manager_dialog_600x426.gif]]
+<p align="center">
+  <img width="460" height="300" src="images/04_SM_Object_Manager/SM_Object_Manager_dialog_600x426.gif">
+</p>
 
 
 * First select the input directory with the [File Selector](https://github.com/stevenjwest/StereoMate/wiki/StereoMate-File-System-Structure-and-Data-Input) - here `00_DATA/` directory is selected.  
