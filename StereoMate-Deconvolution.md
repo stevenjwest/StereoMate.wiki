@@ -58,7 +58,6 @@ This plugin also contains pre-formed theoretical Point Spread Functions (PSFs) f
 * Immersion, coverglass, mountant RI:  1.518
 * Size: 5 x 5 x 5.5um (XYZ)
 
-1197 684
 <p align="center">
   <img width="600" height="343" src="images/01_SM_DEC_screenshots/00_PSF.png">
 </p>
@@ -101,44 +100,58 @@ The StereoMate Deconvolution plugin is activated in FIJI/ImageJ through the menu
 
 This will bring up the initial dialog window:
 
-[[images/01_SM_DEC_screenshots/01_initial_dialog.png]]
+<p align="center">
+  <img width="600" height="281" src="images/01_SM_DEC_screenshots/01_initial_dialog.png">
+</p>
 
 _Figure 2: The StereoMate Deconvolution initial dialog window.  This provides a file selector for the user to select an input directory and set their output directory (see [File System Structure](https://github.com/stevenjwest/StereoMate/wiki/StereoMate-File-System-Structure-and-Data-Input)).  The user must also specify how many fluorescent channels exist in the image stacks, and then select appropriate PSFs for each via the PSF button.  Finally, the User can select the number of iterations and threads - these are set to optimal values for the system.  The `Process` button will become active when the inputs are set to valid values._
 
 
 First, the user must select an input directory containing the confocal image stacks for deconvolution via the file selector.  Once selected, details of this directory's structure are given on the right text box, its path is displayed in the combo box, and an output directory name is automatically generated.
 
-[[images/01_SM_DEC_screenshots/02_data_selection.png]]
+<p align="center">
+  <img width="600" height="281" src="images/01_SM_DEC_screenshots/02_data_selection.png">
+</p>
 
 _Figure 3: Data input selection.  Once an input directory is set, the directory's structural information is given in the right textbook (this directory is "compound" [it has sub-directories inside], and has a minimum depth to files of 2 directories, and a maximum depth to files of 2 directories). The `Constrain:` checkbox becomes active, allowing the restriction of the processing to a certain sub-directory.  The Output directory name is automatically generated, prefixed with a number to order it, and suffixed with `_DEC` to indicate what data the directory contains._
 
 
 The user may constrain the processing to a sub-directory inside the input directory - as shown below:
 
-[[images/01_SM_DEC_screenshots/03_constrain_analysis-confine-restrict.png]]
+<p align="center">
+  <img width="600" height="281" src="images/01_SM_DEC_screenshots/03_constrain_analysis-confine-restrict.png">
+</p>
 
 _Figure 4: Constraining data processing to a sub-directory. If the `Constrain:` checkbox is checked, one of the sub-directories inside the input can be selected in the combobox.  The plugin will only process data files in this directory, and the output directory is suitably renamed._
 
 Next, the user must select the number of fluorescent channels inside the confocal image stacks.  StereoMate Deconvolution can process up to four separate fluorescent channels.  This will activate the `PSFs` button.
 
 
-[[images/01_SM_DEC_screenshots/04_channel_number_selection.png]]
+<p align="center">
+  <img width="600" height="280" src="images/01_SM_DEC_screenshots/04_channel_number_selection.png">
+</p>
 
 _Figure 5: Selecting number of fluorescent channels. The user selects the number of fluorescent channels from the combobox - here 2 channels is selected.  This activates the `PSFs` button, which provides access to selecting the PSF for each fluorescent channel._
 
 
 Once the number of fluorescent channels has been specified, a PSF must be selected for each channel.  This is achieved by pressing the `PSFs` button, which presents a combobox to select a PSF for each fluorescent channel:
 
-[[images/01_SM_DEC_screenshots/05_PSF_initial_dialog.png]]
+<p align="center">
+  <img width="600" height="301" src="images/01_SM_DEC_screenshots/05_PSF_initial_dialog.png">
+</p>
 
 _Figure 6: Selecting PSFs for each fluorescent channel. As 2 channels were specified, 2 comboboxes are specified - one for each channel._
 
 
-[[images/01_SM_DEC_screenshots/06_PSF_selection.png]]
+<p align="center">
+  <img width="600" height="301" src="images/01_SM_DEC_screenshots/06_PSF_selection.png">
+</p>
 
 _Figure 7: PSF options for each fluorescent channel. A range of PSFs are available, over wavelength (405nm 488nm 546nm 647nm), and resolution (40nm XY, 60nm XY)._
 
-[[images/01_SM_DEC_screenshots/07_PSF_selection_complete.png]]
+<p align="center">
+  <img width="600" height="301" src="images/01_SM_DEC_screenshots/07_PSF_selection_complete.png">
+</p>
 
 _Figure 8: Selected PSFs. Take care to select the correct PSF (excitation wavelength, NA, resolution) for each channel.  Once a PSF is selected for each channel, the `OK` button will activate, to return to the main dialog window._
 
@@ -152,14 +165,18 @@ Once the PSFs are selected, the plugin is ready to run.  The user may optionally
 
 Once the inputs are valid, the `Process` button will become active.  Press to run the deconvolution.
 
-[[images/01_SM_DEC_screenshots/08_SM_DEC_ready-to-process.png]]
+<p align="center">
+  <img width="600" height="280" src="images/01_SM_DEC_screenshots/08_SM_DEC_ready-to-process.png">
+</p>
 
 _Figure 9: Completed StereoMate Deconvolution dialog.  The number of channels and the PSFs have been selected.  The `Process` button is now active, and can be pressed to start the deconvolution._
 
 
 Once the deconvolution starts, the processing will run in FIJI/ImageJ without any further interactions.  As images are processed, information will be written to the FIJI/ImageJ log window.  This provides a convenient update to its progress.  This log is written to the output directory for future reference.
 
-[[images/01_SM_DEC_screenshots/10_DEC_log_small.png]]
+<p align="center">
+  <img width="600" height="595" src="images/01_SM_DEC_screenshots/10_DEC_log_small.png">
+</p>
 
 _Figure 10: StereoMate Deconvolution log._
 
@@ -170,7 +187,9 @@ The StereoMate Deconvolution plugin settings can be configured in the StereoMate
 
 The StereoMate Deconvolution settings can be edited on the `SM Deconvolution` tab:
 
-[[images/01_SM_DEC_screenshots/09_SM_DEC_options.png]]
+<p align="center">
+  <img width="600" height="679" src="images/01_SM_DEC_screenshots/09_SM_DEC_options.png">
+</p>
 
 _Figure 11: StereoMate Deconvolution settings.  Access these from the `SM Settings` plugin, under the SM Deconvolution tab._
 
