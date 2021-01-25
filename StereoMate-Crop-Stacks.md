@@ -16,7 +16,11 @@ This presents the initial dialog:
 
 * First select the input directory with the [File Selector](https://github.com/stevenjwest/StereoMate/wiki/StereoMate-File-System-Structure-and-Data-Input) - here `01_C_x63_NYQ_DEC/` directory is selected.  Note the output directory name is set based on the input directory name.
 
-    + OPTIONALLY constrain the input to a sub-directory - as the output from this example is to be saved alongside the input directory, there is no need to constrain the analysis to a sub-dir.  See [File Selector](https://github.com/stevenjwest/StereoMate/wiki/StereoMate-File-System-Structure-and-Data-Input) for further information.
+    + OPTIONALLY constrain the input to a sub-directory 
+
+        - as the output from this example is to be saved alongside the input directory, there is no need to constrain the analysis to a sub-dir.  
+
+        - See [File Selector](https://github.com/stevenjwest/StereoMate/wiki/StereoMate-File-System-Structure-and-Data-Input) for further information.
 
 * Enter the original number of slices acquired in the image stacks:
 
