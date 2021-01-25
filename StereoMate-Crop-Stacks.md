@@ -11,7 +11,9 @@ Start the StereoMate Crop Stacks plugin:
 
 This presents the initial dialog:
 
-[[images/01_SM_Crop_Stacks/SM_Crop_Stacks_dialog_704x452.gif]]
+<p align="center">
+  <img width="704" height="452" src="images/01_SM_Crop_Stacks/SM_Crop_Stacks_dialog_704x452.gif">
+</p>
 
 
 * First select the input directory with the [File Selector](https://github.com/stevenjwest/StereoMate/wiki/StereoMate-File-System-Structure-and-Data-Input) - here `01_C_x63_NYQ_DEC/` directory is selected.  Note the output directory name is set based on the input directory name.
@@ -36,7 +38,9 @@ This presents the initial dialog:
 
     + SM Crop Stacks processing is non-interactive, and runs in the ImageJ program.  
 
-[[images/01_SM_Crop_Stacks/SM_Crop_Stacks_log.png]]
+<p align="center">
+  <img width="600" height="237" src="images/01_SM_Crop_Stacks/SM_Crop_Stacks_log.png">
+</p>
 
 A log of the processing will appear, as shown above, and will indicate when SM Crop Stacks is complete.
 
@@ -49,7 +53,9 @@ See below for more details on the problem this plugin solves.
 
 When acquiring image stacks at high resolution (such as for deconvolution), often the image stitching algorithm will find the best fit between adjacent tiles does not perfectly align in the z plane.  This results in a z stack with apparently more z slices in it and some of the tiles blank on the top and bottom of the stack.
 
-[[images/01_SM_Crop_Stacks/SM_Crop_Stacks_tile_stitch-artefact.png]]
+<p align="center">
+  <img width="600" height="239" src="images/01_SM_Crop_Stacks/SM_Crop_Stacks_tile_stitch-artefact.png">
+</p>
 
 _Example of mis-alignment of the z stack during image stitching.  This schematic represents two sets of adjacent tile scans (pink rectangles), viewed from the side of the Z stack (Z plane is the vertical plane.  Here, the left tiles align with the right tiles with an offset of two tiles, resulting in a larger z stack in the stitched image, and blank tiles appearing at the top and bottom of the image._
 
