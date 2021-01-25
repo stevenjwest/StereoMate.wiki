@@ -1,14 +1,14 @@
-The StereoMate Threshold Manager plugin provides an interface for users to define an image segmentation pipeline on input confocal image stacks.  The segmentation pipeline is used to split the image voxels into foreground (object voxels) and background voxels.
+The StereoMate Threshold Manager plugin defines an image segmentation pipeline on input confocal image stacks.  The segmentation pipeline assigns all voxels in each image into objects and background.
 
-Any object-level image analysis depends on this process being accurate, therefore once a segmentation pipeline has been established with this plugin, the accuracy of the segmentation is checked across a series of segmented objects in the [StereoMate Object Manager](StereoMate-Object-Manager) plugin.
+Any object-level image analysis depends on the accuracy of this process, therefore once a segmentation pipeline has been established with this plugin, the accuracy of the segmentation is checked across a series of segmented objects in the [StereoMate Object Manager](StereoMate-Object-Manager) plugin.
 
-The segmentation pipeline is then used by the [StereoMate Analyser](StereoMate-Analyser) plugin to extract objects for stereological filtering.
+The segmentation pipeline is then used by the [Stereo Processor](StereoMate-Analyser) plugin to segment objects for stereological filtering.
 
 
 
 ### Setup:
 
-Setup of the Threshold Manager plugin requires the selection of input data, and the desired bit depth at which the data will be processed.  
+The Threshold Manager plugin requires the selection of input data, and the desired bit depth at which the data will be processed.  
 
 The StereoMate Threshold Manager plugin is activated in FIJI/ImageJ through the menu:
 
@@ -16,12 +16,18 @@ The StereoMate Threshold Manager plugin is activated in FIJI/ImageJ through the 
 
 This presents the initial dialog:
 
-[[images/03_SM_Threshold_Manager/SM_Threshold_Manager_dialog_714x466.gif]]
+<p align="center">
+  <img width="714" height="466" src="images/03_SM_Threshold_Manager/SM_Threshold_Manager_dialog_714x466.gif">
+</p>
 
 
 * First select the input directory with the [File Selector](https://github.com/stevenjwest/StereoMate/wiki/StereoMate-File-System-Structure-and-Data-Input) - here `00_DATA/` directory is selected.  
 
-    + OPTIONALLY constrain the input to a sub-directory - here the processing is constrained to the sub-directory `C_x63_NYQ/` (note the output directory name is set based on the input directory name).  
+    + OPTIONALLY constrain the input to a sub-directory - here the processing is constrained to the sub-directory `C_x63_NYQ/`
+
+    + Note the output directory name is set based on the input directory name: `03_c_x63_NYQ_TM`
+
+        - The SUFFIX `_TM` indicates this output directory contains output from the Threshold Manager plugin.
 
 
 * Next select the `Bit Depth:`
