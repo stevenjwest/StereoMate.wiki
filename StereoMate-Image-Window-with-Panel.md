@@ -8,7 +8,9 @@ The StereoMate Image Window is invoked with interactive plugins, where the user 
 
 * **SCROLL**: The zoomed image can be navigated (hold `SPACE BAR` and `left-click + drag` the mouse).
 
-[[images/00_IWP/IWP_zoom_scroll_600x338.gif]]
+<p align="center">
+  <img width="600" height="338" src="images/00_IWP/IWP_zoom_scroll_600x338.gif">
+</p>
 
 *Image Window - Examples of zoom and scroll functions.*
 
