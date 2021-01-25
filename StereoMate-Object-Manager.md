@@ -7,15 +7,15 @@ The validated segmentation pipeline is finally used by the [StereoMate Analyser 
 
 ### Setup:
 
-Setup of the Object Manager plugin requires the selection of input data, plus the desired bit depth at which the data will be segmented.  
+Setup of the Object Manager plugin requires the selection of input data, plus a Segmentation Stack, and parameters that dictate how segmented objects will be assessed.
 
-The StereoMate Threshold Manager plugin is activated in FIJI/ImageJ through the menu:
+The StereoMate Object Manager plugin is activated in FIJI/ImageJ through the menu:
 
-`Plugins > StereoMate > Threshold Manager`
+`Plugins > StereoMate > Object Manager`
 
 This presents the initial dialog:
 
-[[images/03_SM_Threshold_Manager/SM_Threshold_Manager_dialog_714x466.gif]]
+[[images/04_SM_Object_Manager/SM_Object_Manager_dialog_600x426.gif]]
 
 
 * First select the input directory with the [File Selector](https://github.com/stevenjwest/StereoMate/wiki/StereoMate-File-System-Structure-and-Data-Input) - here `00_DATA/` directory is selected.  
