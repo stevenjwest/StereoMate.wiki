@@ -16,7 +16,7 @@ The StereoMate Object Manager plugin is activated in FIJI/ImageJ through the men
 This presents the initial dialog:
 
 <p align="center">
-  <img width="460" height="300" src="images/04_SM_Object_Manager/SM_Object_Manager_dialog_600x426.gif">
+  <img width="600" height="426" src="images/04_SM_Object_Manager/SM_Object_Manager_dialog_600x426.gif">
 </p>
 
 
