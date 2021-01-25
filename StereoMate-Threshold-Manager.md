@@ -58,7 +58,9 @@ This presents the initial dialog:
 ### Establishing Image Segmentation Pipeline:
 
 
-[[images/03_SM_Threshold_Manager/SM_Threshold_Manager_segmentation_700x395.gif]]
+<p align="center">
+  <img width="700" height="395" src="images/03_SM_Threshold_Manager/SM_Threshold_Manager_segmentation_700x395.gif">
+</p>
 
 
 * An Image Window with Panel will now open, with tools for establishing an image segmentation pipeline displayed below the image stack:
