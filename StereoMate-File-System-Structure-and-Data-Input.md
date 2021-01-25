@@ -10,7 +10,10 @@ The FIRST file selector also has a `Constrain:` option.  If the checkbox is sele
 
 This file system layout is recommended to organise the data and its processing & analysis.
 
-[[images/00_Input_Output_Framework/filesystem_structure_example.png]]
+<p align="center">
+  <img width="496" height="348" src="images/00_Input_Output_Framework/filesystem_structure_example.png">
+</p>
+
 
 _Figure 2: Example of file system structure created with StereoMate plugins.  Raw data files are stored into sub-directories in the initial `00_DATA` directory.  StereoMate plugins are run, with the `00_DATA` directory selected as input on the first file selector.  The plugin input is constrained to the appropriate sub-directory containing data to be processed, and the output is written in new directories created next to `00_DATA` : 01 `_DEC` - SM Deconvolution plugin output, 02 `_ROI` - ROI Manager plugin output, 03 `_TM` - Threshold Manager plugin output, 04 `_OM` - Object Manager plugin output, 05 `_ANALYSER` - SM Analyser plugin output_
 
