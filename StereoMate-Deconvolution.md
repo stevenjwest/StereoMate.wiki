@@ -11,7 +11,9 @@ Start the StereoMate Deconvolution plugin, in ImageJ:
 
 This presents the initial dialog:
 
-[[images/01_SM_DEC_screenshots/SM_DEC_dialog_712x480.gif]]
+<p align="center">
+  <img width="712" height="480" src="images/01_SM_DEC_screenshots/SM_DEC_dialog_712x480.gif">
+</p>
 
 
 * First **select the input directory** with the [File Selector](https://github.com/stevenjwest/StereoMate/wiki/StereoMate-File-System-Structure-and-Data-Input) - here `00_DATA/` directory is selected.  
