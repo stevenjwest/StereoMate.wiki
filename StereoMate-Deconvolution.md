@@ -58,8 +58,10 @@ This plugin also contains pre-formed theoretical Point Spread Functions (PSFs) f
 * Immersion, coverglass, mountant RI:  1.518
 * Size: 5 x 5 x 5.5um (XYZ)
 
-
-[[images/01_SM_DEC_screenshots/00_PSF.png]]
+1197 684
+<p align="center">
+  <img width="600" height="343" src="images/01_SM_DEC_screenshots/00_PSF.png">
+</p>
 
 _Figure 1: Example of built-in PSF from StereoMate Deconvolution plugin.  This shows the 488nm excitation PSF in two views: the Z slice with the maximum pixel value (XY) and the Y slice with the maximum pixel value (XZ).  The data has been pseudo-coloured with the displayed look-up table to make the PSFs full structure visible._
 
