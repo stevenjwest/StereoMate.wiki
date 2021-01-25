@@ -1,6 +1,6 @@
 The StereoMate Crop Stacks plugin provides a convenience method for cropping a series of Z Stacks that contain a stitching artefact on their tile scans.
 
-First, an overview of using the plugin is given, then an explanation of the problem of tile stitching artefact.
+First, an overview of plugin usage is given, followed by an explanation of the tile stitching artefact problem.
 
 
 ## Overview

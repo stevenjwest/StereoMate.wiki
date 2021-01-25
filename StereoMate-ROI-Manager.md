@@ -15,15 +15,17 @@ This presents the initial dialog:
 
 * First select the input directory with the [File Selector](https://github.com/stevenjwest/StereoMate/wiki/StereoMate-File-System-Structure-and-Data-Input) - here `00_DATA/` directory is selected.  
 
-    + OPTIONALLY constrain the input to a sub-directory - here to `B_x63_Ref/` (note the output directory name is set based on the input directory name).  
+    + OPTIONALLY constrain the input to a sub-directory - here to `B_x63_Ref/` 
+
+    + NOTE: The output directory name is set based on the input directory name: `02_B_x63_Ref_ROI/`  
 
 * OPTIONALLY select `Use Calibration Image(s):`
 
-    + The input images in this example are reference images containing vital anatomical information, and so their size must be CALIBRATED to the image stacks that contain the data for segmentation.  So, this checkbox is selected.
+    + The input images selected in this example are not the image stacks to be analysed, but are **reference images**, which capture the important anatomical information in a single z slice. So their size must be CALIBRATED to the image stacks that contain the data for segmentation.
 
-    + See the [Calibration Images](#Calibration-Images) section below for more details.
+    + This ensures the user-generated ROIs fit the image stacks used for analysis - see the [Calibration Images](#Calibration-Images) section below for more details.
 
-    + If the `Use Calibration Image(s):` checkbox is selected, a second directory containing images must be selected on the second File Selector.
+    + If the `Use Calibration Image(s):` checkbox is selected, a second directory containing image stack to calibrate to must be selected on the second File Selector.
 
         - The selected directory must contain the same number of images as the first, and the files within the selected directory must match the number and names in the first.
 
@@ -60,22 +62,22 @@ Once complete, the ROIs are saved to the ROI Manager output directory.
     + The SEGMENTED Selection Tool - demonstrated in the above animation, drawing a horizontal line ROI Boundary.
 
 
-* If an ROI boundary **exists entirely within the image**, often the ROI boundary must be sealed to form the enclosed ROI and allow correct ROI selection with the Wand tool.  ROI boundaries can be connected end-to-end with the ROI Linker tool button:
+* If an ROI boundary **exists entirely within the image**, the ROI boundary must be sealed to form the enclosed ROI and enable correct ROI selection with the Wand tool.  ROI boundaries can be connected end-to-end with the **ROI Linker tool button**:
 
     + This links the start and end of a sketched ROI boundary to form a continuous boundary.
 
     + This is used to draw internal ROI boundaries that do not touch the image edge.
 
-    + This is demonstrated in the animation above with the connection of the FREEHAND oval ROI selection.
+    + This is **demonstrated in the animation above with the connection of the FREEHAND oval ROI selection.**
 
 
-* If an ROI boundary **reaches the image edge**, often the ROI boundary must be extended to the edge, to form the enclosed ROI, and allow correct ROI selection with the Wand tool.  ROI Boundaries that reach the image edge can be extended to the edge boundary with the ROI Extender tool button:
+* If an ROI boundary **reaches the image edge**, often the ROI boundary must be extended to the edge, to form the enclosed ROI, and allow correct ROI selection with the Wand tool.  ROI Boundaries that reach the image edge can be extended to the edge boundary with the **ROI Extender tool button**:
 
     + This links the start and end of an ROI boundary to the nearest image edge.
 
     + This is used to ensure ROI boundaries touch the image edge.
 
-    + This is demonstrated in the animation above with with extension of the SEGMENTED horizontal line ROI selection.
+    + This is **demonstrated in the animation above with with extension of the SEGMENTED horizontal line ROI selection.**
 
 
 #### Select ROIs:
@@ -132,9 +134,11 @@ Once complete, the ROIs are saved to the ROI Manager output directory.
 
 ## Calibration Images
 
-It is often desirable to have anatomical markers included within the image stacks to determine tissue region borders.  However, including anatomical markers in full z stacks will consume extra imaging time and data storage space.  Therefore, one solution is to acquire one or a small number of full resolution z slices from the tissue containing the anatomical marker for ROI selection (the *reference image*), and then acquire in the same location a full z stack containing only the object markers for analysis (the *image stack*).
+It is often desirable to have anatomical markers included within the image stacks to determine tissue region borders.  However, including anatomical markers that are not used for stereological analysis in full z stacks will consume extra imaging time and data storage space.  Therefore, one solution is to acquire one or a small number of full resolution z slices from the tissue containing the anatomical marker for ROI selection (the *reference image*), and then acquire in the same location a full z stack containing only the object markers for analysis (the *image stack*).
 
-A second problem arises with this setup.  In theory the reference image and image stack should always overlap perfectly in XY, but in practice, if they are tile scans and are stitched together using an [image stitching algorithm](https://en.wikipedia.org/wiki/Image_stitching#Image_stitching_algorithms), often the image widths and heights will be slightly different, due to the stitching process.
+* For example: In the above images there is GFP (green) and Synapsin1 (red), both of which will be analysed with StereoMate, and IB4 (blue), an ANATOMICAL MARKER only labelled to help delineate ROI boundaries (this is from the spinal cord - IB4 marks lamina 2 in the dorsal horn).  Therefore, for each sample an **image stack** was taken of GFP and Synapsin1, and a single Z slice in the centre of this stack was taken containing GFP Synapsin1 and IB4 as the **reference image**.
+
+A second problem arises with this setup.  In theory the reference image and image stack should always overlap in XY, but in practice, if they are tile scans and are stitched together using an [image stitching algorithm](https://en.wikipedia.org/wiki/Image_stitching#Image_stitching_algorithms), often the image widths and heights will be slightly different, due to variance in the stitching process.
 
 This causes a problem with ROI Selection - if the ROIs are selected in the reference image, and this image is smaller in XY than the image stack, any ROI regions that contact the right or bottom edges in the reference image will not reach these edges in the image stack.  The ROIs will then be interpreted by the Stereological Filter as ending in the image, and this will significantly impact on automated stereological assessment.  This is overcome by ensuring the reference image is the same width and height as the image stack.
 

@@ -1,10 +1,16 @@
 # Welcome to the StereoMate wiki!
 
-StereoMate is a suite of ImageJ plugins designed to **perform automated stereological analysis on confocal image stacks**.  The StereoMate pipeline develops image segmentation protocols with rigorous validation, and extracts object-level multivariate data in an automated and stereological manner.
+StereoMate is a suite of ImageJ plugins designed to **perform automated stereological analysis on confocal image stacks**.  
 
-For a whistle-stop tour see [Quick start](Quick-start).
+The StereoMate pipeline:
 
-The software is freely [available in FIJI/ImageJ](Installing-StereoMate-into-ImageJ) comprises a common [file structure](StereoMate-File-System-Structure-and-Data-Input) for the batch processing of image stacks through the StereoMate pipeline. 
+* Develops image segmentation protocols with rigorous validation
+
+* Extracts an object-level multivariate dataset in an automated and stereological manner.
+
+For a whistle-stop tour see [Quick start](Quick-start), otherwise navigate the documentation in the panel to the left.
+
+The software is [freely available for download in FIJI/ImageJ](Installing-StereoMate-into-ImageJ) comprises a [common file structure](StereoMate-File-System-Structure-and-Data-Input) for the batch processing of image stacks through the StereoMate pipeline. 
 
 The StereoMate pipeline consists of:
 
