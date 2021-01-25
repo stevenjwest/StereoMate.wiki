@@ -21,7 +21,9 @@ Below the Image Panel is the Tool Panel.  This contains a set of common tools fo
 
 Any image possessing more than one channel will have a Channel Navigation tool.  The channels are displayed as **checkboxes**, and can be activated and de-activated by a `left-mouse click`, or by pressing the respective numbers on the keyboard (e.g. `1`, `2`, etc.).
 
-[[images/00_IWP/IWP_channels_600x338.gif]]
+<p align="center">
+  <img width="600" height="338" src="images/00_IWP/IWP_channels_600x338.gif">
+</p>
 
 *Image Window - Example of channel navigation.*
 
@@ -40,7 +42,9 @@ The Slice Navigation tool has two boxes - indicating the `First Slice` and `Last
 
 * **DECREASE Z PROJECTION THICKNESS**: By holding the `alt` key, the **projection thickness** can be increased by increasing the Last slice (`alt + Right Arrow Key`) or the First slice (`alt + Left Arrow Key`).
 
-[[images/00_IWP/IWP_slices_600x340.gif]]
+<p align="center">
+  <img width="600" height="340" src="images/00_IWP/IWP_slices_600x340.gif">
+</p>
 
 *Image Window - Example of slice navigation.*
 
