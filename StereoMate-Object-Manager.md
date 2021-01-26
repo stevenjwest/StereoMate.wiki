@@ -153,10 +153,36 @@ _Object classification.  Objects can be selected and classified.  When classifie
 
         - Manual view:  The default.  This colour codes objects based on user classification.  Any object can be selected by the user and classified into one of three standard classes:  FEATURE, NON-FEATURE, CONNECTED.
 
-    - The buttons on the right of the Object Annotation panel allow the user to view object data:
 
-        - 
+The buttons on the right of the Object Annotation panel allow the user to view object data:
 
+* **Plot of all data:**
+
+    - A weka-based visualisation window is opened showing all object data.
+
+    - The different attributes can be visualised on the X and Y axes.
+
+    - Object points can be colour coded based on an attribute.
+
+
+
+
+* **Plot of manually classified data only:**
+
+    - A weka-based visualisation window is opened showing only manually classified object data. 
+
+    - The different attributes can be visualised on the X and Y axes.
+
+    - Object points can be colour coded based on an attribute.
+
+
+
+
+* **Table of all data:**
+
+    - A weka-based table window is opened showing all object data.
+
+    - The table data can be sorted by clicking on the column headings.
 
 
 * **Object Data:**
