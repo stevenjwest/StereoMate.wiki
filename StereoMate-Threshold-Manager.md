@@ -179,7 +179,7 @@ The image filter can be selected, its options set, and it can be previewed in th
 _Image filters can be selected from the list, and parameters set for them.  A preview of the image filtering can be seen by checking the preview checkbox on the right.  Once a filter and its parameters have been selected, the filter can be added to the procedure list by pressing the `Add Algorithm` button._
 
 
-This also includes a CUSTOM filter option, where any custom image filter can be applied to the image - with the following constraints:
+The pre-processing panel also includes a CUSTOM filter option, where any custom image filter can be applied to the image - with the following constraints:
 
 
 <p align="center">
