@@ -86,7 +86,7 @@ Next are options on object assessment:
 
         - Open each image, apply the segmentation procedure, and extract measures across all objects (as defined by the Object Assessment Mode and Object Connectivity).  This data is saved to the output directory as `.arff` files for use in the Weka workbench.
 
-        - After all images have had all segmented objects mapped, the first image stack is opened in an Image Window with Panel, and the Object Manager tools are provided on the panel for object assessment and for establishing object filters.
+        - After all images have had all segmented objects mapped, the first image stack is opened in an [Image Window with Panel](https://github.com/stevenjwest/StereoMate/wiki/StereoMate-Image-Window-with-Panel), and the Object Manager tools are provided on the panel for object assessment and for establishing object filters.
 
 
 
@@ -234,7 +234,6 @@ _A weka-based window shows a table of all object data for visualisation in param
         - Selection String: This determines the number and distribution of object selection with biased selection.  The sum of the values is the number of objects selected.  The number of comma-separate values indicates how the High and Low probability interval is distributed among the selection.  For example the default 1,2,4,2,1 String indicates (1+2+4+2+1) 10 objects are selected, and the default probability interval (0.0-1.0) is distributed into 0.0-0.2, 0.2-0.4, 0.4-0.6, 0.6-0.8, 0.8-1.0 intervals (5 intervals as there are 5 comma-separated values).  In each interval the respective number of objects is selected - 1 in 0.0-2, 2 in 0.2-0.4, 4 in 0.4-0.6, etc.
 
 
-
 <p align="center">
   <img width="350" height="620" src="images/04_SM_Object_Manager/SM_OM_object-selection-crop-anno-984x1741.jpg">
 </p>
@@ -243,7 +242,31 @@ _A weka-based window shows a table of all object data for visualisation in param
 _Object Sample Selection: The class of object for biased selection can be set in the dropdown box - here it is set to `Feature`.  Random object selection can be made with the top button.  Biased object selection can be made with the bottom button.  The OPTIONS button opens the options panel - here the High and Low probability interval can be set for biased selection, the number of objects and random number generator seed for random selection set, and the Selection String for biased object selection set._
 
 
-* **Object Selection by Attribute:**
+* Once a selection of objects has been made, the Object Manager enters into Object Selection Mode:
+
+    - The first object in the sample is selected - highlighted in pink, and the image projection is set around the object.
+
+    - Objects can be navigated via the `>` and `<` keys
+
+    - The z projection can be navigated with the LEFT and RIGHT arrow keys: hold SHIFT to decrease z stack, hold alt to increase z stack
+    
+        - See [Image Window with Panel](https://github.com/stevenjwest/StereoMate/wiki/StereoMate-Image-Window-with-Panel) for further details on navigating the image stack.
+
+
+
+
+* **Object Selection by Attribute:** Select set objects based on an attribute
+
+    - Objects can be selected
+
+
+
+<p align="center">
+  <img width="350" height="382" src="images/04_SM_Object_Manager/SM_OM_object-attr-sel-crop-anno-1001x1092.jpg">
+</p>
+
+
+__
 
 
 * **Set Object Filter:**
