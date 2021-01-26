@@ -86,14 +86,14 @@ The initial Threshold Manager Main Panel contains the following tools:
 </p>
 
 
-* **Active Channel:**  This is used to select which channel the image segmentation pipeline will be applied to.  
+* **Active Channel:**  Highlighted in RED above. This is used to select which channel the image segmentation pipeline will be applied to.  
 
     - By default the first channel is selected; to develop an image segmentation pipeline for another channel, it should be selected here first.  
 
     - The Active Channel is a COPY of the selected channel, and the image segmentation pipeline will be applied to this copy, displayed separately with a white look-up table. The Active Channel can be viewed by activating the checkbox below the Active Channel numeric field.
 
 
-* **Pre-Processing, Thresholding, Post-Processing Buttons:**  These three buttons allow the user to set a series of filters on the Active Channel:
+* **Pre-Processing, Thresholding, Post-Processing Buttons:**  Highlighted in YELLOW above.  These three buttons allow the user to set a series of filters on the Active Channel:
 
     - Pressing one of these buttons activates a new panel for filter selection.  Filter Selection involves selecting an option in a dropdown box, and then setting the parameters for this filter.  Once selected, the filter can be previewed by checking the preview checkbox, and added to the image segmentation pipeline by pressing the Add Algorithm button (or the selection cancelled via the Cancel Button).  The user is then returned to the Threshold Manager Main Panel.
 
@@ -106,7 +106,7 @@ The initial Threshold Manager Main Panel contains the following tools:
     - **Post-Processing:** This section contains pre-set filters for binary images, including erode, dilate, fill holes, and skeletonise.  These may be useful to help clean up an image segmentation pipeline - although are rarely used in practice.
 
 
-* As image processing steps are added to the segmentation pipeline, they will appear in the Main Panel in the list panel:
+* **List Panel:** Highlighted in GREEN above. As image processing steps are added to the segmentation pipeline, they will appear in the Main Panel in the list panel:
 
     - As each image processing step is added, it is initially INACTIVE.  Each step can be turned on by pressing the Toggle Item button to the top right of the list.  When an image processing step is toggled on, the Active Channel is processed using the selected filter, and its result is displayed in the image panel.
 
@@ -121,6 +121,13 @@ The initial Threshold Manager Main Panel contains the following tools:
     - The ORDER of the image processing steps can be modified with the up and down arrows to the left of the list panel: These will move any selected processing step up and down the list.
 
 
+* **Filter Parameters Panel:**  Highlighted in BLUE above. 
+
+    - This provides an overview of the parameters for each filter listed in the List Panel.
+
+    - Selecting an image filter in the list panel will display its parameters in the filter parameters panel.
+
+
 * Once a set of image filters have been selected and activated, an initial visual assessment of the accuracy of the segmentation pipeline can be viewed in the image panel:
 
     - The Active Channel can be toggled on and off, along with the raw greyscale channel(s) to compare the segmentation result with the raw greyscale data.
@@ -132,7 +139,7 @@ The initial Threshold Manager Main Panel contains the following tools:
         - This will open the previous/next image in the directory, and apply the segmentation pipeline to it for viewing.
 
 
-* When a segmentation pipeline has been established that offers good segmentation results with this initial assessment, it can be saved to disk for use in the subsequent StereoMate plugins:
+* **Image Navigation and Save Segmentation buttons:** Highlighted in MAGENTA above.  When a segmentation pipeline has been established that offers good segmentation results with this initial assessment, it can be saved to disk for use in the subsequent StereoMate plugins:
 
     - The **Save Segmentation Procedure button** (far bottom right) will open a dialog to save the current segmentation pipeline to xml file.  The default title incorporates each image filter title for easy identification, but this can be altered by the user as desired.  Pressing OK on this dialog will save this XML file to the output directory of this plugin (Cancel will cancel the saving).
 
