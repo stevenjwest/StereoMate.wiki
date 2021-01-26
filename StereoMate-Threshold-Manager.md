@@ -79,6 +79,12 @@ _Setup a segmentation pipeline. Select different image filters from the main pan
 
     + The initial Threshold Manager Main Panel contains the following tools:
 
+
+<p align="center">
+  <img width="700" height="71" src="images/03_SM_Threshold_Manager/SM_Threshold_Manager_main-panel-crop-anno.png">
+</p>
+
+
         - **Active Channel:**  This is used to select which channel the image segmentation pipeline will be applied to.  
 
             - By default the first channel is selected; to develop an image segmentation pipeline for another channel, it should be selected here first.  
