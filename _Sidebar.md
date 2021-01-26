@@ -51,6 +51,8 @@
 
  [Establishing Image Threshold Procedure](StereoMate-Threshold-Manager#Establishing-Image-Threshold-Procedure)
 
+ [Image Segmentation Tips](StereoMate-Threshold-Manager#Image-Segmentation-Tips)
+
 ---
 
 ### [StereoMate Object Manager](StereoMate-Object-Manager)
