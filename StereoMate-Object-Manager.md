@@ -104,7 +104,51 @@ The Object Manager presents the user with a series of tools:
 _The Object Manager presents an Image Window with Panel with the following tools: Object Annotation (red), view Object Data (yellow), Object Sample Selection (green), Object Selection by Attribute (cyan), Set Object Filter (magenta), Import Object Classifier (orange), Navigation and Utilities (blue)._
 
 
-* **Object Annotation:**
+<p align="center">
+  <img width="700" height="628" src="images/04_SM_Object_Manager/SM_Object_Manager_manual-selection-crop-anno-1181x1060.jpg">
+</p>
+
+
+_Objects can be manually selected and their data viewed. Here an object is selected (highlighted in pink, red box), and data on this object is shown in the Object Annotation panel (green box)._
+
+
+* **Object Annotation:** Objects can be selected, their data viewed, and classified into different classes: FEATURE, NON-FEATURE, CONNECTED
+
+    - Any segmented object in the image window can be selected:
+
+        - The user can click on any white object in the image window to select it.  Selected objects are highlighted in pink.
+
+    - Data on selected objects is presented in the OBject Annotation text box:
+
+        - By default this shows the object number, its size (in pixels),  its measure of sphericity, and its classification.
+
+    - Selected objects can be classified into one of three preset classes:
+
+        - FEATURE objects: Objects that are of interest to any further analysis.  Objects classified as FEATURE are colour coded GREEN.
+
+        - NON-FEATURE objects: Objects that should be excluded from any further analysis.  Objects classified as NON-FEATURE are colour coded RED.
+
+        - CONNECTED objects: Segmentation errors where two or more FEATURE objects have become connected.  This class allows the tracking of these objects, and the possibility of classifying similar objects through a Weka-based machine learning classifier.  Objects classified as CONNECTED are colour coded BLUE.
+
+
+
+
+
+* **Object Annotation: View tools**
+
+    - The View tools enable the user to toggle between views:
+
+        - Three views are available: Filter view, Classifier view, Manual view
+
+        - Filter view: This colour codes objects based on any applied Object Filter.  See *Set Object Filter* below.  This view is only available when an object filter is applied.
+
+        - Classifier view: This colour codes objects based on any imported Object Classifier.  See *Import Object Classifier below.  This view is only available when an object classifier has been imported.
+
+        - Manual view:  The default.  This colour codes objects based on user classification.  Any object can be selected by the user and classified into one of three standard classes:  FEATURE, NON-FEATURE, CONNECTED.
+
+    - The buttons on the right of the Object Annotation panel allow the user to view object data:
+
+        - 
 
 
 
