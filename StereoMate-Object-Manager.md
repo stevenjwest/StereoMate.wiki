@@ -28,12 +28,13 @@ This presents the initial dialog:
 
 * First select the input directory with the [File Selector](https://github.com/stevenjwest/StereoMate/wiki/StereoMate-File-System-Structure-and-Data-Input) - here `00_DATA/` directory is selected.  
 
-    + OPTIONALLY constrain the input to a sub-directory - here to `C_x63_NYQ/` 
+    + OPTIONALLY constrain the input to a sub-directory - here the processing is constrained to the sub-directory `A_x63wd_1um_0-5AU_TDP43_DRG/`
 
-    + NOTE: The output directory name is set based on the input directory name - `03_C_x63_NYQ_TM/`
+    + Note the output directory name is set based on the input directory name: `03_A_x63wd_1um_0-5AU_TDP43_DRG_OM`
 
+        - The SUFFIX `_OM` indicates this output directory contains output from the Object Manager plugin.
 
-* Next select the `Bit Depth:`
+* Next select the `Threshold Procedure:`
 
     + This allows the input image bit depth to be adjusted in preparation for image segmentation:
     
