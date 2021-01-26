@@ -1,10 +1,11 @@
-The StereoMate Object Manager plugin provides a user interface to **validate an image segmentation pipeline** on confocal image stacks.  
+The StereoMate Object Manager plugin provides a user interface to **validate an image segmentation pipeline** on confocal image stacks:
 
 
-* It enables samples of segmented objects to be assessed by the user
+* Assessment of segmented objects by the user.
 
 
-* It further provides a mechanism for setting object filters based on object properties.
+* Developing object filter based on object properties.
+
 
 Accurate 3D segmentation of objects is essential for high quality object-level assessment, therefore careful assessment and validation of segmentation at the object-level is necessary.  Through careful assessment of a sample of objects, the level of error in segmentation can be established, and the image segmentation procedure can be adjusted (via the [Threshold Manager plugin](https://github.com/stevenjwest/StereoMate/wiki/StereoMate-Threshold-Manager)) as necessary to help reduce these errors.
 
@@ -89,7 +90,42 @@ Next are options on object assessment:
 
 
 
-### Establishing Image Segmentation Pipeline:
+### Object Manager Panel
+
+
+The Object Manager presents the user with a series of tools:
+
+
+
+
+
+* **Object Annotation:**
+
+
+
+* **Object Data:**
+
+
+* **Object Sample Selection:**
+
+
+* **Object Selection by Attribute:**
+
+
+* **Set Object Filter:**
+
+
+* **Import Object Classifier:**
+
+
+* **Navigate Sample Images and Utilities:**
+
+
+### Object Assessment
+
+
+
+### Object Filters
 
 
 [[images/03_SM_Threshold_Manager/SM_Threshold_Manager_segmentation_700x395.gif]]
