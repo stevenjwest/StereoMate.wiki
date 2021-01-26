@@ -42,9 +42,11 @@ This presents the initial dialog:
             
             - Therefore, the recommended workflow in StereoMate is to acquire data at 16 bit, and to then resample the image to 8 bit prior to the application of the segmentation pipeline.
             
-            - This has the added bonus of ensuring the image data is *perfectly sampled* at 8 bit, by using all the available dynamic range, which is impossible to achieve when imaging and acquiring at 8 bit (as when approaching the detector exposure limits during acquisition, typically some pixels will be over-exposed).
+                - This has the added bonus of ensuring the image data is *perfectly sampled* at 8 bit, by using all the available dynamic range, which is impossible to achieve when imaging and acquiring at 8 bit (as when approaching the detector exposure limits during acquisition, typically some pixels will be over-exposed).
             
-        + RECOMMEND selecting `8 bit` (the default).
+        + The Threshold Manager plugin can automatically convert images to the desired bit depth, correctly mapping pixels from the old bit depth to the new bit depth using the stack histogram.  To perform the conversion, select the desired output bit depth in the dialog.
+
+            - RECOMMEND selecting `8 bit` (the default): however it may be desirable to median filter the images before performing the bit conversion (for example, if there are one or two very high pixel values that would skew the conversion to 8-bit to under-sample the data).
 
 
 * Press `PROCESS` to begin the Threshold Manager plugin:
