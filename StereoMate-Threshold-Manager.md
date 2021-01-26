@@ -160,7 +160,7 @@ The pre-processing panel contains a set of filters used before the image thresho
 
 
 <p align="center">
-  <img width="1659" height="468" src="images/03_SM_Threshold_Manager/SM_Threshold_Manager_pre-processing-top-crop.png">
+  <img width="700" height="197" src="images/03_SM_Threshold_Manager/SM_Threshold_Manager_pre-processing-top-crop.png">
 </p>
 
 
@@ -172,7 +172,7 @@ The image filter can be selected, its options set, and it can be previewed in th
 
 
 <p align="center">
-  <img width="2346" height="750" src="images/03_SM_Threshold_Manager/SM_Threshold_Manager_pre-processing-preview-crop.png">
+  <img width="700" height="224" src="images/03_SM_Threshold_Manager/SM_Threshold_Manager_pre-processing-preview-crop.png">
 </p>
 
 
@@ -183,7 +183,7 @@ This also includes a CUSTOM filter option, where any custom image filter can be 
 
 
 <p align="center">
-  <img width="1683" height="502" src="images/03_SM_Threshold_Manager/SM_Threshold_Manager_pre-processing-bottom-crop.png">
+  <img width="700" height="209" src="images/03_SM_Threshold_Manager/SM_Threshold_Manager_pre-processing-bottom-crop.png">
 </p>
 
 
@@ -203,7 +203,7 @@ Any imagej plugin can be added as long as it is recordable. Any plugin can be re
 
 
 <p align="center">
-  <img width="1094" height="265" src="images/03_SM_Threshold_Manager/SM_Threshold_Manager_record-custom-crop.png">
+  <img width="700" height="170" src="images/03_SM_Threshold_Manager/SM_Threshold_Manager_record-custom-crop.png">
 </p>
 
 
@@ -215,7 +215,7 @@ Under the `custom` option in pre-processing panel, any plugin can be added by ad
 
 
 <p align="center">
-  <img width="2673" height="608" src="images/03_SM_Threshold_Manager/SM_Threshold_Manager_pre-processing-custom-crop.png">
+  <img width="700" height="159" src="images/03_SM_Threshold_Manager/SM_Threshold_Manager_pre-processing-custom-crop.png">
 </p>
 
 
