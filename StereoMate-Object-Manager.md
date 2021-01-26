@@ -131,6 +131,13 @@ _Objects can be manually selected and their data viewed. Here an object is selec
         - CONNECTED objects: Segmentation errors where two or more FEATURE objects have become connected.  This class allows the tracking of these objects, and the possibility of classifying similar objects through a Weka-based machine learning classifier.  Objects classified as CONNECTED are colour coded BLUE.
 
 
+<p align="center">
+  <img width="700" height="427" src="images/04_SM_Object_Manager/SM_OM_obj-class-1500x915.jpg">
+</p>
+
+
+_Object classification.  Objects can be selected and classified.  When classified manually, the objects are colour coded in the Manual View: 
+ FEATURE - Green, NON-FEATURE - Red, CONNECTED - Blue._
 
 
 
