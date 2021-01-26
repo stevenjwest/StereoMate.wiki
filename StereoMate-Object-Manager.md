@@ -165,6 +165,13 @@ The buttons on the right of the Object Annotation panel allow the user to view o
     - Object points can be colour coded based on an attribute.
 
 
+<p align="center">
+  <img width="700" height="427" src="images/04_SM_Object_Manager/SM_OM_plot-all-1200x733.jpg">
+</p>
+
+
+_A weka-based window shows a plot of all object data for visualisation in parameter space._
+
 
 
 * **Plot of manually classified data only:**
@@ -176,6 +183,13 @@ The buttons on the right of the Object Annotation panel allow the user to view o
     - Object points can be colour coded based on an attribute.
 
 
+<p align="center">
+  <img width="700" height="427" src="images/04_SM_Object_Manager/SM_OM_plot-man-1200x732.jpg">
+</p>
+
+
+_A weka-based window shows a plot of manually classified object data for visualisation in parameter space._
+
 
 
 * **Table of all data:**
@@ -183,6 +197,14 @@ The buttons on the right of the Object Annotation panel allow the user to view o
     - A weka-based table window is opened showing all object data.
 
     - The table data can be sorted by clicking on the column headings.
+
+
+<p align="center">
+  <img width="700" height="427" src="images/04_SM_Object_Manager/SM_OM_table-all-1200x734.jpg">
+</p>
+
+
+_A weka-based window shows a table of all object data for visualisation in parameter space._
 
 
 * **Object Data:**
