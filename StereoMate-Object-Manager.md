@@ -96,6 +96,9 @@ Next are options on object assessment:
 The Object Manager presents the user with a series of tools:
 
 
+<p align="center">
+  <img width="700" height="427" src="images/04_SM_Object_Manager/SM_Object_Manager_IWP-anno-738x450.png">
+</p>
 
 
 
