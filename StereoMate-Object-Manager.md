@@ -96,7 +96,12 @@ Next are options on object assessment:
 The Object Manager presents the user with a series of tools:
 
 
+<p align="center">
+  <img width="700" height="427" src="images/04_SM_Object_Manager/SM_Object_Manager_IWP-anno-738x450.png">
+</p>
 
+
+_The Object Manager presents an Image Window with Panel with the following tools: Object Annotation (red), view Object Data (yellow), Object Sample Selection (green), Object Selection by Attribute (cyan), Set Object Filter (magenta), Import Object Classifier (orange), Navigation and Utilities (blue)._
 
 
 * **Object Annotation:**
