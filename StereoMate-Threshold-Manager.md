@@ -71,7 +71,11 @@ This presents the initial dialog:
 
     + The initial Threshold Manager Main Panel contains the following tools:
 
-        - **Active Channel:**  This is used to select which channel the image segmentation pipeline will be applied to.  By default the first channel is selected, and to develop an image segmentation pipeline for the second channel, it should be selected here first.  The Active Channel is a COPY of the channel selected, and the image segmentation pipeline will be applied to this copy, displayed separately with a white look-up table. The Active Channel can be viewed by activating the checkbox below the Active Channel numeric field.
+        - **Active Channel:**  This is used to select which channel the image segmentation pipeline will be applied to.  
+
+            - By default the first channel is selected; to develop an image segmentation pipeline for another channel, it should be selected here first.  
+
+            - The Active Channel is a COPY of the selected channel, and the image segmentation pipeline will be applied to this copy, displayed separately with a white look-up table. The Active Channel can be viewed by activating the checkbox below the Active Channel numeric field.
 
         - **Pre-Processing, Thresholding, Post-Processing Buttons:**  These three buttons allow the user to set a series of filters on the Active Channel:
 
