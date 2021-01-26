@@ -223,6 +223,53 @@ _Here the Multi-OTSU Segmentation plugin is being added with command: 'Multi-OTS
 
 
 
+#### Thresholding panel
+
+
+The Thresholding Panel provides access to ImageJ's auto-threshold algorithms.
+
+
+<p align="center">
+  <img width="700" height="164" src="images/03_SM_Threshold_Manager/SM_Threshold_Manager_threshold-crop-808x189.png">
+</p>
+
+
+_The Thresholding panel provides access to ImageJ's auto-thresholding algorithms.  Once selected, the user can choose any of the built-in image segmentation plugins to run on the image stack._
+
+
+
+#### Post-Processing panel
+
+
+The Post-Processing Panel provides access to binary filters that are available in ImageJ:
+
+
+<p align="center">
+  <img width="700" height="214" src="images/03_SM_Threshold_Manager/SM_Threshold_Manager_post-processing-crop-800x245.png">
+</p>
+
+
+
+_The post-processing panel provides access to all binary filters in ImageJ._
+
+
+
+#### Main Panel - Toggling Image Filters
+
+
+The image filters added to the list can be toggled on and off with the toggle button:
+
+
+<p align="center">
+  <img width="700" height="377" src="images/03_SM_Threshold_Manager/SM_Threshold_Manager_main-seg-stack-crop-800x431.png">
+</p>
+
+
+_The list panel provides options to move items up and down the list, and to save a snapshot of the current image slice (left hand panel).  Each item can be selected in the list, and toggled on/off, edited and deleted (right hand panel).  On the far right, the filter parameters panel shows the parameters for the currently selected item._
+
+
+
+
 ### Image Segmentation Tips:
 
 * **SUMMARY:**
