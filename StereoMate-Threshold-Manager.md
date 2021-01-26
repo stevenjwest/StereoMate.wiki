@@ -19,6 +19,7 @@ This presents the initial dialog:
 <p align="center">
   <img width="714" height="466" src="images/03_SM_Threshold_Manager/SM_Threshold_Manager_dialog_714x466.gif">
 </p>
+
 _Threshold Manager dialog: Select input directory, constrain to any sub-directory, and select data bit depth.  The output directory name is automatically set._
 
 * First select the input directory with the [File Selector](https://github.com/stevenjwest/StereoMate/wiki/StereoMate-File-System-Structure-and-Data-Input) - here `00_DATA/` directory is selected.  
@@ -63,6 +64,7 @@ _Threshold Manager dialog: Select input directory, constrain to any sub-director
 <p align="center">
   <img width="700" height="395" src="images/03_SM_Threshold_Manager/SM_Threshold_Manager_segmentation_700x395.gif">
 </p>
+
 _Setup a segmentation pipeline. Select different image filters from the main panel - here 3D median filter and then OTSU segmentation is selected.  Run the image filters on the input image by toggling them on, to display the results in the Active Channel (shown with a white LUT). Save the segmentation pipeline to xml file via the Save button on the right, and give the pipeline a descriptive name._
 
 * An Image Window with Panel will now open, with tools for establishing an image segmentation pipeline displayed below the image stack:
