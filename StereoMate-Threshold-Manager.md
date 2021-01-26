@@ -77,7 +77,8 @@ _Setup a segmentation pipeline. Select different image filters from the main pan
 
         - The image is displayed as a max Z Projection by default - change this by editing the numbers in the `First` and `Last` numeric fields.
 
-    + The initial Threshold Manager Main Panel contains the following tools:
+
+The initial Threshold Manager Main Panel contains the following tools:
 
 
 <p align="center">
@@ -85,53 +86,57 @@ _Setup a segmentation pipeline. Select different image filters from the main pan
 </p>
 
 
-        - **Active Channel:**  This is used to select which channel the image segmentation pipeline will be applied to.  
+* **Active Channel:**  This is used to select which channel the image segmentation pipeline will be applied to.  
 
-            - By default the first channel is selected; to develop an image segmentation pipeline for another channel, it should be selected here first.  
+    - By default the first channel is selected; to develop an image segmentation pipeline for another channel, it should be selected here first.  
 
-            - The Active Channel is a COPY of the selected channel, and the image segmentation pipeline will be applied to this copy, displayed separately with a white look-up table. The Active Channel can be viewed by activating the checkbox below the Active Channel numeric field.
+    - The Active Channel is a COPY of the selected channel, and the image segmentation pipeline will be applied to this copy, displayed separately with a white look-up table. The Active Channel can be viewed by activating the checkbox below the Active Channel numeric field.
 
-        - **Pre-Processing, Thresholding, Post-Processing Buttons:**  These three buttons allow the user to set a series of filters on the Active Channel:
 
-            - Pressing one of these buttons activates a new panel for filter selection.  Filter Selection involves selecting an option in a dropdown box, and then setting the parameters for this filter.  Once selected, the filter can be previewed by checking the preview checkbox, and added to the image segmentation pipeline by pressing the Add Algorithm button (or the selection cancelled via the Cancel Button).  The user is then returned to the Threshold Manager Main Panel.
+* **Pre-Processing, Thresholding, Post-Processing Buttons:**  These three buttons allow the user to set a series of filters on the Active Channel:
 
-            - Each button has the same filter selection panel, but with different pre-set filters available, described next:
+    - Pressing one of these buttons activates a new panel for filter selection.  Filter Selection involves selecting an option in a dropdown box, and then setting the parameters for this filter.  Once selected, the filter can be previewed by checking the preview checkbox, and added to the image segmentation pipeline by pressing the Add Algorithm button (or the selection cancelled via the Cancel Button).  The user is then returned to the Threshold Manager Main Panel.
 
-            - **Pre-Processing:**  This section contains pre-set filters (2D and 3D options) for smoothing greyscale images, including mean, median, gaussian blur, unsharp mask, and the option to add a custom image filter.  These are utilised prior to applying image thresholding filters, with the aim of reducing noise and enhancing image signal of interest (signal from the objects to be segmented).  Their usage is discussed below in [Image Segmentation Tips](StereoMate-Threshold-Manager#Image-Segmentation-Tips).
+    - Each button has the same filter selection panel, but with different pre-set filters available, described next:
 
-            - **Thresholding:**  This section contains pre-set filters for thresholding greyscale images, including the built-in Auto-Threshold algorithms in ImageJ (Otsu, isodata, etc), and the option to add a custom image segmentation step.  Their usage is discussed below in [Image Segmentation Tips](StereoMate-Threshold-Manager#Image-Segmentation-Tips).
+    - **Pre-Processing:**  This section contains pre-set filters (2D and 3D options) for smoothing greyscale images, including mean, median, gaussian blur, unsharp mask, and the option to add a custom image filter.  These are utilised prior to applying image thresholding filters, with the aim of reducing noise and enhancing image signal of interest (signal from the objects to be segmented).  Their usage is discussed below in [Image Segmentation Tips](StereoMate-Threshold-Manager#Image-Segmentation-Tips).
 
-            - **Post-Processing:** This section contains pre-set filters for binary images, including erode, dilate, fill holes, and skeletonise.  These may be useful to help clean up an image segmentation pipeline - although are rarely used in practice.
+    - **Thresholding:**  This section contains pre-set filters for thresholding greyscale images, including the built-in Auto-Threshold algorithms in ImageJ (Otsu, isodata, etc), and the option to add a custom image segmentation step.  Their usage is discussed below in [Image Segmentation Tips](StereoMate-Threshold-Manager#Image-Segmentation-Tips).
 
-    - As image processing steps are added to the segmentation pipeline, they will appear in the Main Panel in the list panel:
+    - **Post-Processing:** This section contains pre-set filters for binary images, including erode, dilate, fill holes, and skeletonise.  These may be useful to help clean up an image segmentation pipeline - although are rarely used in practice.
 
-        - As each image processing step is added, it is initially INACTIVE.  Each step can be turned on by pressing the Toggle Item button to the top right of the list.  When an image processing step is toggled on, the Active Channel is processed using the selected filter, and its result is displayed in the image panel.
 
-            - A set of the same processing step with different settings can be added, and sequentially toggled to test different image filter parameters on image segmentation.  Only the ACTIVE image processing steps will be saved to the output Segmentation Pipeline.
+* As image processing steps are added to the segmentation pipeline, they will appear in the Main Panel in the list panel:
 
-        - Any image processing steps can be selected in the list panel, which will show the parameters of this processing step in the settings panel to the right.  The selected step can be edited or deleted with the buttons to the middle right and bottom right of the panel.
+    - As each image processing step is added, it is initially INACTIVE.  Each step can be turned on by pressing the Toggle Item button to the top right of the list.  When an image processing step is toggled on, the Active Channel is processed using the selected filter, and its result is displayed in the image panel.
 
-            - Editing the image processing step will re-activate the filter selection panel for this step.  The parameters can be adjusted, and the image processing step re-added to the segmentation pipeline as before.
+        - A set of the same processing step with different settings can be added, and sequentially toggled to test different image filter parameters on image segmentation.  Only the ACTIVE image processing steps will be saved to the output Segmentation Pipeline.
 
-            - Deleting the image processing step will remove it from the segmentation pipeline.
+    - Any image processing steps can be selected in the list panel, which will show the parameters of this processing step in the settings panel to the right.  The selected step can be edited or deleted with the buttons to the middle right and bottom right of the panel.
 
-        - The ORDER of the image processing steps can be modified with the up and down arrows to the left of the list panel: These will move any selected processing step up and down the list.
+        - Editing the image processing step will re-activate the filter selection panel for this step.  The parameters can be adjusted, and the image processing step re-added to the segmentation pipeline as before.
 
-    - Once a set of image filters have been selected and activated, an initial visual assessment of the accuracy of the segmentation pipeline can be viewed in the image panel:
+        - Deleting the image processing step will remove it from the segmentation pipeline.
 
-        - The Active Channel can be toggled on and off, along with the raw greyscale channel(s) to compare the segmentation result with the raw greyscale data.
+    - The ORDER of the image processing steps can be modified with the up and down arrows to the left of the list panel: These will move any selected processing step up and down the list.
 
-        - The Z projection can be edited, and the image can be zoomed and panned to view the segmentation results in more detail as described in the [Image Window with Panel](https://github.com/stevenjwest/StereoMate/wiki/StereoMate-Image-Window-with-Panel) page.
 
-        - The segmentation pipeline can be viewed on other image stacks in the input directory via the large LEFT and RIGHT ARROW buttons on the far right of the threshold manager main panel:
+* Once a set of image filters have been selected and activated, an initial visual assessment of the accuracy of the segmentation pipeline can be viewed in the image panel:
 
-            - This will open the previous/next image in the directory, and apply the segmentation pipeline to it for viewing.
+    - The Active Channel can be toggled on and off, along with the raw greyscale channel(s) to compare the segmentation result with the raw greyscale data.
 
-    - When a segmentation pipeline has been established that offers good segmentation results with this initial assessment, it can be saved to disk for use in the subsequent StereoMate plugins:
+    - The Z projection can be edited, and the image can be zoomed and panned to view the segmentation results in more detail as described in the [Image Window with Panel](https://github.com/stevenjwest/StereoMate/wiki/StereoMate-Image-Window-with-Panel) page.
 
-        - The **Save Segmentation Procedure button** (far bottom right) will open a dialog to save the current segmentation pipeline to xml file.  The default title incorporates each image filter title for easy identification, but this can be altered by the user as desired.  Pressing OK on this dialog will save this XML file to the output directory of this plugin (Cancel will cancel the saving).
+    - The segmentation pipeline can be viewed on other image stacks in the input directory via the large LEFT and RIGHT ARROW buttons on the far right of the threshold manager main panel:
 
-        - Previously saved segmentation pipelines can be loaded with the **Load Segmentation Procedure button** (to the left of the Save button).
+        - This will open the previous/next image in the directory, and apply the segmentation pipeline to it for viewing.
+
+
+* When a segmentation pipeline has been established that offers good segmentation results with this initial assessment, it can be saved to disk for use in the subsequent StereoMate plugins:
+
+    - The **Save Segmentation Procedure button** (far bottom right) will open a dialog to save the current segmentation pipeline to xml file.  The default title incorporates each image filter title for easy identification, but this can be altered by the user as desired.  Pressing OK on this dialog will save this XML file to the output directory of this plugin (Cancel will cancel the saving).
+
+    - Previously saved segmentation pipelines can be loaded with the **Load Segmentation Procedure button** (to the left of the Save button).
 
 
 ### Image Segmentation Tips:
