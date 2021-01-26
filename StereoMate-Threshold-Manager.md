@@ -146,6 +146,27 @@ The initial Threshold Manager Main Panel contains the following tools:
     - Previously saved segmentation pipelines can be loaded with the **Load Segmentation Procedure button** (to the left of the Save button).
 
 
+
+### Image Filters
+
+
+Image filters can be selected from three panels; each is covered below in more detail.
+
+
+#### Pre-Processing panel
+
+
+The pre-processing panel contains a set of filters used before the image thresholding is applied.  This also includes a CUSTOM filter option, where any custom image filter can be applied to the image - with the following constraints:
+
+* The image filter must edit the original image, and it must work on image stacks.
+
+    - Two custom image filters have been implemented for use in StereoMate, see their source code and comments for further details:
+
+        - [High-Pass Gaussian filter](https://github.com/stevenjwest/High_Pass_Gaussian_Filter)
+
+        - [Multi-OTSU segmentation filter](https://github.com/stevenjwest/Multi_OTSU_Segmentation)
+
+
 ### Image Segmentation Tips:
 
 * **SUMMARY:**
