@@ -236,7 +236,7 @@ _A weka-based window shows a table of all object data for visualisation in param
 
 
 <p align="center">
-  <img width="700" height="1239" src="images/04_SM_Object_Manager/SM_OM_object-selection-crop-anno-984x1741.jpg">
+  <img width="350" height="620" src="images/04_SM_Object_Manager/SM_OM_object-selection-crop-anno-984x1741.jpg">
 </p>
 
 
