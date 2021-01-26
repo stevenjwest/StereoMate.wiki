@@ -253,6 +253,13 @@ _Object Sample Selection: The class of object for biased selection can be set in
         - See [Image Window with Panel](https://github.com/stevenjwest/StereoMate/wiki/StereoMate-Image-Window-with-Panel) for further details on navigating the image stack.
 
 
+<p align="center">
+  <img width="700" height="427" src="images/04_SM_Object_Manager/SM_OM_obj-sel-mode-1476x901.jpg">
+</p>
+
+
+_Object Selection Mode is entered once a random or biased object selection is made.  The number of objects and object number selected are shown in the object view panel - here the first object of 10 is selected (`Obj. selection: 1/10`).  The first object is selected, and highlighted in pink (indicating it is currently unclassified).  The object can be assessed by navigating the z stack with the `left` and `right` arrow keys (plus `alt` and `shift`), the channels with the number keys (`1`, `2`).  Objects can be assigned to a class with the keyboard shortcuts `f` (feature), `d` (non-feature), `c` (connected). Objects can be navigated in the selection with `<` and `>` keys._
+
 
 
 * **Object Selection by Attribute:** Select set objects based on an attribute
