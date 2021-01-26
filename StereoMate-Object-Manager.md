@@ -141,7 +141,7 @@ _Object classification.  Objects can be selected and classified.  When classifie
 
 
 
-* **Object Annotation: View tools**
+* **Object View tools**
 
     - The View tools enable the user to toggle between views:
 
@@ -207,10 +207,31 @@ _A weka-based window shows a plot of manually classified object data for visuali
 _A weka-based window shows a table of all object data for visualisation in parameter space._
 
 
-* **Object Data:**
+* **Object Sample Selection:**  Selections of objects can be made for viewing and classification.
 
+    - The Object Sample Selection panel is used to make selections of samples of objects.
 
-* **Object Sample Selection:**
+    - The dropdown box allows the user to select an object class for biased selection:
+
+        - Can choose to bias the selection of objects towards on of the three default classes: Feature, Non-Feature, Connected.
+
+    - The two buttons enable Random and Biased selections of objects:
+
+        - Random Selection: A random selection of objects is made from all objects using a random number generator.  The number of objects selected in random selection is set in the OPTIONS panel - explained below.  The random number generator seed can also be set here, to ensure reproducible selections of objects can be made.
+
+        - Biased Selection: A biased selection of objects is biased towards one of the object classes - Feature, Non-Feature, Connected.  This can only be used when a weka-based Object Classifier has been imported and applied to all objects.  The biased selection then selects objects based on the probability of it belonging to the selected object class.  For example, if biasing towards Feature objects, the object selection will follow the distribution of objects as indicated in the Selection String in OPTIONS to bias its selection relative to the classifiers probability of the object being a Feature object.  The default Selection String is set to [1,2,4,2,1] and fits a gaussian, and the High and Low values are set to 1.0 and 0.0, respectively.  This means that object selection using a classifier will select 1 object with probability 0-0.2 of being Feature, 2 objects with probability 0.2-0.4 of being Feature, 4 objects with probability of 0.4-0.6 of being Feature, etc.  This allows BOOSTING of object selection towards decision boundaries of any object class, to quickly improve an object classifier with successive rounds of object selection.
+
+    - The OPTIONS button bring up some options:
+
+        - High: This represents as a decimal the highest probability of an object belonging to the object selection category when making a biased selection.
+
+        - Low: This represents as a decimal the lowest probability of an object belonging to the object selection category when making a biased selection.
+
+        - Number:  The number of objects selected with a Random Selection.
+
+        - Seed: The random number generator seed - setting this ensures reproducible selections of random objects can be made.  It is set by default at 100.
+
+        - Selection String: This determines the number and distribution of object selection with biased selection.  The sum of the values is the number of objects selected.  The number of comma-separate values indicates how the High and Low probability interval is distributed among the selection.  For example the default 1,2,4,2,1 String indicates (1+2+4+2+1) 10 objects are selected, and the default probability interval (0.0-1.0) is distributed into 0.0-0.2, 0.2-0.4, 0.4-0.6, 0.6-0.8, 0.8-1.0 intervals (5 intervals as there are 5 comma-separated values).  In each interval the respective number of objects is selected - 1 in 0.0-2, 2 in 0.2-0.4, 4 in 0.4-0.6, etc.
 
 
 * **Object Selection by Attribute:**
