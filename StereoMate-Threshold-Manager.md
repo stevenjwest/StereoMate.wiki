@@ -139,7 +139,7 @@ The initial Threshold Manager Main Panel contains the following tools:
         - This will open the previous/next image in the directory, and apply the segmentation pipeline to it for viewing.
 
 
-* **Image Navigation and Save Segmentation buttons:** Highlighted in MAGENTA above.  When a segmentation pipeline has been established that offers good segmentation results with this initial assessment, it can be saved to disk for use in the subsequent StereoMate plugins:
+* **Image Navigation and Save Segmentation buttons:** Highlighted in MAGENTA above.  Other images in the input directory can be opened by navigating with the LEFT and RIGHT arrow buttons.  When a segmentation pipeline has been established that offers good segmentation results with this initial assessment, it can be saved to disk for use in the subsequent StereoMate plugins:
 
     - The **Save Segmentation Procedure button** (far bottom right) will open a dialog to save the current segmentation pipeline to xml file.  The default title incorporates each image filter title for easy identification, but this can be altered by the user as desired.  Pressing OK on this dialog will save this XML file to the output directory of this plugin (Cancel will cancel the saving).
 
