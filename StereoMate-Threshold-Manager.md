@@ -156,7 +156,39 @@ Image filters can be selected from three panels; each is covered below in more d
 #### Pre-Processing panel
 
 
-The pre-processing panel contains a set of filters used before the image thresholding is applied.  This also includes a CUSTOM filter option, where any custom image filter can be applied to the image - with the following constraints:
+The pre-processing panel contains a set of filters used before the image thresholding is applied.  
+
+
+<p align="center">
+  <img width="1659" height="468" src="images/03_SM_Threshold_Manager/SM_Threshold_Manager_pre-processing-top-crop.png">
+</p>
+
+
+_The Pre-Processing Panel.  A range of image filters can be selected that will act on the raw pixel data._
+
+
+
+The image filter can be selected, its options set, and it can be previewed in the pre-processing button by checking the preview checkbox on the right:
+
+
+<p align="center">
+  <img width="2346" height="750" src="images/03_SM_Threshold_Manager/SM_Threshold_Manager_pre-processing-preview-crop.png">
+</p>
+
+
+_Image filters can be selected from the list, and parameters set for them.  A preview of the image filtering can be seen by checking the preview checkbox on the right.  Once a filter and its parameters have been selected, the filter can be added to the procedure list by pressing the `Add Algorithm` button._
+
+
+This also includes a CUSTOM filter option, where any custom image filter can be applied to the image - with the following constraints:
+
+
+<p align="center">
+  <img width="1683" height="502" src="images/03_SM_Threshold_Manager/SM_Threshold_Manager_pre-processing-bottom-crop.png">
+</p>
+
+
+_At the bottom of the pre-processing list of filters is the CUSTOM image filter.  This option can be used to add any ImageJ plugin to the procedure list._
+
 
 * The image filter must edit the original image, and it must work on image stacks.
 
@@ -165,6 +197,30 @@ The pre-processing panel contains a set of filters used before the image thresho
         - [High-Pass Gaussian filter](https://github.com/stevenjwest/High_Pass_Gaussian_Filter)
 
         - [Multi-OTSU segmentation filter](https://github.com/stevenjwest/Multi_OTSU_Segmentation)
+
+
+Any imagej plugin can be added as long as it is recordable. Any plugin can be recorded in ImageJ using the `plugins > Macro > Record` window in ImageJ.  This will record all actions in ImageJ.  The plugin to be used can be recorded in ImageJ by running the plugin on a sample image.
+
+
+<p align="center">
+  <img width="1094" height="265" src="images/03_SM_Threshold_Manager/SM_Threshold_Manager_record-custom-crop.png">
+</p>
+
+
+_The ImageJ recorder window allows ImageJ plugins to be recorded.  By recording a Java Plugin the `command` (first String after `imp`) and `options` (second String after `imp`) values can be recorded.  These can be entered into the `custom` image filter under pre-processing to add the plugin to the segmentation stack.  Here, the High-Pass Gaussian Filter plugin and the Multi-OTSU Segmentation plugin were recorded via the recorder to retrieve their `command` and `options` values._
+
+
+
+Under the `custom` option in pre-processing panel, any plugin can be added by adding its `command` and `options` Strings from the recorder:
+
+
+<p align="center">
+  <img width="2673" height="608" src="images/03_SM_Threshold_Manager/SM_Threshold_Manager_pre-processing-custom-crop.png">
+</p>
+
+
+_Here the Multi-OTSU Segmentation plugin is being added with command: 'Multi-OTSU Segmentation' and options: 'numlevels=5 background=1 stack'._
+
 
 
 ### Image Segmentation Tips:
