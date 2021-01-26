@@ -34,28 +34,58 @@ This presents the initial dialog:
 
         - The SUFFIX `_OM` indicates this output directory contains output from the Object Manager plugin.
 
+
 * Next select the `Threshold Procedure:`
 
-    + This allows the input image bit depth to be adjusted in preparation for image segmentation:
+    + Threshold Procedures are established by the [Threshold Manager plugin](https://github.com/stevenjwest/StereoMate/wiki/StereoMate-Threshold-Manager).  Threshold Procedures are saved in this plugin as xml files.
+
+    + Above, a Threshold Procedure is selected from a previous run of the Threshold Manager plugin.  The `C1_8bit_M3D_HPG_Multi-OTSU-Seg.xml` Threshold Procedure file is selected:
+
+        - This file has a descriptive name indicating what procedures it applies:  It uses channel 1 (C1), converts the stack to 8-bit (8bit), and then applies Median 3D filter (M3D), High-Pass Gaussian filter (HPG), and Multi-OTSU Segmentation (Multi-OTSU-Seg).
+
+
+Next are options on object assessment:
+
+* **Object Assessment Mode:**  Objects can be assessed in different modes: 
+
+    - `Whole Object Assessment` : where objects must be fully reconstructed to be analysed.  In this mode only objects fully reconstructed in the image stack are included.  All objects that touch any image edge are removed from the segmented image stacks.
+
+    - `Object Fragment Assessment` : where object fragments are assessed.  In this mode all object fragments in the image stack are included.  Objects that are cut-off at the image edge are not removed from the segmented image stacks.
+
+    - The decision on which mode depends on the nature of the objects under analysis:
+
+        - It is desirable to assess whole objects where this is practical.  This offers the most comprehensive data as all data will be from whole objects.  However, this is not always practical - for example when assessing axons or other elongated objects.
+
+       - Where its not practical to reconstruct and assess whole objects, object fragments can still provide useful data.  Analyses with object fragments are more limited, as data does not relate to whole objects, and it can be unclear how the fragments relate to whole objects.  For example, two fragments may be from the same original object!  However, fragments do still provide information on occupancy of image regions, and can be used for such analyses.
+
+
+* **Object Connectivity:**  Objects can be defined using different connectivity:
+
+    - For discussion see [wikipedia: pixel connectivity](https://en.wikipedia.org/wiki/Pixel_connectivity#3-dimensional)
+
+    - 3D objects can be defined with 6- 18- 26- connectivity.
+
+        - RECOMMEND using 6-connected for 3D objects.
+
+        - Using 26-connected often results in objects which are separate in image stacks becoming connected.  This is especially apparent when relatively low resolution images are used.  If 6-connected is not connecting all the parts of objects in an image stack, then the resolution of the images during acquisition should be increased.
+
+
+* Finally, the `Save Segmented Images` checkbox will save images after segmentation to the output directory:
+
+    - This makes loading images much faster, as the segmentation procedure does not need to run with each new image loaded
+
+    - The saved segmented images essentially act as a cache for the segmented channel.  These can be deleted from this directory after the Object Manager processing is complete to conserve disk space.
+
+
+* Press `PROCESS` to begin the Object Manager plugin.
+
+    + Once valid values are set to the File Selector, and a threshold procedure has been selected, the `PROCESS` button becomes active.
     
-        - Although it is good to acquire images at 16 bit or higher during acquisition to ensure a sufficient dynamic range in the data, to develop good segmentation pipelines it is often **more effective to work with a lower bit depth of 8 bit:**
-        
-            - Image segmentation algorithms generally perform better when the image histogram is well filled, with each bin containing values.
-            
-            - When using 16 bit or higher, although the dynamic range is higher, often the histogram is sparsely filled within the range it covers, with many blank bins containing 0 pixels: This can confuse image segmentation algorithms, that often use the shape of the histogram derived from its bins to compute a threshold value.
-            
-            - Therefore, the recommended workflow is to acquire data at 16 bit, and to then adjust the image to 8 bit prior to the application of the segmentation pipeline.
-            
-            - This has the added bonus of ensuring the image data is perfectly sampled at 8 bit, using all the available dynamic range - which otherwise is essentially impossible to achieve if acquiring at 8 bit (if approaching the detector exposure limits during acquisition, typically some pixels will be over-exposed).
-            
-        + RECOMMEND selecting `8 bit` (the default).
+    + The plugin will:
 
+        - Open each image, apply the segmentation procedure, and extract measures across all objects (as defined by the Object Assessment Mode and Object Connectivity).  This data is saved to the output directory as `.arff` files for use in the Weka workbench.
 
-* Press `PROCESS` to begin the Threshold Manager plugin.
-
-    + Once valid values are set to the File Selector(s), the `PROCESS` button becomes active.
-    
-    + This will open an Image Window with Panel for establishing an image segmentation pipeline.
+        - After all images have had all segmented objects mapped, the first image stack is opened in an Image Window with Panel, and the Object Manager tools are provided on the panel for object assessment and for establishing object filters.
 
 
 
