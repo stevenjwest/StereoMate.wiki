@@ -82,7 +82,7 @@ The initial Threshold Manager Main Panel contains the following tools:
 
 
 <p align="center">
-  <img width="700" height="71" src="images/03_SM_Threshold_Manager/SM_Threshold_Manager_main-panel-crop-anno.png">
+  <img width="800" height="81" src="images/03_SM_Threshold_Manager/SM_Threshold_Manager_main-panel-crop-anno.png">
 </p>
 
 
