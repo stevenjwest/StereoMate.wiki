@@ -4,7 +4,7 @@ The StereoMate Object Manager plugin provides a user interface to **validate an 
 * Assessment of segmented objects by the user.
 
 
-* Developing object filter based on object properties.
+* Development of object filters based on object properties to extract objects of interest.
 
 
 Accurate 3D segmentation of objects is essential for high quality object-level assessment, therefore careful assessment and validation of segmentation at the object-level is necessary.  Through careful assessment of a sample of objects, the level of error in segmentation can be established, and the image segmentation procedure can be adjusted (via the [Threshold Manager plugin](https://github.com/stevenjwest/StereoMate/wiki/StereoMate-Threshold-Manager)) as necessary to help reduce these errors.
@@ -31,7 +31,7 @@ This presents the initial dialog:
 
     + OPTIONALLY constrain the input to a sub-directory - here the processing is constrained to the sub-directory `A_x63wd_1um_0-5AU_TDP43_DRG/`
 
-    + Note the output directory name is set based on the input directory name: `03_A_x63wd_1um_0-5AU_TDP43_DRG_OM`
+    + Note the output directory name is set based on the input directory name: `02_A_x63wd_1um_0-5AU_TDP43_DRG_OM`
 
         - The SUFFIX `_OM` indicates this output directory contains output from the Object Manager plugin.
 
@@ -55,9 +55,9 @@ Next are options on object assessment:
 
     - The decision on which mode depends on the nature of the objects under analysis:
 
-        - It is desirable to assess whole objects where this is practical.  This offers the most comprehensive data as all data will be from whole objects.  However, this is not always practical - for example when assessing axons or other elongated objects.
+        - It is desirable to assess whole objects where this is practical.  This offers the most comprehensive data as all data will be from whole objects.  However, this is not always practical - for example when assessing axonal projections or other elongated objects that are impractical to fully capture.  Note that stereological filtering of object samples is only possible on while objects.
 
-       - Where its not practical to reconstruct and assess whole objects, object fragments can still provide useful data.  Analyses with object fragments are more limited, as data does not relate to whole objects, and it can be unclear how the fragments relate to whole objects.  For example, two fragments may be from the same original object!  However, fragments do still provide information on occupancy of image regions, and can be used for such analyses.
+       - Where its not practical to reconstruct and assess whole objects, object fragments can still provide useful data.  Analyses with object fragments are more limited, as data does not relate to whole objects, and it can be unclear how the fragments relate to whole objects.  For example, two fragments in the image may be two branches from the same original object!  However, fragments do still provide some insight to object morphology and information on occupancy of image regions, and can be used for such analyses.
 
 
 * **Object Connectivity:**  Objects can be defined using different connectivity:
@@ -68,14 +68,14 @@ Next are options on object assessment:
 
         - RECOMMEND using 6-connected for 3D objects.
 
-        - Using 26-connected often results in objects which are separate in image stacks becoming connected.  This is especially apparent when relatively low resolution images are used.  If 6-connected is not connecting all the parts of objects in an image stack, then the resolution of the images during acquisition should be increased.
+        - Using 26-connected often results in objects which are separate in image stacks becoming connected during segmentation.  This is especially apparent when relatively low resolution images are used.  If 6-connected is not connecting all the parts of objects in an image stack, then the resolution of the images during acquisition should be increased.  This increased resolution will increase the number of voxels per object, and enable enough signal voxels to cluster together to connect objects fully.  The increased resolution will also increase the number of pixels BETWEEN objects, thus minimising the probability of two separate objects becoming connected.
 
 
 * Finally, the `Save Segmented Images` checkbox will save images after segmentation to the output directory:
 
-    - This makes loading images much faster, as the segmentation procedure does not need to run with each new image loaded
+    - This makes loading images during assessment much faster, as the segmentation procedure does not need to run with each loaded image.
 
-    - The saved segmented images essentially act as a cache for the segmented channel.  These can be deleted from this directory after the Object Manager processing is complete to conserve disk space.
+    - The saved segmented images essentially act as a cache for the segmented channel.  These can be deleted from the output `_OM` directory after the Object Manager processing is complete to conserve disk space.
 
 
 * Press `PROCESS` to begin the Object Manager plugin.
@@ -84,7 +84,7 @@ Next are options on object assessment:
     
     + The plugin will:
 
-        - Open each image, apply the segmentation procedure, and extract measures across all objects (as defined by the Object Assessment Mode and Object Connectivity).  This data is saved to the output directory as `.arff` files for use in the Weka workbench.
+        - Open each image, apply the segmentation procedure, and extract measures across all objects (the objects as defined by the Object Assessment Mode and Object Connectivity).  This data is saved to the output directory as `.arff` files for use in the Weka workbench.
 
         - After all images have had all segmented objects mapped, the first image stack is opened in an [Image Window with Panel](https://github.com/stevenjwest/StereoMate/wiki/StereoMate-Image-Window-with-Panel), and the Object Manager tools are provided on the panel for object assessment and for establishing object filters.
 
@@ -104,6 +104,9 @@ The Object Manager presents the user with a series of tools:
 _The Object Manager presents an Image Window with Panel with the following tools: Object Annotation (red), view Object Data (yellow), Object Sample Selection (green), Object Selection by Attribute (cyan), Set Object Filter (magenta), Import Object Classifier (orange), Navigation and Utilities (blue)._
 
 
+The Object Manager presents the image data in an [Image Window with Panel](https://github.com/stevenjwest/StereoMate/wiki/StereoMate-Image-Window-with-Panel) - see its wiki page for further details on manipulating the image stack.
+
+
 <p align="center">
   <img width="700" height="628" src="images/04_SM_Object_Manager/SM_Object_Manager_manual-selection-crop-anno-1181x1060.jpg">
 </p>
@@ -116,19 +119,21 @@ _Objects can be manually selected and their data viewed. Here an object is selec
 
     - Any segmented object in the image window can be selected:
 
-        - The user can click on any white object in the image window to select it.  Selected objects are highlighted in pink.
+        - The user can click on any segmented object in the image window to select it.  Selected UNCLASSIFIES objects are highlighted in pink.
 
-    - Data on selected objects is presented in the OBject Annotation text box:
+    - Data on selected objects is presented in the Object Annotation text box:
 
         - By default this shows the object number, its size (in pixels),  its measure of sphericity, and its classification.
 
-    - Selected objects can be classified into one of three preset classes:
+    - Selected objects can be classified into one of four preset classes:
 
-        - FEATURE objects: Objects that are of interest to any further analysis.  Objects classified as FEATURE are colour coded GREEN.
+        - UNCLASSIFIED objects:  All objects are initially unclassified.  They are colour coded WHITE, and are coloured PINK when selected.
 
-        - NON-FEATURE objects: Objects that should be excluded from any further analysis.  Objects classified as NON-FEATURE are colour coded RED.
+        - FEATURE objects: Objects can be classified as FEATURE if they are of interest to any further analysis.  Objects classified as FEATURE are colour coded GREEN.
 
-        - CONNECTED objects: Segmentation errors where two or more FEATURE objects have become connected.  This class allows the tracking of these objects, and the possibility of classifying similar objects through a Weka-based machine learning classifier.  Objects classified as CONNECTED are colour coded BLUE.
+        - NON-FEATURE objects: Objects can be classified as NON-FEATURE if they should be excluded from any further analysis.  Objects classified as NON-FEATURE are colour coded RED.
+
+        - CONNECTED objects:  This class is used to mark segmentation errors where two or more FEATURE objects have become connected.  This class allows the tracking of these objects, and the possibility of classifying similar objects through a Weka-based machine learning classifier.  Objects classified as CONNECTED are colour coded BLUE.
 
 
 <p align="center">
@@ -151,18 +156,18 @@ _Object classification.  Objects can be selected and classified.  When classifie
 
         - Classifier view: This colour codes objects based on any imported Object Classifier.  See *Import Object Classifier below.  This view is only available when an object classifier has been imported.
 
-        - Manual view:  The default.  This colour codes objects based on user classification.  Any object can be selected by the user and classified into one of three standard classes:  FEATURE, NON-FEATURE, CONNECTED.
+        - Manual view:  The default.  This colour codes objects based on user classification.  Any object can be selected by the user and classified into one of four standard classes:  UNCLASSIFIED (default), FEATURE, NON-FEATURE, CONNECTED.
 
 
-The buttons on the right of the Object Annotation panel allow the user to view object data:
+The buttons on the right of the Object Annotation panel allow the user to view object measurement data:
 
 * **Plot of all data:**
 
-    - A weka-based visualisation window is opened showing all object data.
+    - A weka-based visualisation window is opened showing a scatterplot of all object data from the current image.
 
-    - The different attributes can be visualised on the X and Y axes.
+    - The different attributes can be visualised on the X and Y axes by selecting in the top dropdown boxes or on the right panel.
 
-    - Object points can be colour coded based on an attribute.
+    - Object points can be colour coded based on an attribute by selecting in the top dropdown box.
 
 
 <p align="center">
@@ -176,11 +181,11 @@ _A weka-based window shows a plot of all object data for visualisation in parame
 
 * **Plot of manually classified data only:**
 
-    - A weka-based visualisation window is opened showing only manually classified object data. 
+    - A weka-based visualisation window is opened showing a scatterplot only manually classified object data across all images assessed.
 
-    - The different attributes can be visualised on the X and Y axes.
+    - The different attributes can be visualised on the X and Y axes by selecting in the top dropdown boxes or on the right panel.
 
-    - Object points can be colour coded based on an attribute.
+    - Object points can be colour coded based on an attribute by selecting in the top dropdown box: This is set to the Manual Classification by default (FEATURE, NON-FEATURE, CONNECTED object classes as manually classified by the user).
 
 
 <p align="center">
@@ -194,7 +199,7 @@ _A weka-based window shows a plot of manually classified object data for visuali
 
 * **Table of all data:**
 
-    - A weka-based table window is opened showing all object data.
+    - A weka-based table window is opened showing all object data from the current image.
 
     - The table data can be sorted by clicking on the column headings.
 
@@ -204,24 +209,32 @@ _A weka-based window shows a plot of manually classified object data for visuali
 </p>
 
 
-_A weka-based window shows a table of all object data for visualisation in parameter space._
+_A weka-based window shows a table of all object data for viewing._
 
 
-* **Object Sample Selection:**  Selections of objects can be made for viewing and classification.
+* **Object Sample Selection:**  Selections of objects can be made for assessment and classification.
 
     - The Object Sample Selection panel is used to make selections of samples of objects.
 
     - The dropdown box allows the user to select an object class for biased selection:
 
-        - Can choose to bias the selection of objects towards on of the three default classes: Feature, Non-Feature, Connected.
+        - Can choose to bias the selection of objects towards one of the three manual classification classes: Feature, Non-Feature, Connected.
 
     - The two buttons enable Random and Biased selections of objects:
 
-        - Random Selection: A random selection of objects is made from all objects using a random number generator.  The number of objects selected in random selection is set in the OPTIONS panel - explained below.  The random number generator seed can also be set here, to ensure reproducible selections of objects can be made.
+        - Random Selection: A random selection of objects is made from all objects using a random number generator.  The number of objects selected in random selection is set in the OPTIONS panel - explained below.  The random number generator seed can also be set here, to ensure reproducible selections of objects.
 
-        - Biased Selection: A biased selection of objects is biased towards one of the object classes - Feature, Non-Feature, Connected.  This can only be used when a weka-based Object Classifier has been imported and applied to all objects.  The biased selection then selects objects based on the probability of it belonging to the selected object class.  For example, if biasing towards Feature objects, the object selection will follow the distribution of objects as indicated in the Selection String in OPTIONS to bias its selection relative to the classifiers probability of the object being a Feature object.  The default Selection String is set to [1,2,4,2,1] and fits a gaussian, and the High and Low values are set to 1.0 and 0.0, respectively.  This means that object selection using a classifier will select 1 object with probability 0-0.2 of being Feature, 2 objects with probability 0.2-0.4 of being Feature, 4 objects with probability of 0.4-0.6 of being Feature, etc.  This allows BOOSTING of object selection towards decision boundaries of any object class, to quickly improve an object classifier with successive rounds of object selection.
+        - Biased Selection: 
 
-    - The OPTIONS button bring up some options:
+            - A biased selection of objects is biased towards one of the object classes - Feature, Non-Feature, Connected.  This can only be used when a weka-based Object Classifier has been imported and applied to all objects.  The biased selection then selects objects based on the probability of it belonging to the selected object class.  
+
+            - For example, if biasing towards Feature objects, the object selection will follow the distribution of objects as indicated in the Selection String in OPTIONS to bias its selection relative to the classifiers probability of the object being a Feature object.  
+
+            - The default Selection String is set to [1,2,4,2,1] and fits a gaussian, and the High and Low values are set to 1.0 and 0.0, respectively.  This means that object selection using a classifier will select 1 object with probability 0-0.2 of being Feature, 2 objects with probability 0.2-0.4 of being Feature, 4 objects with probability of 0.4-0.6 of being Feature, etc.  
+
+            - Biased object selection allows BOOSTING of object selection towards decision boundaries of any object class, to quickly improve an object classifier with successive rounds of object selection.
+
+    - The OPTIONS button bring up some options for object selection:
 
         - High: This represents as a decimal the highest probability of an object belonging to the object selection category when making a biased selection.
 
@@ -231,7 +244,7 @@ _A weka-based window shows a table of all object data for visualisation in param
 
         - Seed: The random number generator seed - setting this ensures reproducible selections of random objects can be made.  It is set by default at 100.
 
-        - Selection String: This determines the number and distribution of object selection with biased selection.  The sum of the values is the number of objects selected.  The number of comma-separate values indicates how the High and Low probability interval is distributed among the selection.  For example the default 1,2,4,2,1 String indicates (1+2+4+2+1) 10 objects are selected, and the default probability interval (0.0-1.0) is distributed into 0.0-0.2, 0.2-0.4, 0.4-0.6, 0.6-0.8, 0.8-1.0 intervals (5 intervals as there are 5 comma-separated values).  In each interval the respective number of objects is selected - 1 in 0.0-2, 2 in 0.2-0.4, 4 in 0.4-0.6, etc.
+        - Selection String: This determines the number and distribution of objects selected with biased selection.  The sum of the values is the number of objects selected.  The number of comma-separate values indicates how the High and Low probability interval is distributed among the selection.  For example the default 1,2,4,2,1 String indicates (1+2+4+2+1) 10 objects are selected, and the default probability interval (0.0-1.0) is distributed into 0.0-0.2, 0.2-0.4, 0.4-0.6, 0.6-0.8, 0.8-1.0 intervals (5 intervals as there are 5 comma-separated values).  In each interval the respective number of objects is selected - 1 in 0.0-2, 2 in 0.2-0.4, 4 in 0.4-0.6, 2 in 0.6-0.8, 1 in 0.8-1.0.
 
 
 <p align="center">
@@ -244,9 +257,9 @@ _Object Sample Selection: The class of object for biased selection can be set in
 
 * Once a selection of objects has been made, the Object Manager enters into Object Selection Mode:
 
-    - The first object in the sample is selected - highlighted in pink, and the image projection is set around the object.
+    - The first object in the sample is selected - highlighted in pink (if uncalssified), and the image projection is set around the object.
 
-    - Objects can be navigated via the `>` and `<` keys
+    - Objects in the selection can be navigated via the `>` and `<` keys
 
     - The z projection can be navigated with the LEFT and RIGHT arrow keys: hold SHIFT to decrease z stack, hold alt to increase z stack
     
@@ -258,7 +271,7 @@ _Object Sample Selection: The class of object for biased selection can be set in
 </p>
 
 
-_Object Selection Mode is entered once a random or biased object selection is made.  The number of objects and object number selected are shown in the object view panel - here the first object of 10 is selected (`Obj. selection: 1/10`).  The first object is selected, and highlighted in pink (indicating it is currently unclassified).  The object can be assessed by navigating the z stack with the `left` and `right` arrow keys (plus `alt` and `shift`), the channels with the number keys (`1`, `2`).  Objects can be assigned to a class with the keyboard shortcuts `f` (feature), `d` (non-feature), `c` (connected). Objects can be navigated in the selection with `<` and `>` keys._
+_Object Selection Mode is entered once a random or biased object selection is made.  The number of objects and object number selected are shown in the object view panel - here the first object of 10 is selected (`Obj. selection: 1/10`).  The first object is selected, and highlighted in pink (indicating it is currently unclassified).  The object can be assessed by navigating the z stack with the `left` and `right` arrow keys (plus `alt` and `shift`), the channels with the number keys (`1`, `2`).  Objects can be assigned to a class with the keyboard shortcuts `f` (feature), `d` (non-feature), `c` (connected), `s` (unclassified), or set via the object manager panel. Objects can be navigated in the selection with `<` and `>` keys._
 
 
 
