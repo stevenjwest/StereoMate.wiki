@@ -379,9 +379,13 @@ _The Object Filter is set on `VolVoxels` using a `Low Pass` of 50 voxels and a `
 * **Navigate Sample Images and Utilities:**
 
 
-### Object Assessment
+
+## Object Assessment
 
 
 
-### Object Filtering and Classification
+
+## Object Filtering and Classification
+
+
 
