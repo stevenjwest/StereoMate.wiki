@@ -21,10 +21,10 @@ This wiki page will:
 * Detail the components and tools on the [Object Manager Panel](#Object-Manager-Panel) for assessing and classifying objects.
 
 
-* Review the process of [Object Assessment](#Object-Assessment) with an example.
+* Review the process of [Object Assessment](#Object-Assessment) with example of object selections and their classification.
 
 
-* Review the processes of [Object Filtering and Classification](#Object-Filtering-and-Classification) with examples.
+* Review the processes of [Object Filtering and Classification](#Object-Filtering-and-Classification) with an example of forming an Object Filter, and then a second example that classifies a series of objects to build a weka-based classifier.
 
 
 
