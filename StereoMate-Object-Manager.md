@@ -347,11 +347,13 @@ _The Object Filter is activated by checking the `Filter` checkbox.  The attribut
 </p>
 
 
+
 _The Object Filter is set on `VolVoxels` using a `Low Pass` of 50 voxels and a `High Pass` of 927 (the maximum object size in this dataset). 
  When the Object Filter is set, the View is automatically set to Filter View.  This colour codes all objects based on the Object Filter - RED for objects that do not pass the filter, and WHITE for objects that do pass the filter.  The View can be moved from Filter View to Manual View on the View Panel. _
 
 
-* **Import Object Classifier:**
+
+* **Import Object Classifier:**  Import a weka-based object classifier to visualise its classification on objects in the image.
 
 
 * **Navigate Sample Images and Utilities:**
