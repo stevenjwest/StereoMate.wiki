@@ -12,7 +12,7 @@ Accurate 3D segmentation of objects is essential for high quality object-level a
 The validated segmentation pipeline is finally used by the [StereoMate Analyser plugin](https://github.com/stevenjwest/StereoMate/wiki/StereoMate-Analyser) to assess objects following 3D stereological filtering.
 
 
-### Setup:
+## Setup:
 
 Setup of the Object Manager plugin requires the selection of input data, plus a Segmentation Stack, and parameters that dictate how segmented objects will be assessed.
 
@@ -90,7 +90,7 @@ Next are options on object assessment:
 
 
 
-### Object Manager Panel
+## Object Manager Panel
 
 
 The Object Manager presents the user with a series of tools:
@@ -115,7 +115,10 @@ The Object Manager presents the image data in an [Image Window with Panel](https
 _Objects can be manually selected and their data viewed. Here an object is selected (highlighted in pink, red box), and data on this object is shown in the Object Annotation panel (green box)._
 
 
-* **Object Annotation:** Objects can be selected, their data viewed, and classified into different classes: FEATURE, NON-FEATURE, CONNECTED
+### Object Annotation:
+
+
+* Objects can be selected, their data viewed, and classified into different classes: FEATURE, NON-FEATURE, CONNECTED
 
     - Any segmented object in the image window can be selected:
 
@@ -146,11 +149,12 @@ _Object classification.  Objects can be selected and classified.  When classifie
 
 
 
-* **Object View tools**
+### Object View tools:
 
-    - The View tools enable the user to toggle between views:
 
-        - Three views are available: Filter view, Classifier view, Manual view
+* The View tools enable the user to toggle between views:
+
+    - Three views are available: Filter view, Classifier view, Manual view
 
         - Filter view: This colour codes objects based on any applied Object Filter.  See *Set Object Filter* below.  This view is only available when an object filter is applied.
 
@@ -212,7 +216,11 @@ _A weka-based window shows a plot of manually classified object data for visuali
 _A weka-based window shows a table of all object data for viewing._
 
 
-* **Object Sample Selection:**  Selections of objects can be made for assessment and classification.
+
+### Object Sample Selection:
+
+
+* Selections of objects can be made for assessment and classification.
 
     - The Object Sample Selection panel is used to make selections of samples of objects.
 
@@ -275,7 +283,10 @@ _Object Selection Mode is entered once a random or biased object selection is ma
 
 
 
-* **Object Selection by Attribute:** Select a set of objects based on an attribute
+### Object Selection by Attribute:
+
+
+* Select a set of objects based on an attribute
 
     - Objects can be selected based on their values of an attribute.
 
@@ -300,7 +311,11 @@ _Object Selection Mode is entered once a random or biased object selection is ma
 _Object selection based on an attribute.  The dropdown box is used to select an attribute to select objects on - here ObjNum (the object number) is chosen.  The `Min.` and `Max.` values are filled with the minimum and maximum values of the attribute by default, and can be modified to restrict the selection.  The `ALL` checkbox selects between only UNCLASSIFIED objects or all objects.  The `SELECT` button makes the object selection._
 
 
-* **Set Object Filter:**  Set an object filter based on one attribute of the objects
+
+### Set Object Filter:
+
+
+* Set an object filter based on one attribute of the objects
 
     - Any applied object filter will exclude objects that are outside the filter in further analysis.
 
@@ -353,7 +368,12 @@ _The Object Filter is set on `VolVoxels` using a `Low Pass` of 50 voxels and a `
 
 
 
-* **Import Object Classifier:**  Import a weka-based object classifier to visualise its classification on objects in the image.
+### Import Object Classifier:
+
+
+* Import a weka-based object classifier to visualise its classification on objects in the image.
+
+    - 
 
 
 * **Navigate Sample Images and Utilities:**
