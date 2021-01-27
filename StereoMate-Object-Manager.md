@@ -467,6 +467,14 @@ _The `SAVE` button allows the current z projection to be saved to the `_OM` outp
 
 
 
+<p align="center">
+  <img width="700" height="427" src="images/04_SM_Object_Manager/OM_random_selection-700x427.gif">
+</p>
+
+
+_Random object selection.  First the `OPTIONS` button is selected to set the number of random objects to be selected for the current image. Next, the Random Selection button is pressed to make the random selection.  The first object is selected, and highlighted in pink. This object is assess by moving through the z stack (using the left and right arrows plus SHIFT and alt keys), and switching the channels (1, 2 number keys).  Once satisfied this object is a FEATURE object, it is classified as such by using the `f` key shortcut.  The next object is moved to by pressing the `>` button._
+
+
 
 ## Object Filtering and Classification
 
