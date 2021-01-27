@@ -257,7 +257,7 @@ _Object Sample Selection: The class of object for biased selection can be set in
 
 * Once a selection of objects has been made, the Object Manager enters into Object Selection Mode:
 
-    - The first object in the sample is selected - highlighted in pink (if uncalssified), and the image projection is set around the object.
+    - The first object in the sample is selected - highlighted in pink (if unclassified), and the image projection is set around the object.
 
     - Objects in the selection can be navigated via the `>` and `<` keys
 
@@ -275,10 +275,21 @@ _Object Selection Mode is entered once a random or biased object selection is ma
 
 
 
-* **Object Selection by Attribute:** Select set objects based on an attribute
+* **Object Selection by Attribute:** Select a set of objects based on an attribute
 
-    - Objects can be selected
+    - Objects can be selected based on their values of an attribute.
 
+    - The dropdown box allows the selection of an attribute to select objects on.
+
+    - Once an attribute is selected, its minimum and maximum values will fill the `Min.` and `Max.` values.
+
+        - The minimum and maximum values can be adjusted to select a subset of objects with attributes between these values.
+
+    - The `ALL` checkbox decides between selecting either just UNCLASSIFIED objects (checked off) or selecting all objects (checked on).
+
+    - The `SELECT` button will make the object selection:
+
+        - The object selection is indicated in the Object View panel, and objects can be navigated with the `<` and `>` keys.
 
 
 <p align="center">
@@ -286,10 +297,52 @@ _Object Selection Mode is entered once a random or biased object selection is ma
 </p>
 
 
-__
+_Object selection based on an attribute.  The dropdown box is used to select an attribute to select objects on - here ObjNum (the object number) is chosen.  The `Min.` and `Max.` values are filled with the minimum and maximum values of the attribute by default, and can be modified to restrict the selection.  The `ALL` checkbox selects between only UNCLASSIFIED objects or all objects.  The `SELECT` button makes the object selection._
 
 
-* **Set Object Filter:**
+* **Set Object Filter:**  Set an object filter based on one attribute of the objects
+
+    - Any applied object filter will exclude objects that are outside the filter in further analysis.
+
+    - The Object Filter is activated by checking the `Filter` checkbox to ON.
+
+    - This activates the dropdown box, where an attribute can be selected.
+
+    - Once an attribute is selected, its minimum and maximum values will fill the `Low Pass` and `High Pass` values.
+
+        - The minimum and maximum values can be adjusted to filter a subset of objects with attributes between these values.
+
+    - The `ON class.` checkbox will apply the Object Filter to any imported object classifier
+
+        - This means the classifier class for any object that is set to FEATURE by the classifier will be set to NON-FEATURE if the object does not pass the Object Filter 
+
+        - This enables quick visualisation of an object filter applied over a classifier.
+
+
+<p align="center">
+  <img width="700" height="738" src="images/04_SM_Object_Manager/SM_OM_object-filter-crop-anno-1165x1229.jpg">
+</p>
+
+
+_The Object Filter is activated by checking the `Filter` checkbox.  The attribute to filter on is selected in the dropdown box - here VolVoxels (the number of voxels per object) is selected.  The `Low Pass` and `High Pass` values are filled with the minimum and maximum values of the attribute by default, and are modified to restrict the filter.  The `ON class.` will apply the filter over any classifier object selection, if a classifier is imported._
+
+
+* Once an Object Filter is set, the View is altered from Manual to Filter:
+
+    - The Filter View will colour code objects according to the Object Filter:
+
+        - Objects that PASS the filter will be colour coded white.
+
+        - Objects that do NOT PASS the filter will be colour coded red.
+
+    - The Object Filter's result is stored in the FilterClass variable:
+
+        - This can be seen by viewing the Data Table for all object data.
+
+        - The FilterClass is set to `PASSED` or `NOT-PASSED` for each object.
+
+
+
 
 
 * **Import Object Classifier:**
