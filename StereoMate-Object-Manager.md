@@ -320,7 +320,7 @@ _Object selection based on an attribute.  The dropdown box is used to select an 
 
 
 <p align="center">
-  <img width="700" height="738" src="images/04_SM_Object_Manager/SM_OM_object-filter-crop-anno-1165x1229.jpg">
+  <img width="350" height="369" src="images/04_SM_Object_Manager/SM_OM_object-filter-crop-anno-1165x1229.jpg">
 </p>
 
 
