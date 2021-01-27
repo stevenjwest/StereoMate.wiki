@@ -387,12 +387,63 @@ _The Object Filter is set on `VolVoxels` using a `Low Pass` of 50 voxels and a `
 ### Import Object Classifier:
 
 
-* Import a weka-based object classifier to visualise its classification on objects in the image.
+* Import a weka-based object classifier to visualise its classification on objects in the image:
 
-    - 
+    - Weka-based classifiers can be generated from the manually classified objects in the Object Manager plugin.
+
+    - Once a weka-based classifier has been generated, the file describing this classifier can be imported:
+
+        - This will classify all objects using this classifier in the current image
+
+        - Objects will be colour coded based on the class the classifier classifies them as belonging
+
+        - This colour coding will exist in the Classifier View.
+
+    - To import a classifier, the `Classifier` checkbox must be checked.
+
+    - This will activate the `Select` button: Pressing the select button will open a dialog to select the classifier file.
+
+    - A classifier can be selected, and it will be used to classify all objects in the current image
+
+        - The image View will automatically change to Classifier View, and this will colour code objects based on the class the classifier classifies them as belonging.
 
 
-* **Navigate Sample Images and Utilities:**
+<p align="center">
+  <img width="700" height="571" src="images/04_SM_Object_Manager/SM_OM_import-classifier-crop-anno-1181x964.jpg">
+</p>
+
+
+_A weka-based classifier that classifies the objects in the input image can be imported from the file system.  The `Classifier` checkbox must be checked to allow classifier selection.  The `Select` button will open a dialog to choose a classifier file.  Once a classifier file has been selected and opened, the classifier will classify all objects in the current image.  These will be colour coded based on the class the classifier classifies them as, and this will be represented in the Classifier View._
+
+
+Further details and examples of this will be given in the [Object Filtering and Classification](#Object-Filtering-and-Classification) section below.
+
+
+
+### Navigate Sample Images and Utilities:
+
+
+* Input images can be navigated with the arrow buttons:
+
+    - This navigates the images in alphabetical order
+
+    - The index of the current image and total number of images is shown in the Header to the Image Window with Panel.
+
+
+* The `Export` button will export all OM data:
+
+    - This includes all Manual classification data, any Object Filter applied, any Classifier that has been imported, and the Segmentation Stack.
+
+    - When the `_OM` output directory is used for input to the Stereo Processor plugin, the Object Filter, Classifier and Segmentation Stack will be read from this directory.
+
+
+* The `SAVE` button will save the current image as it appears in the Image Window:
+
+    - The Z projection will be saved as a PNG file by default
+
+    - If the `Save Z Stack` checkbox is checked, the whole Z stack is saved - with all currently displayed channels exported with the current View.
+
+        - This is useful for showing an Object Filter and/or a Classifier applied to the segmented objects in the image.
 
 
 
