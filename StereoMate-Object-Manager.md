@@ -430,6 +430,14 @@ Further details and examples of this will be given in the [Object Filtering and 
     - The index of the current image and total number of images is shown in the Header to the Image Window with Panel.
 
 
+<p align="center">
+  <img width="267" height="144" src="images/04_SM_Object_Manager/SM_Object_Manager_nav-534x288.jpg">
+</p>
+
+
+_Images can be navigated with the arrow buttons._
+
+
 * The `Export` button will export all OM data:
 
     - This includes all Manual classification data, any Object Filter applied, any Classifier that has been imported, and the Segmentation Stack.
@@ -444,6 +452,14 @@ Further details and examples of this will be given in the [Object Filtering and 
     - If the `Save Z Stack` checkbox is checked, the whole Z stack is saved - with all currently displayed channels exported with the current View.
 
         - This is useful for showing an Object Filter and/or a Classifier applied to the segmented objects in the image.
+
+
+<p align="center">
+  <img width="400" height="245" src="images/04_SM_Object_Manager/SM_OM_save-img-800x490.jpg">
+</p>
+
+
+_The `SAVE` button allows the current z projection to be saved to the `_OM` output directory.  If `Save Z Stack` is checked, the whole z stack with all active channels is exported._
 
 
 
