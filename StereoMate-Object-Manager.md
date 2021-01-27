@@ -12,7 +12,23 @@ Accurate 3D segmentation of objects is essential for high quality object-level a
 The validated segmentation pipeline is finally used by the [StereoMate Analyser plugin](https://github.com/stevenjwest/StereoMate/wiki/StereoMate-Analyser) to assess objects following 3D stereological filtering.
 
 
-## Setup:
+This wiki page will:
+
+
+* Explain the [Setup](#Setup) of the Object Manager plugin via its dialog window.
+
+
+* Detail the components and tools on the [Object Manager Panel](#Object-Manager-Panel) for assessing and classifying objects.
+
+
+* Review the process of [Object Assessment](#Object-Assessment) with an example.
+
+
+* Review the processes of [Object Filtering and Classification](#Object-Filtering-and-Classification) with examples.
+
+
+
+## Setup
 
 Setup of the Object Manager plugin requires the selection of input data, plus a Segmentation Stack, and parameters that dictate how segmented objects will be assessed.
 
