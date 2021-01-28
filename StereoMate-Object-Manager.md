@@ -21,14 +21,20 @@ This wiki page will:
 * Detail the components and tools on the [Object Manager Panel](#Object-Manager-Panel) for assessing and classifying objects.
 
 
-* Review the process of [Object Assessment](#Object-Assessment) with example of object selections and their classification.
+* Review the process of [Object Assessment](#Object-Assessment) with example of object selections and user classification.
 
 
-* Review the processes of [Object Filtering and Classification](#Object-Filtering-and-Classification) with an example of forming an Object Filter, and then a second example that classifies a series of objects to build a weka-based classifier.
+* Detail the process of [Building an Object Filter](#Building-an-Object-Filter) - filtering objects based on the values of one attribute.
+
+
+* Detail the process of [Building a Classifier](#Building-a-Classifier) - exporting data to weka, building a classifier in weka, and importing this classifier into the Object Manager plugin.
+
+    - The process of BOOSTING will also be detailed, by performing rounds of object selection for classification and using the classifier to bias object selection towards objects of uncertain classification.
 
 
 
 ## Setup
+
 
 Setup of the Object Manager plugin requires the selection of input data, plus a Segmentation Stack, and parameters that dictate how segmented objects will be assessed.
 
@@ -476,7 +482,11 @@ _Random object selection.  First the `OPTIONS` button is selected to set the num
 
 
 
-## Object Filtering and Classification
+## Building an Object Filter
+
+
+
+## Building a Classifier
 
 
 
