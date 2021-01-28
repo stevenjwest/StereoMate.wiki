@@ -472,21 +472,92 @@ _The `SAVE` button allows the current z projection to be saved to the `_OM` outp
 ## Object Assessment
 
 
+There are two key reasons to assess objects:
+
+1. To check the accuracy of the segmentation - does the segmentation effectively capture the morphology of the objects implied by the greyscale data?
+
+2. To classify objects - samples of object can be classified into three generic classes (FEATURE, NON-FEATURE, CONNECTED), and this data used to build a classifier for all objects.  This can be used to refine the analysis to a subset of objects of interest based on their morphological and geometrical features.
+
+
+* Any segmented object can be selected in the image by clicking on it.  Initially, under the Manual View, all unclassified objects are white, and when selected, the object will turn pink.  
+
+
+* Objects can be assessed through the z stack - checking the segmentation matches the morphology of the underlying greyscale pixels throughout the z stack - and then classified according to this assessment.
+
+
+In order to assess a fair sample of segmented objects, the Object Manager provides tools for making random selections of objects from across the input image.  This can be used for object assessment and/or object classification.  The Object Selection panel can be used to make random object selections, as shown below.
+
 
 <p align="center">
   <img width="700" height="427" src="images/04_SM_Object_Manager/OM_random_selection-700x427.gif">
 </p>
 
 
-_Random object selection.  First the `OPTIONS` button is selected to set the number of random objects to be selected for the current image. Next, the Random Selection button is pressed to make the random selection.  The first object is selected, and highlighted in pink. This object is assess by moving through the z stack (using the left and right arrows plus SHIFT and alt keys), and switching the channels (1, 2 number keys).  Once satisfied this object is a FEATURE object, it is classified as such by using the `f` key shortcut.  The next object is moved to by pressing the `>` button._
+_Random object selection.  First the `OPTIONS` button is selected to set the number of random objects to be selected for the current image. Next, the Random Selection button is pressed to make the random selection.  The first object is selected, and highlighted in pink. This object is assess by moving through the z stack (using the left and right arrows plus SHIFT and alt keys), and switching the channels (1, 2 number keys).  Once satisfied this object is a FEATURE object, it is classified as such by using the `f` key shortcut.  The next object is moved to by pressing the `>` button.  The Manual Classification data is saved to the output directory by pressing the `Export` button on the far right of the OM panel._
+
+
+* Once a number of randomly selected objects have been classified, the Manual Classification dataset must be saved by pressing the `Export` button to the far right of the OM panel.  
+
+* If a set of images are to be processed, the next image should be moved to with the right arrow button on the far right of the OM panel.  This will automatically save the Manual Classification dataset.
+
+
+* The Manual Classification dataset is saved to the Object Manager output directory in the `OM_MetaData` sub-directory:  `OM_MetaData/ManualClassificationData.arff`
+
+    - The data is saved as an arff file - this format is used by the weka machine learning platform.
+
+    - There are tools in other platforms for opening these files - including R.
+
+    - This data can then be assessed and used for [designing an object filter](#Building-an-Object-Filter) or [building a classifier](#Building-a-Classifier).
 
 
 
 ## Building an Object Filter
 
 
+An object filter provides a simple mechanism for filtering objects based on on attribute.  The high-pass and low-pass values for a filter can be derived from the manual classification data derived from object assessment above:
+
+* For example, once a sample of objects has been assessed, the attribute and values which separates FEATURE from NON-FEATURE objects can be used to build an object filter of objects.
+
+
+The building of an object filter is shown in the figure below.
+
+
+<p align="center">
+  <img width="700" height="425" src="images/04_SM_Object_Manager/SM_OM_obj-filter-set-1400x850.jpg">
+</p>
+
+
+_The Object Filter is set on `VolVoxels` using a `Low Pass` of 50 voxels and a `High Pass` of 927 (the maximum object size in this dataset). 
+ When the Object Filter is set, the View is automatically set to Filter View.  This colour codes all objects based on the Object Filter - RED for objects that do not pass the filter, and WHITE for objects that do pass the filter.  The View can be moved from Filter View to Manual View on the View Panel._
+
+
+* A filter can be applied on top of a classifier by checking the `ON class.` checkbox.
+
+
 
 ## Building a Classifier
 
 
+A more advanced method for filtering objects can be achieved by using a weka-based object classifier.  The principles behind building a classifier are beyond the scope of this wiki page, but a great introduction to these concepts as well as an excellent introduction to the Weka workbench can be found in the textbook [DATA MINING: Practical Machine Learning Tools and Techniques](https://www.cs.waikato.ac.nz/ml/weka/book.html).
 
+
+Here an instructional overview of building and validating a KStar classifier on objects based on their classification into FEATURE NON-FEATURE and CONNECTED classes, and their attributes of size (`VolVoxels`) and measure of sphericity will be given.
+
+
+
+### Build a Classifier using Boosting
+
+
+An effective strategy for quickly building an accurate classifier is to use boosting.  This is where a classifier is built in rounds, with the first classifier built using data from a random selection of objects, and subsequent classifiers built using a selection of objects that the previous classifier is unable to classify with any degree of certainty.
+
+
+This mechanism is built into the Object Manager plugin, and is demonstrated here.
+
+
+First, a random selection of objects (typically 100 across all input images) are classified into FEATURE NON-FEATURE and CONNECTED:
+
+
+
+
+
+Next, an initial classifier is built in weka from the `OM_MetaData//ManualClassificationData.arff`:
