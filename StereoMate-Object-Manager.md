@@ -557,7 +557,12 @@ This mechanism is built into the Object Manager plugin, and is demonstrated here
 First, a random selection of objects (typically 100 across all input images) are classified into FEATURE NON-FEATURE and CONNECTED:
 
 
+<p align="center">
+  <img width="700" height="700" src="images/04_SM_Object_Manager/SM_OM_random-selection-crop-1400x1400.jpg">
+</p>
 
 
+_A random selection of objects is made - recommend to start with a selection of 100 objects.  Selecting the `Options` button under the `Object Selection` panel, 20 objects will be randomly selected, across 5 images (total image count is shown in the title bar of the window) this will be 100 total objects classified.  Objects are classified as demonstrated in the [Object Assessment](#Object-Assessment) section above._
 
-Next, an initial classifier is built in weka from the `OM_MetaData//ManualClassificationData.arff`:
+
+This data is used to build an initial classifier in weka from the `OM_MetaData//ManualClassificationData.arff`:
