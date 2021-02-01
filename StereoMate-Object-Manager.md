@@ -619,7 +619,7 @@ This data is used to build a further classifier in weka from the `OM_MetaData/Ma
 </p>
 
 
-_Importing the data into weka. In the Weka Explorer, first import the arff dataset.  Open the arff via `Open file...` from the `_OM`/OM_MetaData/ManualClassification.arff` file. This will show all the variables in the ARFF file, which can be reduced to build a more reliable classifier.  Here the `VolVoxels`, `Sphericity`, and `ManualClass` attributes are kept to build the classifier. The `ManualClass` must be kept as the nominal variable to classify objects into FEATURE, NON-FEATURE and CONNECTED classes._
+_Importing the data into weka. In the Weka Explorer, first import the arff dataset.  Open the arff via `Open file...` from the `_OM/OM_MetaData/ManualClassification.arff` file. This will show all the variables in the ARFF file, which can be reduced to build a more reliable classifier.  Here the `VolVoxels`, `Sphericity`, and `ManualClass` attributes are kept to build the classifier. The `ManualClass` must be kept as the nominal variable to classify objects into FEATURE, NON-FEATURE and CONNECTED classes._
 
 
 
