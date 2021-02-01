@@ -597,7 +597,7 @@ _Import the Classifier into Object Manager. Weka Classifiers can be imported int
 
 
 
-#### Biased Object Classification to building More Classifiers
+#### Biased Object Classification to building more refined Classifiers
 
 
 Further refined classifiers can be built using the previous classifier to help select ambiguously classified objects.  Biased selections of objects (still selecting ~100 across all input images) can be made using the previous classifier:
