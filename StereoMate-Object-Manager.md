@@ -581,17 +581,20 @@ _Importing the data into weka. In the Weka Explorer, first import the arff datas
 
 
 <p align="center">
-  <img width="700" height="700" src="images/04_SM_Object_Manager/SM_OM_weka-build-KStar-1000x745.jpg">
+  <img width="500" height="373" src="images/04_SM_Object_Manager/SM_OM_weka-build-KStar-1000x745.jpg">
 </p>
 
 
 _Build the classifier. On the `Classify` tab, first select the classifier - here the KStar classifier is used (under `lazy/KStar`) is built using the default settings. The test is performed using the training set, which will not produce a robust test of the classifier. The classifier is trained and tested by pressing `Start`, and the classifier is saved to disk by right-clicking and selecting `Save Model`._
 
 
+<p align="center">
+  <img width="700" height="428" src="images/04_SM_Object_Manager/SM_OM_random-classifier-1400x855.jpg">
+</p>
 
 
+_Import the Classifier into Object Manager. Weka Classifiers can be imported into the Object Manager plugin to visualise the classifier on the segmented objects. A classifier is imported under the `Import Object Classifier` panel in Object Manager - checking the `classifier` checkbox, and selecting the classifier file via the `Select` button. Here a classifier `KStar01.model` has been selected. The classifier is loaded and will colour code all segmented objects under the Classifier View: Feature - green, Non-Feature - red, Connected - blue._
 
-_Import the Classifier into Object Manager._
 
 
 #### Biased Object Classification to building More Classifiers
@@ -625,7 +628,7 @@ _Importing the data into weka. In the Weka Explorer, first import the arff datas
 </p>
 
 
-_Build the classifier. On the `Classify` tab, first select the classifier - here the KStar classifier is used (under `lazy/KStar`) is built using the default settings. The test is performed using the training set, which will not produce a robust test of the classifier. The classifer is trained and tested by pressing `Start`, and the classifier is saved to disk by right-clicking and selecting `Save Model`._
+_Build the classifier. On the `Classify` tab, first select the classifier - here the KStar classifier is used (under `lazy/KStar`) is built using the default settings. The test is performed using the training set, which will not produce a robust test of the classifier. The classifier is trained and tested by pressing `Start`, and the classifier is saved to disk by right-clicking and selecting `Save Model`._
 
 
 
