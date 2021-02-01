@@ -580,7 +580,6 @@ This data is used to build an initial classifier in weka from the `OM_MetaData/M
 _Importing the data into weka. In the Weka Explorer, first import the arff dataset.  Open the arff via `Open file...` from the `_OM`/OM_MetaData/ManualClassification.arff` file. This will show all the variables in the ARFF file, which can be reduced to build a more reliable classifier.  Here the `VolVoxels`, `Sphericity`, and `ManualClass` attributes are kept to build the classifier. The `ManualClass` must be kept as the nominal variable to classify objects into FEATURE, NON-FEATURE and CONNECTED classes._
 
 
-
 <p align="center">
   <img width="700" height="700" src="images/04_SM_Object_Manager/SM_OM_weka-build-KStar-1000x745.jpg">
 </p>
@@ -588,6 +587,11 @@ _Importing the data into weka. In the Weka Explorer, first import the arff datas
 
 _Build the classifier. On the `Classify` tab, first select the classifier - here the KStar classifier is used (under `lazy/KStar`) is built using the default settings. The test is performed using the training set, which will not produce a robust test of the classifier. The classifier is trained and tested by pressing `Start`, and the classifier is saved to disk by right-clicking and selecting `Save Model`._
 
+
+
+
+
+_Import the Classifier into Object Manager._
 
 
 #### Biased Object Classification to building More Classifiers
