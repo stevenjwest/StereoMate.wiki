@@ -538,17 +538,17 @@ _The Object Filter is set on `VolVoxels` using a `Low Pass` of 50 voxels and a `
 ## Building a Classifier
 
 
-A more advanced method for filtering objects can be achieved by using a weka-based object classifier.  The principles behind building a classifier are beyond the scope of this wiki page, but a great introduction to these concepts as well as an excellent introduction to the Weka workbench can be found in the textbook [DATA MINING: Practical Machine Learning Tools and Techniques](https://www.cs.waikato.ac.nz/ml/weka/book.html).
+A more advanced method for filtering objects can be achieved using weka-based object classifiers.  The principles behind selecting and building a classifier are beyond the scope of this wiki page, but a great introduction to these concepts as well as an excellent guide to the Weka workbench can be found in the textbook [DATA MINING: Practical Machine Learning Tools and Techniques](https://www.cs.waikato.ac.nz/ml/weka/book.html).
 
 
-Here an instructional overview of building and validating a KStar classifier on objects based on their classification into FEATURE NON-FEATURE and CONNECTED classes, and their attributes of size (`VolVoxels`) and measure of sphericity will be given.
+Here an instructional overview of building and validating a KStar classifier will be given.  The classifier will be built using the attributes of size (`VolVoxels`) and `Sphericity` from object data, and based on their manual classification into FEATURE, NON-FEATURE and CONNECTED classes.
 
 
 
 ### Build a Classifier using Boosting
 
 
-An effective strategy for quickly building an accurate classifier is to use boosting.  This is where a classifier is built in rounds, with the first classifier built using data from a random selection of objects, and subsequent classifiers built using a selection of objects that the previous classifier is unable to classify with any degree of certainty.
+An effective strategy for quickly building an accurate classifier is to use [boosting](https://towardsdatascience.com/boosting-algorithms-explained-d38f56ef3f30).  This is where a classifier is refined through rounds of learning, with the first classifier built using data from a random selection of objects, and subsequent classifiers built using a selection of objects that the previous classifier is uncertain which class they belong.  In this way, difficult objects along the decision boundary of the previous classifier can be selectively extracted from the population of objects available, iteratively building a stronger classifier.
 
 
 This mechanism is built into the Object Manager plugin, and is demonstrated below.
@@ -558,7 +558,7 @@ This mechanism is built into the Object Manager plugin, and is demonstrated belo
 #### Random Object Classification to build First Classifier
 
 
-First, a random selection of objects (typically 100 across all input images) are classified into FEATURE NON-FEATURE and CONNECTED:
+First, a random selection of objects (typically 100 across all input images) are classified into FEATURE, NON-FEATURE and CONNECTED:
 
 
 <p align="center">
@@ -566,10 +566,10 @@ First, a random selection of objects (typically 100 across all input images) are
 </p>
 
 
-_A random selection of objects is made - recommend to start with a selection of 100 objects.  Selecting the `Options` button under the `Object Selection` panel, 20 objects will be randomly selected, across 5 images (total image count is shown in the title bar of the window) this will be 100 total objects classified.  Objects are classified as demonstrated in the [Object Assessment](#Object-Assessment) section above._
+_A random selection of objects is made - recommend to start with a selection of 100 objects.  Selecting the `Options` button under the `Object Selection` panel, 20 objects will be randomly selected, across 5 images (total image count is shown in the title bar of the window).  Objects are classified as demonstrated in the [Object Assessment](#Object-Assessment) section above._
 
 
-This data is used to build an initial classifier in weka from the `OM_MetaData/ManualClassificationData.arff`:
+This data is used to build an initial classifier in weka from the `OM_MetaData/ManualClassificationData.arff` file:
 
 
 <p align="center">
@@ -577,7 +577,7 @@ This data is used to build an initial classifier in weka from the `OM_MetaData/M
 </p>
 
 
-_Importing the data into weka. In the Weka Explorer, first import the arff dataset.  Open the arff via `Open file...` from the `_OM/OM_MetaData/ManualClassification.arff` file. This will show all the variables in the ARFF file, which can be reduced to build a more reliable classifier.  Here the `VolVoxels`, `Sphericity`, and `ManualClass` attributes are kept to build the classifier. The `ManualClass` must be kept as the nominal variable to classify objects into FEATURE, NON-FEATURE and CONNECTED classes._
+_Importing the data into weka. In the Weka Explorer, first import the arff dataset.  Open the arff via `Open file...` from the `_OM/OM_MetaData/ManualClassification.arff` file. This will show all the variables in the ARFF file, which can be reduced to build a more reliable classifier.  Here the `VolVoxels`, `Sphericity`, and `ManualClass` attributes are kept to build the classifier. The classifier is built in a 2D feature space (`VolVoxels` x `Sphericity`), with the `ManualClass` attribute indicating which class each data point belongs to: FEATURE, NON-FEATURE and CONNECTED._
 
 
 <p align="center">
@@ -585,7 +585,13 @@ _Importing the data into weka. In the Weka Explorer, first import the arff datas
 </p>
 
 
-_Build the classifier. On the `Classify` tab, first select the classifier - here the KStar classifier is used (under `lazy/KStar`) is built using the default settings. The test is performed using the training set, which will not produce a robust test of the classifier. The classifier is trained and tested by pressing `Start`, and the classifier is saved to disk by right-clicking and selecting `Save Model`._
+_Building the classifier. On the `Classify` tab, first select the classifier - here the KStar classifier is used (under `lazy/KStar`) is built using the default settings. The test is performed using the training set, which will not produce a robust test of the classifier. The classifier is trained and tested by pressing `Start`, and the classifier is saved to disk by right-clicking and selecting `Save Model`._
+
+
+The KStar classifier forms a cloud map of certainty for any region in feature space belonging to each attribute from the class variable (here, `ManualClass`).  This can be visualised using Weka's BoundaryVisualiser:
+
+
+
 
 
 <p align="center">
