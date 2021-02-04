@@ -604,11 +604,11 @@ Further refined classifiers can be built using the previous classifier to help s
 
 
 <p align="center">
-  <img width="700" height="700" src="images/04_SM_Object_Manager/SM_OM_biased-selection-crop-1400x1400.jpg">
+  <img width="700" height="426" src="images/04_SM_Object_Manager/SM_OM_biased-selection-1400x852.jpg">
 </p>
 
 
-_A random selection of objects is made - recommend to start with a selection of 100 objects.  Selecting the `Options` button under the `Object Selection` panel, 20 objects will be randomly selected, across 5 images (total image count is shown in the title bar of the window) this will be 100 total objects classified.  Objects are classified as demonstrated in the [Object Assessment](#Object-Assessment) section above._
+_A biased selection of objects is made - recommend to start with a selection of 100 objects.  Selecting the `Options` button under the `Object Selection` panel, 20 objects will be randomly selected, across 5 images (total image count is shown in the title bar of the window) this will be 100 total objects classified.  Objects are classified as demonstrated in the [Object Assessment](#Object-Assessment) section above._
 
 
 This data is used to build a further classifier in weka from the `OM_MetaData/ManualClassificationData.arff`:
