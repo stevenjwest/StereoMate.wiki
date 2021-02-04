@@ -591,7 +591,15 @@ _Building the classifier. On the `Classify` tab, first select the classifier - h
 The KStar classifier forms a cloud map of certainty for any region in feature space belonging to each attribute from the class variable (here, `ManualClass`).  This can be visualised using Weka's BoundaryVisualiser:
 
 
+<p align="center">
+  <img width="500" height="566" src="images/04_SM_Object_Manager/SM_OM_weka-BoundaryVisualiser-1000x1131.jpg">
+</p>
 
+
+_Visualising the classifier boundary.  Here the KStar boundary is visualised in the BoundaryVisualiser tool in Weka.  KStar classifiers form clouds of probability for the different possible classes, enabling accurate classification in feature space._
+
+
+Once a classifier has been built and saved to disk, it can be imported into the Object Manager plugin:
 
 
 <p align="center">
@@ -599,7 +607,7 @@ The KStar classifier forms a cloud map of certainty for any region in feature sp
 </p>
 
 
-_Import the Classifier into Object Manager. Weka Classifiers can be imported into the Object Manager plugin to visualise the classifier on the segmented objects. A classifier is imported under the `Import Object Classifier` panel in Object Manager - checking the `classifier` checkbox, and selecting the classifier file via the `Select` button. Here a classifier `KStar01.model` has been selected. The classifier is loaded and will colour code all segmented objects under the Classifier View: Feature - green, Non-Feature - red, Connected - blue._
+_Importing the classifier into Object Manager. Weka classifiers can be imported into the Object Manager plugin to visualise the classifier on the segmented objects. A classifier is imported under the `Import Object Classifier` panel in Object Manager - checking the `classifier` checkbox, and selecting the classifier file via the `Select` button. Here a classifier `KStar01.model` has been selected. The classifier is loaded and will colour code all segmented objects under the Classifier View: Feature - green, Non-Feature - red, Connected - blue._
 
 
 
