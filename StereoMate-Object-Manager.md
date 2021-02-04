@@ -604,7 +604,7 @@ Further refined classifiers can be built using the previous classifier to help s
 
 
 <p align="center">
-  <img width="700" height="700" src="images/04_SM_Object_Manager/SM_OM_biased-selection-1400x1400.jpg">
+  <img width="700" height="700" src="images/04_SM_Object_Manager/SM_OM_biased-selection-crop-1400x1400.jpg">
 </p>
 
 
