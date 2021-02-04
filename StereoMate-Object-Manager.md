@@ -629,7 +629,7 @@ This data is used to build a further classifier in weka from the `OM_MetaData/Ma
 
 
 <p align="center">
-  <img width="500" height="374" src="images/04_SM_Object_Manager/SM_OM_weka-import-arff-1000x748.jpg">
+  <img width="500" height="374" src="images/04_SM_Object_Manager/SM_OM_weka-import-arff-2-1000x748.jpg">
 </p>
 
 
@@ -638,7 +638,7 @@ _Importing the data into weka. In the Weka Explorer, first import the arff datas
 
 
 <p align="center">
-  <img width="700" height="700" src="images/04_SM_Object_Manager/SM_OM_weka-build-KStar-1000x745.jpg">
+  <img width="500" height="377" src="images/04_SM_Object_Manager/SM_OM_weka-build-KStar-2-1000x753.jpg">
 </p>
 
 
