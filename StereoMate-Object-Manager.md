@@ -20,18 +20,18 @@ This wiki page will:
 * Explain the [Setup](#Setup) of the Object Manager plugin via its dialog window.
 
 
-* Detail the components and tools on the [Object Manager Panel](#Object-Manager-Panel) for assessing and classifying objects.
+* Detail the components and tools on the [Object Manager Panel](#Object-Manager-Panel) for assessing and classifying objects, and establishing object filters.
 
 
 * Review the process of [Object Assessment](#Object-Assessment) with example of object selections and user classification.
 
 
-* Detail the process of [Building an Object Filter](#Building-an-Object-Filter) - filtering objects based on the values of one attribute.
+* Detail the process of [Building a basic Object Filter](#Building-an-Object-Filter) - filtering objects based on the values of one attribute.
 
 
-* Detail the process of [Building a Classifier](#Building-a-Classifier) - exporting data to weka, building a classifier in weka, and importing this classifier into the Object Manager plugin.
+* Detail the process of [Building a machine learning classifier](#Building-a-Classifier) - exporting data to the machine learning workbench [Weka](https://www.cs.waikato.ac.nz/ml/weka/), building a classifier in Weka, and importing this classifier into the Object Manager plugin.
 
-    - The process of BOOSTING will also be detailed, by performing rounds of object selection for classification and using the classifier to bias object selection towards objects of uncertain classification.
+    - The process of BOOSTING will also be detailed, achieved by performing rounds of object selection for classification and using the classifier to bias object selection towards objects of uncertain classification.
 
 
 
@@ -62,24 +62,24 @@ This presents the initial dialog:
 
 * Next select the `Threshold Procedure:`
 
-    + Threshold Procedures are established by the [Threshold Manager plugin](https://github.com/stevenjwest/StereoMate/wiki/StereoMate-Threshold-Manager).  Threshold Procedures are saved in this plugin as xml files.
+    + Threshold Procedures are established by the [Threshold Manager plugin](https://github.com/stevenjwest/StereoMate/wiki/StereoMate-Threshold-Manager).  Threshold Procedures are saved in this plugin as `.xml` files.
 
     + Above, a Threshold Procedure is selected from a previous run of the Threshold Manager plugin.  The `C1_8bit_M3D_HPG_Multi-OTSU-Seg.xml` Threshold Procedure file is selected:
 
-        - This file has a descriptive name indicating what procedures it applies:  It uses channel 1 (C1), converts the stack to 8-bit (8bit), and then applies Median 3D filter (M3D), High-Pass Gaussian filter (HPG), and Multi-OTSU Segmentation (Multi-OTSU-Seg).
+        - This file has a descriptive name indicating what procedures it applies:  It uses channel 1 (`C1`), converts the stack to 8-bit (`8bit`), and then applies Median 3D filter (`M3D`), High-Pass Gaussian filter (`HPG`), and Multi-OTSU Segmentation (`Multi-OTSU-Seg`).
 
 
 Next are options on object assessment:
 
 * **Object Assessment Mode:**  Objects can be assessed in different modes: 
 
-    - `Whole Object Assessment` : where objects must be fully reconstructed to be analysed.  In this mode only objects fully reconstructed in the image stack are included.  All objects that touch any image edge are removed from the segmented image stacks.
+    - `Whole Object Assessment` : where objects must be fully reconstructed to be analysed.  In this mode, only objects fully reconstructed in the image stack are included.  All objects that touch any image edge are removed from the segmented image stacks.
 
-    - `Object Fragment Assessment` : where object fragments are assessed.  In this mode all object fragments in the image stack are included.  Objects that are cut-off at the image edge are not removed from the segmented image stacks.
+    - `Object Fragment Assessment` : where object fragments are assessed.  In this mode, all objects in the image stack are included in the object data, including fragments that are cut off by image edges.
 
     - The decision on which mode depends on the nature of the objects under analysis:
 
-        - It is desirable to assess whole objects where this is practical.  This offers the most comprehensive data as all data will be from whole objects.  However, this is not always practical - for example when assessing axonal projections or other elongated objects that are impractical to fully capture.  Note that stereological filtering of object samples is only possible on while objects.
+        - It is desirable to assess whole objects where this is practical.  This offers the most comprehensive data as all data will be from whole objects.  Furthermore, the stereological filter can be applied to whole objects, but this is impossible for object fragments - meaning unbiased analysis with object fragments is limited to assessing occupancy and related measures of image regions by object fragments.  However, it is not always practical to assess fully reconstructed objects - for example when assessing axonal projections or other elongated objects that are impractical to fully capture in a single z stack.
 
        - Where its not practical to reconstruct and assess whole objects, object fragments can still provide useful data.  Analyses with object fragments are more limited, as data does not relate to whole objects, and it can be unclear how the fragments relate to whole objects.  For example, two fragments in the image may be two branches from the same original object!  However, fragments do still provide some insight to object morphology and information on occupancy of image regions, and can be used for such analyses.
 
@@ -90,16 +90,16 @@ Next are options on object assessment:
 
     - 3D objects can be defined with 6- 18- 26- connectivity.
 
-        - RECOMMEND using 6-connected for 3D objects.
+        - **RECOMMEND using 6-connected for 3D objects.**
 
-        - Using 26-connected often results in objects which are separate in image stacks becoming connected during segmentation.  This is especially apparent when relatively low resolution images are used.  If 6-connected is not connecting all the parts of objects in an image stack, then the resolution of the images during acquisition should be increased.  This increased resolution will increase the number of voxels per object, and enable enough signal voxels to cluster together to connect objects fully.  The increased resolution will also increase the number of pixels BETWEEN objects, thus minimising the probability of two separate objects becoming connected.
+        - Using 26-connected often results in objects which are separate in image stacks becoming connected during segmentation.  This is especially apparent when relatively low resolution images are used.  If 6-connected is not connecting all the parts of objects in an image stack, then the resolution of the images during acquisition should be increased.  This increased resolution will increase the number of voxels per object, and enable enough signal voxels to cluster together to connect objects fully using a 6-connected scheme.  The increased resolution will also increase the number of pixels BETWEEN objects, thus minimising the probability of two separate objects becoming connected.
 
 
 * Finally, the `Save Segmented Images` checkbox will save images after segmentation to the output directory:
 
     - This makes loading images during assessment much faster, as the segmentation procedure does not need to run with each loaded image.
 
-    - The saved segmented images essentially act as a cache for the segmented channel.  These can be deleted from the output `_OM` directory after the Object Manager processing is complete to conserve disk space.
+    - The saved segmented images essentially act as a cache for the segmented channel.  These can be deleted from the output `_OM` directory after the Object Manager processing is complete to conserve storage disk space.
 
 
 * Press `PROCESS` to begin the Object Manager plugin.
@@ -108,7 +108,9 @@ Next are options on object assessment:
     
     + The plugin will:
 
-        - Open each image, apply the segmentation procedure, and extract measures across all objects (the objects as defined by the Object Assessment Mode and Object Connectivity).  This data is saved to the output directory as `.arff` files for use in the Weka workbench.
+        - Open each image, apply the segmentation procedure, and extract morphological, intensity and geometrical measures across all objects (the objects as defined by the Object Assessment Mode and Object Connectivity).  This data is saved to the output directory as `.arff` files for use in the Weka workbench.
+
+            - See the [StereoMate Object Manager object measures](https://github.com/stevenjwest/StereoMate/wiki/StereoMate-OM-object-measures) wiki page for a list and description of all measures extracted.
 
         - After all images have had all segmented objects mapped, the first image stack is opened in an [Image Window with Panel](https://github.com/stevenjwest/StereoMate/wiki/StereoMate-Image-Window-with-Panel), and the Object Manager tools are provided on the panel for object assessment and for establishing object filters.
 
@@ -139,6 +141,7 @@ The Object Manager presents the image data in an [Image Window with Panel](https
 _Objects can be manually selected and their data viewed. Here an object is selected (highlighted in pink, red box), and data on this object is shown in the Object Annotation panel (green box)._
 
 
+
 ### Object Annotation:
 
 
@@ -146,7 +149,7 @@ _Objects can be manually selected and their data viewed. Here an object is selec
 
     - Any segmented object in the image window can be selected:
 
-        - The user can click on any segmented object in the image window to select it.  Selected UNCLASSIFIES objects are highlighted in pink.
+        - The user can click on any segmented object in the image window to select it.  Selected UNCLASSIFIED objects are highlighted in pink.
 
     - Data on selected objects is presented in the Object Annotation text box:
 
