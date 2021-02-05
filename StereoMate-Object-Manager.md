@@ -183,9 +183,9 @@ _Object classification.  Objects can be selected and classified.  When classifie
 
     - Three views are available: Filter view, Classifier view, Manual view
 
-        - Filter view: This colour codes objects based on any applied Object Filter.  See *Set Object Filter* below.  This view is only available when an object filter is applied.
+        - Filter view: This colour codes objects based on any applied Object Filter.  See [Building a basic Object Filter](#Building-an-Object-Filter) below.  This view is only available when an object filter is applied.
 
-        - Classifier view: This colour codes objects based on any imported Object Classifier.  See *Import Object Classifier below.  This view is only available when an object classifier has been imported.
+        - Classifier view: This colour codes objects based on any imported Object Classifier.  See [Building a machine learning classifier](#Building-a-Classifier) below.  This view is only available when an object classifier has been imported.
 
         - Manual view:  The default.  This colour codes objects based on user classification.  Any object can be selected by the user and classified into one of four standard classes:  UNCLASSIFIED (default), FEATURE, NON-FEATURE, CONNECTED.
 
@@ -247,6 +247,14 @@ _A weka-based window shows a table of all object data for viewing._
 ### Object Sample Selection:
 
 
+<p align="center">
+  <img width="350" height="620" src="images/04_SM_Object_Manager/SM_OM_object-selection-crop-anno-984x1741.jpg">
+</p>
+
+
+_Object Sample Selection: The class of object for biased selection can be set in the dropdown box - here it is set to `Feature`.  Random object selection can be made with the top button.  Biased object selection can be made with the bottom button.  The OPTIONS button opens the options panel - here the High and Low probability interval can be set for biased selection, the number of objects and random number generator seed for random selection set, and the Selection String for biased object selection set._
+
+
 * Selections of objects can be made for assessment and classification.
 
     - The Object Sample Selection panel is used to make selections of samples of objects.
@@ -257,7 +265,15 @@ _A weka-based window shows a table of all object data for viewing._
 
     - The two buttons enable Random and Biased selections of objects:
 
-        - Random Selection: A random selection of objects is made from all objects using a random number generator.  The number of objects selected in random selection is set in the OPTIONS panel - explained below.  The random number generator seed can also be set here, to ensure reproducible selections of objects.
+        - Random Selection:
+
+            - A random selection of objects is made from all objects using a random number generator.  The number of objects selected in random selection is set in the OPTIONS panel.  The random number generator seed can also be set here, to ensure reproducible selections of objects.
+
+        - The following options are available for Random Selection via the OPTIONS button:
+            
+            - Number:  The number of objects selected with a Random Selection.
+
+            - Seed: The random number generator seed - setting this ensures reproducible selections of random objects can be made.  It is set by default at 100.
 
         - Biased Selection: 
 
@@ -269,25 +285,13 @@ _A weka-based window shows a table of all object data for viewing._
 
             - Biased object selection allows BOOSTING of object selection towards decision boundaries of any object class, to quickly improve an object classifier with successive rounds of object selection.
 
-    - The OPTIONS button bring up some options for object selection:
+    - The following options are available for Biased Selection via the OPTIONS button:
 
         - High: This represents as a decimal the highest probability of an object belonging to the object selection category when making a biased selection.
 
         - Low: This represents as a decimal the lowest probability of an object belonging to the object selection category when making a biased selection.
 
-        - Number:  The number of objects selected with a Random Selection.
-
-        - Seed: The random number generator seed - setting this ensures reproducible selections of random objects can be made.  It is set by default at 100.
-
         - Selection String: This determines the number and distribution of objects selected with biased selection.  The sum of the values is the number of objects selected.  The number of comma-separate values indicates how the High and Low probability interval is distributed among the selection.  For example the default 1,2,4,2,1 String indicates (1+2+4+2+1) 10 objects are selected, and the default probability interval (0.0-1.0) is distributed into 0.0-0.2, 0.2-0.4, 0.4-0.6, 0.6-0.8, 0.8-1.0 intervals (5 intervals as there are 5 comma-separated values).  In each interval the respective number of objects is selected - 1 in 0.0-2, 2 in 0.2-0.4, 4 in 0.4-0.6, 2 in 0.6-0.8, 1 in 0.8-1.0.
-
-
-<p align="center">
-  <img width="350" height="620" src="images/04_SM_Object_Manager/SM_OM_object-selection-crop-anno-984x1741.jpg">
-</p>
-
-
-_Object Sample Selection: The class of object for biased selection can be set in the dropdown box - here it is set to `Feature`.  Random object selection can be made with the top button.  Biased object selection can be made with the bottom button.  The OPTIONS button opens the options panel - here the High and Low probability interval can be set for biased selection, the number of objects and random number generator seed for random selection set, and the Selection String for biased object selection set._
 
 
 * Once a selection of objects has been made, the Object Manager enters into Object Selection Mode:
