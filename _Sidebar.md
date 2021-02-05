@@ -64,6 +64,8 @@
 
  [Setup Object Filter](StereoMate-Object-Manager#Setup-Object-Filter)
 
+ [List of object measures](https://github.com/stevenjwest/StereoMate/wiki/StereoMate-OM-object-measures)
+
 ---
 
 ### [StereoMate Analyser](StereoMate-Analyser)
